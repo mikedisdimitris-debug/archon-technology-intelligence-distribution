@@ -5,23 +5,41 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Thu, 03 Dec 2026 04:50:43 GMT (2026-12-03T04:50:43.722Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Sun, 06 Dec 2026 22:35:36 GMT (2026-12-06T22:35:36.149Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**738 indexed items** across families: Insights (109) · Guides (149) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (42) · Technology Evaluations (14) · Other (256)
+**816 indexed items** across families: Insights (127) · Guides (178) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (45) · Technology Evaluations (14) · Other (284)
 
 ## Newest
-- [Reviewing Your Organization’s Cyber‑Resilience Maturity Before a Regulatory Audit](https://intelligence.thearchon.eu/guides/reviewing-your-organizations-cyberresilience-maturity-before-a-regulatory-audit) — Guides · Cybersecurity, Resilience · 2026-11-29
-- [Transition to Unified Zero‑Trust Security Architecture](https://intelligence.thearchon.eu/checklists/transition-to-unified-zero-trust-security-architecture-3ec244) — Practical Intelligence · Networking · 2026-11-29
-- [Unmanaged / Non-Compliant Device Response](https://intelligence.thearchon.eu/whiteboards/unmanaged-non-compliant-device-response) — Other · Cybersecurity, Identity · 2026-11-29
-- [Mapping Grocery Categories to USDA Nutrient Data](https://intelligence.thearchon.eu/guides/mapping-grocery-categories-to-usda-nutrient-data) — Guides · Cybersecurity, Governance · 2026-11-29
-- [Lost or Stolen Corporate Device Response](https://intelligence.thearchon.eu/whiteboards/lost-or-stolen-corporate-device-response) — Other · Cybersecurity, IT Operations, Governance · 2026-11-29
-- [Assess LLM Safety Datasets for AI Act Compliance and NIST Guidance](https://intelligence.thearchon.eu/playbooks/assess-llm-safety-datasets-for-ai-act-compliance-and-nist-guidance) — Other · AI, Governance, Cybersecurity · 2026-11-29
-- [Cloud Security Assessment for Financial Services](https://intelligence.thearchon.eu/whiteboards/cloud-security-assessment-for-financial-services) — Other · Cloud, Cybersecurity, Governance · 2026-11-29
-- [Building a Global Vulnerability Dataset](https://intelligence.thearchon.eu/guides/building-a-global-vulnerability-dataset) — Guides · Cybersecurity · 2026-11-28
-- [Key Verifications for a Remote‑Work Network Segmentation Strategy](https://intelligence.thearchon.eu/guides/key-verifications-for-a-remotework-network-segmentation-strategy) — Guides · Cybersecurity, Networking · 2026-11-28
-- [Cross-Border Personal Data Breach Coordination](https://intelligence.thearchon.eu/whiteboards/cross-border-personal-data-breach-coordination) — Other · Governance · 2026-11-28
+- [Kitesurf Browser Engine Updates WebMCP And Custom Elements Support](https://intelligence.thearchon.eu/articles/kitesurf-browser-engine-updates-webmcp-and-custom-elements-support) — Insights · Cloud, AI · 2026-12-06
+- [Exploring NVD CVE Vulnerabilities (2026) Safely](https://intelligence.thearchon.eu/guides/exploring-nvd-cve-vulnerabilities-2026-safely) — Guides · Cybersecurity · 2026-12-06
+- [ARCHON Guide: Phishing Defense and Mitigation](https://intelligence.thearchon.eu/guides/archon-guide-phishing-defense-and-mitigation) — Guides · Cybersecurity · 2026-12-06
+- [Add a Credit Card or Delete Your Account: When a Free SaaS Becomes a Business Continuity Risk](https://intelligence.thearchon.eu/articles/add-a-credit-card-or-delete-your-account-when-a-free-saas-becomes-a-business-continuity-risk) — Insights · Governance, Resilience · 2026-12-06
+- [Navigating AI Regulations: A Risk-Based Approach](https://intelligence.thearchon.eu/whiteboards/navigating-ai-regulations-a-risk-based-approach) — Other · IT Operations, AI, Governance · 2026-12-06
+- [Mitigate Ivanti Connect Secure Zero‑Day (CVE‑2026‑104935) Exploitation](https://intelligence.thearchon.eu/whiteboards/mitigate-ivanti-connect-secure-zero-day-cve-2026-104935-exploitation) — Other · Cybersecurity, IT Operations, Identity, Cloud · 2026-12-06
+- [AI Model Failure Atlas: Navigating Risks and Compliance](https://intelligence.thearchon.eu/whiteboards/ai-model-failure-atlas-navigating-risks-and-compliance-447ceb) — Other · AI, Resilience, Governance, Cybersecurity · 2026-12-06
+- [Cybersecurity for €750 – Business Risk Worth Millions](https://intelligence.thearchon.eu/articles/cybersecurity-for-750-business-risk-worth-millions) — Insights · Cybersecurity, Governance · 2026-12-05
+- [Verifying a Cross‑Functional Incident‑Response Governance Board](https://intelligence.thearchon.eu/guides/verifying-a-crossfunctional-incidentresponse-governance-board) — Guides · Cybersecurity, Governance, Leadership & Organization · 2026-12-05
+- [Comparison of Integration and Data Architecture Flaws](https://intelligence.thearchon.eu/comparisons/comparison-of-integration-and-data-architecture-flaws-2cff58) — Practical Intelligence · IT Operations · 2026-12-05
 
-## Insights (109)
+## Insights (127)
+- [Kitesurf Browser Engine Updates WebMCP And Custom Elements Support](https://intelligence.thearchon.eu/articles/kitesurf-browser-engine-updates-webmcp-and-custom-elements-support) — Cloud, AI · 2026-12-06
+- [Add a Credit Card or Delete Your Account: When a Free SaaS Becomes a Business Continuity Risk](https://intelligence.thearchon.eu/articles/add-a-credit-card-or-delete-your-account-when-a-free-saas-becomes-a-business-continuity-risk) — Governance, Resilience · 2026-12-06
+- [Cybersecurity for €750 – Business Risk Worth Millions](https://intelligence.thearchon.eu/articles/cybersecurity-for-750-business-risk-worth-millions) — Cybersecurity, Governance · 2026-12-05
+- [22 Years After the Sale: When Corporate Strategy Becomes Reality](https://intelligence.thearchon.eu/articles/22-years-after-the-sale-when-corporate-strategy-becomes-reality) — Leadership & Organization, IT Operations · 2026-12-05
+- [UK Enforces Ransomware Payment Ban And Mandatory Incident Reporting For Critical Infrastructure](https://intelligence.thearchon.eu/articles/uk-enforces-ransomware-payment-ban-and-mandatory-incident-reporting-for-critical-infrastru) — Cybersecurity, Governance · 2026-12-04
+- [Navigating The EU Cyber Resilience Act Compliance Deadlines And Reporting Timelines](https://intelligence.thearchon.eu/articles/navigating-the-eu-cyber-resilience-act-compliance-deadlines-and-reporting-timelines) — Cybersecurity, Governance · 2026-12-03
+- [Connect Your Own Postgres Backend To The Vercel Board SDK](https://intelligence.thearchon.eu/articles/connect-your-own-postgres-backend-to-the-vercel-board-sdk) — Cloud · 2026-12-03
+- [When AI Support Becomes the Problem: The Industrialization of Unaccountability](https://intelligence.thearchon.eu/articles/when-ai-support-becomes-the-problem-the-industrialization-of-unaccountability) — Governance, AI · 2026-12-03
+- [CrowdStrike’s AI‑Driven Falcon Cloud Security Redefines Cloud Protection Strategy](https://intelligence.thearchon.eu/articles/crowdstrike-s-ai-driven-falcon-cloud-security-redefines-cloud-protection-strategy) — Cybersecurity, Cloud, AI · 2026-12-02
+- [DORA Audits Tighten EU IT Risk Register Governance and Resilience](https://intelligence.thearchon.eu/articles/dora-audits-tighten-eu-it-risk-register-governance-and-resilience) — Governance, Cybersecurity · 2026-12-01
+- [Activate Cloudflare Subscriptions from CLI and MCP](https://intelligence.thearchon.eu/articles/activate-cloudflare-subscriptions-from-cli-and-mcp) — Cloud, IT Operations · 2026-11-29
+- [Next.js Cross-Client Response Injection Vulnerability](https://intelligence.thearchon.eu/articles/next-js-cross-client-response-injection-vulnerability) — Cybersecurity, IT Operations · 2026-11-29
+- [Use Vercel CLI 65.17.0 for Billing Commands](https://intelligence.thearchon.eu/articles/use-vercel-cli-65-17-0-for-billing-commands) — Cloud · 2026-11-29
+- [Liquid AI d1.2 and d1.2-ultra Now on AI Gateway](https://intelligence.thearchon.eu/articles/liquid-ai-d1-2-and-d1-2-ultra-now-on-ai-gateway) — AI, Governance · 2026-11-29
+- [Upgrade Next.js to Close SVG Bypass in Image Optimizer](https://intelligence.thearchon.eu/articles/upgrade-next-js-to-close-svg-bypass-in-image-optimizer) — Cybersecurity · 2026-11-29
+- [Using Vercel Priority Projects Beta for Bot and Traffic Controls](https://intelligence.thearchon.eu/articles/using-vercel-priority-projects-beta-for-bot-and-traffic-controls) — Cybersecurity, Cloud · 2026-11-29
+- [Email Sending on Workers Free Plan for Verified Recipients](https://intelligence.thearchon.eu/articles/email-sending-on-workers-free-plan-for-verified-recipients) — Cloud, IT Operations · 2026-11-29
+- [Cloudflare One Appliance Prioritizes Traffic on Congested WAN Circuits](https://intelligence.thearchon.eu/articles/cloudflare-one-appliance-prioritizes-traffic-on-congested-wan-circuits) — Networking, Cloud · 2026-11-29
 - [Standard Chartered Crypto Custody Breach Highlights Financial Data Protection Gaps](https://intelligence.thearchon.eu/articles/standard-chartered-crypto-custody-breach-highlights-financial-data-protection-gaps) — Cybersecurity, Governance · 2026-11-26
 - [Autonomous AI Cyberattacks Defense Priorities](https://intelligence.thearchon.eu/articles/autonomous-ai-cyberattacks-defense-priorities) — Cybersecurity, AI · 2026-11-25
 - [CrowdStrike‑Zscaler Merger Redefines Integrated Network and Cloud Security](https://intelligence.thearchon.eu/articles/crowdstrike-zscaler-merger-redefines-integrated-network-and-cloud-security) — Cybersecurity, Networking · 2026-11-23
@@ -132,7 +150,36 @@ _Last generated: Thu, 03 Dec 2026 04:50:43 GMT (2026-12-03T04:50:43.722Z) · sou
 - [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/articles/ux-hiring-digital-transformation-gdpr-nightmare-dimitris-mikedis-ztlrf) — Governance · 2026-04-21
 - [The Silent Reality of Today’s Job Market: Delays, Silence, and Unrealistic Expectations](https://intelligence.thearchon.eu/articles/silent-reality-todays-job-market-delays-silence-dimitris-mikedis-5wmxf) — Leadership & Organization · 2026-04-16
 
-## Guides (149)
+## Guides (178)
+- [Exploring NVD CVE Vulnerabilities (2026) Safely](https://intelligence.thearchon.eu/guides/exploring-nvd-cve-vulnerabilities-2026-safely) — Cybersecurity · 2026-12-06
+- [ARCHON Guide: Phishing Defense and Mitigation](https://intelligence.thearchon.eu/guides/archon-guide-phishing-defense-and-mitigation) — Cybersecurity · 2026-12-06
+- [Verifying a Cross‑Functional Incident‑Response Governance Board](https://intelligence.thearchon.eu/guides/verifying-a-crossfunctional-incidentresponse-governance-board) — Cybersecurity, Governance, Leadership & Organization · 2026-12-05
+- [Defending Against Agentic Offensive Frameworks](https://intelligence.thearchon.eu/guides/defending-against-agentic-offensive-frameworks) — AI, Cybersecurity · 2026-12-05
+- [Bangla LLM Safety: Aligning with the EU AI Act](https://intelligence.thearchon.eu/guides/bangla-llm-safety-aligning-with-the-eu-ai-act) — AI, Governance · 2026-12-05
+- [Enterprise Cyber Risk & Control Analysis](https://intelligence.thearchon.eu/guides/enterprise-cyber-risk-control-analysis) — Cybersecurity, Governance, Resilience · 2026-12-04
+- [ARCHON Guide: Managing Security Vulnerabilities and Guidance](https://intelligence.thearchon.eu/guides/archon-guide-managing-security-vulnerabilities-and-guidance) — Cybersecurity · 2026-12-04
+- [Using BLS Data for Hiring Decisions in 2026](https://intelligence.thearchon.eu/guides/using-bls-data-for-hiring-decisions-in-2026) — Leadership & Organization · 2026-12-04
+- [Practical Zero‑Trust Maturity Review for Small‑to‑Mid‑Size Enterprises](https://intelligence.thearchon.eu/guides/practical-zerotrust-maturity-review-for-smalltomidsize-enterprises) — Cybersecurity · 2026-12-04
+- [Security Unified Multi-Threat Omnibus (SUMO)](https://intelligence.thearchon.eu/guides/security-unified-multi-threat-omnibus-sumo) — Cybersecurity · 2026-12-03
+- [Choosing a Global SaaS Tech Stack in 2026](https://intelligence.thearchon.eu/guides/choosing-a-global-saas-tech-stack-in-2026) — Cloud · 2026-12-03
+- [UK Public Sector IT Tendering: Open Procurement Essentials](https://intelligence.thearchon.eu/guides/uk-public-sector-it-tendering-open-procurement-essentials) — IT Operations, Governance · 2026-12-02
+- [Navigating Digital Health Information Guides](https://intelligence.thearchon.eu/guides/navigating-digital-health-information-guides) — Cybersecurity, AI, Governance · 2026-12-02
+- [Evaluating AI Model Subprocessors for SaaS Platforms](https://intelligence.thearchon.eu/guides/evaluating-ai-model-subprocessors-for-saas-platforms) — AI, Cybersecurity, Governance · 2026-12-02
+- [Auditing Your Cloud‑Native CI/CD Pipeline for Supply‑Chain Risks](https://intelligence.thearchon.eu/guides/auditing-your-cloudnative-cicd-pipeline-for-supplychain-risks) — Cloud, Cybersecurity · 2026-12-02
+- [Selecting an AI Technology Stack in 2026: Compliance and Risk Management](https://intelligence.thearchon.eu/guides/selecting-an-ai-technology-stack-in-2026-compliance-and-risk-management) — AI, Governance · 2026-12-02
+- [ARCHON Guide: AI Framework Compliance & Secure Development](https://intelligence.thearchon.eu/guides/archon-guide-ai-framework-compliance-secure-development) — AI, Cybersecurity · 2026-12-02
+- [ARCHON Guide: OWASP Benchmark Java and Python Test Suite](https://intelligence.thearchon.eu/guides/archon-guide-owasp-benchmark-java-and-python-test-suite) — Cybersecurity · 2026-12-02
+- [Assessing Forensic Visibility and Privacy for Global Social Networking Platforms](https://intelligence.thearchon.eu/guides/assessing-forensic-visibility-and-privacy-for-global-social-networking-platforms) — Cybersecurity, Networking, AI, Governance · 2026-12-02
+- [Assessing AI Agent Risks and Securing Deployments](https://intelligence.thearchon.eu/guides/assessing-ai-agent-risks-and-securing-deployments) — AI, Cybersecurity, Resilience · 2026-12-01
+- [Evaluating High‑Risk AI Models: Incident Readiness and AI Act Compliance](https://intelligence.thearchon.eu/guides/evaluating-highrisk-ai-models-incident-readiness-and-ai-act-compliance) — AI, Cybersecurity, Governance · 2026-12-01
+- [Verifying Zero‑Trust Controls for Remote Workers](https://intelligence.thearchon.eu/guides/verifying-zerotrust-controls-for-remote-workers) — Cybersecurity, Identity · 2026-12-01
+- [Governance Guide: Auditing USGS Earthquake AtlasCat Data](https://intelligence.thearchon.eu/guides/governance-guide-auditing-usgs-earthquake-atlascat-data) — Governance · 2026-12-01
+- [Mitigating Traffic Imbalance and Packet Drops with FQ‑CoDel](https://intelligence.thearchon.eu/guides/mitigating-traffic-imbalance-and-packet-drops-with-fqcodel) — AI, Networking · 2026-12-01
+- [Hiring AI Training Staff: Compliance, Security, and Practical Steps](https://intelligence.thearchon.eu/guides/hiring-ai-training-staff-compliance-security-and-practical-steps) — AI, Leadership & Organization · 2026-11-30
+- [CISA Known Exploited Vulnerabilities (KEV) Catalog](https://intelligence.thearchon.eu/guides/cisa-known-exploited-vulnerabilities-kev-catalog) — Cybersecurity · 2026-11-29
+- [Navigating Global AI & Justice Innovation](https://intelligence.thearchon.eu/guides/navigating-global-ai-justice-innovation) — AI, Cybersecurity, Governance · 2026-11-29
+- [Navigating AI Regulations: A Risk-Based Approach](https://intelligence.thearchon.eu/guides/navigating-ai-regulations-a-risk-based-approach) — IT Operations, AI, Governance · 2026-11-29
+- [AI‑Cybersecurity Lab03: Aligning AI Deployments with EU and US Guidance](https://intelligence.thearchon.eu/guides/aicybersecurity-lab03-aligning-ai-deployments-with-eu-and-us-guidance) — Cybersecurity, AI · 2026-11-29
 - [Reviewing Your Organization’s Cyber‑Resilience Maturity Before a Regulatory Audit](https://intelligence.thearchon.eu/guides/reviewing-your-organizations-cyberresilience-maturity-before-a-regulatory-audit) — Cybersecurity, Resilience · 2026-11-29
 - [Mapping Grocery Categories to USDA Nutrient Data](https://intelligence.thearchon.eu/guides/mapping-grocery-categories-to-usda-nutrient-data) — Cybersecurity, Governance · 2026-11-29
 - [Building a Global Vulnerability Dataset](https://intelligence.thearchon.eu/guides/building-a-global-vulnerability-dataset) — Cybersecurity · 2026-11-28
@@ -457,7 +504,10 @@ _Last generated: Thu, 03 Dec 2026 04:50:43 GMT (2026-12-03T04:50:43.722Z) · sou
 - [Why IT Service Management (ITSM) Is Essential for Modern Enterprises](https://intelligence.thearchon.eu/carousels/why-it-service-management-itsm-is-essential-for-modern-enterprises) — IT Operations, Governance, Resilience, Cloud, Cybersecurity · 2026-09-18
 - [AI Governance: Who Controls the AI Agent?](https://intelligence.thearchon.eu/carousels/ai-governance-who-controls-the-ai-agent) — AI, Governance, Cybersecurity, Resilience · 2026-09-18
 
-## Practical Intelligence (42)
+## Practical Intelligence (45)
+- [Comparison of Integration and Data Architecture Flaws](https://intelligence.thearchon.eu/comparisons/comparison-of-integration-and-data-architecture-flaws-2cff58) — IT Operations · 2026-12-05
+- [Network and Cloud Security Integration](https://intelligence.thearchon.eu/checklists/network-and-cloud-security-integration-b6546b) — Networking · 2026-12-05
+- [Mitigating Third-Party and Supply-Chain Cyber Risk](https://intelligence.thearchon.eu/quizzes/mitigating-third-party-and-supply-chain-cyber-risk-6ae1ef) — Cybersecurity · 2026-12-03
 - [Transition to Unified Zero‑Trust Security Architecture](https://intelligence.thearchon.eu/checklists/transition-to-unified-zero-trust-security-architecture-3ec244) — Networking · 2026-11-29
 - [Zero Trust Network Access (ZTNA)](https://intelligence.thearchon.eu/quizzes/zero-trust-network-access-ztna-3c2b86) — Networking · 2026-11-26
 - [VPN vs. ZTNA Architectural Models](https://intelligence.thearchon.eu/comparisons/vpn-vs-ztna-architectural-models-3c2630) — Networking · 2026-11-26
@@ -517,7 +567,35 @@ _Last generated: Thu, 03 Dec 2026 04:50:43 GMT (2026-12-03T04:50:43.722Z) · sou
 - [ManageEngine PAM360: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-pam360) — Identity, Cybersecurity, Governance
 - [ManageEngine ServiceDesk Plus: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-servicedesk-plus) — IT Operations, Governance
 
-## Other (256)
+## Other (284)
+- [Navigating AI Regulations: A Risk-Based Approach](https://intelligence.thearchon.eu/whiteboards/navigating-ai-regulations-a-risk-based-approach) — IT Operations, AI, Governance · 2026-12-06
+- [Mitigate Ivanti Connect Secure Zero‑Day (CVE‑2026‑104935) Exploitation](https://intelligence.thearchon.eu/whiteboards/mitigate-ivanti-connect-secure-zero-day-cve-2026-104935-exploitation) — Cybersecurity, IT Operations, Identity, Cloud · 2026-12-06
+- [AI Model Failure Atlas: Navigating Risks and Compliance](https://intelligence.thearchon.eu/whiteboards/ai-model-failure-atlas-navigating-risks-and-compliance-447ceb) — AI, Resilience, Governance, Cybersecurity · 2026-12-06
+- [AI Employee Feedback Governance Readiness](https://intelligence.thearchon.eu/whiteboards/ai-employee-feedback-governance-readiness) — Governance, AI · 2026-12-05
+- [Building Secure AI Agent Cybersecurity Datasets in 2026](https://intelligence.thearchon.eu/whiteboards/building-secure-ai-agent-cybersecurity-datasets-in-2026) — Cybersecurity, Governance, AI, IT Operations · 2026-12-05
+- [What to Verify Before Automating Identity Lifecycle with AI](https://intelligence.thearchon.eu/whiteboards/what-to-verify-before-automating-identity-lifecycle-with-ai) — Identity, AI, Governance, Cybersecurity · 2026-12-05
+- [Securing Multimodal Supply Chain Datasets and Control Systems](https://intelligence.thearchon.eu/playbooks/securing-multimodal-supply-chain-datasets-and-control-systems) — Cybersecurity, IT Operations, Resilience, Governance · 2026-12-04
+- [ARCHON Playbook: Respond to Vendor Security Advisory for Known Exploited Vulnerability](https://intelligence.thearchon.eu/playbooks/archon-playbook-respond-to-vendor-security-advisory-for-known-exploited-vulnerab) — Cybersecurity, IT Operations, Governance, Resilience · 2026-12-04
+- [Choosing an Organization‑Wide AI Model Explainability Process](https://intelligence.thearchon.eu/whiteboards/choosing-an-organization-wide-ai-model-explainability-process) — AI, Governance, Cybersecurity · 2026-12-04
+- [Securing Multimodal Supply Chain Datasets](https://intelligence.thearchon.eu/whiteboards/securing-multimodal-supply-chain-datasets) — Cybersecurity, AI, Governance · 2026-12-04
+- [Secure vs Vulnerable Code Pairs](https://intelligence.thearchon.eu/whiteboards/secure-vs-vulnerable-code-pairs) — Cybersecurity · 2026-12-04
+- [Privileged Account Compromise Playbook](https://intelligence.thearchon.eu/playbooks/privileged-account-compromise-playbook) — Cybersecurity, Identity, IT Operations · 2026-12-03
+- [AI Model Failure Atlas: Navigating Risks and Compliance](https://intelligence.thearchon.eu/whiteboards/ai-model-failure-atlas-navigating-risks-and-compliance) — AI, Governance, Cybersecurity, Resilience · 2026-12-03
+- [Verify Before Approving a Third‑Party Cloud Backup Service](https://intelligence.thearchon.eu/whiteboards/verify-before-approving-a-third-party-cloud-backup-service) — Cloud, Cybersecurity, Governance · 2026-12-03
+- [Assessing AI Agent Risks and Securing Deployments](https://intelligence.thearchon.eu/whiteboards/assessing-ai-agent-risks-and-securing-deployments) — AI, Cybersecurity, Resilience · 2026-12-03
+- [ARCHON Guide: AI Framework Compliance & Secure Development](https://intelligence.thearchon.eu/playbooks/archon-guide-ai-framework-compliance-secure-development) — Cybersecurity, AI, Governance · 2026-12-02
+- [Pre‑Automation Checklist for Critical Business Processes](https://intelligence.thearchon.eu/whiteboards/pre-automation-checklist-for-critical-business-processes) — Governance, Resilience · 2026-12-02
+- [Zero-Day Vulnerabilities & Threat Telemetry 2026](https://intelligence.thearchon.eu/whiteboards/zero-day-vulnerabilities-threat-telemetry-2026) — Cybersecurity, IT Operations, AI, Resilience, Governance · 2026-12-02
+- [Remediate Newly Added KEV Vulnerabilities](https://intelligence.thearchon.eu/whiteboards/remediate-newly-added-kev-vulnerabilities) — Cybersecurity, IT Operations, Governance · 2026-12-02
+- [Insider Threat / Anomalous Internal Activity Response](https://intelligence.thearchon.eu/whiteboards/insider-threat-anomalous-internal-activity-response) — Cybersecurity, Governance, Identity · 2026-12-01
+- [What to Check Before Outsourcing Your Incident Management Function](https://intelligence.thearchon.eu/whiteboards/what-to-check-before-outsourcing-your-incident-management-function) — Cybersecurity · 2026-12-01
+- [Hiring AI Training Staff: Compliance, Security, and Practical Steps](https://intelligence.thearchon.eu/playbooks/hiring-ai-training-staff-compliance-security-and-practical-steps) — Cybersecurity, AI, Governance, Leadership & Organization · 2026-12-01
+- [Defend Against Agentic Offensive Frameworks (AOF) Threats](https://intelligence.thearchon.eu/playbooks/defend-against-agentic-offensive-frameworks-aof-threats) — Cybersecurity, IT Operations, Governance, Resilience · 2026-12-01
+- [SEC 8-K Filings: Material Events by Item](https://intelligence.thearchon.eu/whiteboards/sec-8-k-filings-material-events-by-item) — Governance, Cybersecurity, IT Operations, AI · 2026-12-01
+- [Navigating AI Regulations and Threat Landscapes (2022-2026)](https://intelligence.thearchon.eu/whiteboards/navigating-ai-regulations-and-threat-landscapes-2022-2026) — AI, Governance · 2026-11-30
+- [How Fingerprint Recognition Works in Digital Security](https://intelligence.thearchon.eu/whiteboards/how-fingerprint-recognition-works-in-digital-security) — Cybersecurity, Governance, IT Operations, Identity · 2026-11-30
+- [Shift Critical Services to an Edge‑Computing Provider in Response to a Vendor Security Advisory](https://intelligence.thearchon.eu/whiteboards/shift-critical-services-to-an-edge-computing-provider-in-response-to-a-vendor-security-adv) — Cybersecurity, Cloud, Resilience, Governance, Leadership & Organization · 2026-11-30
+- [Curating Cyber Threat Data and Applying Recommended Mitigations](https://intelligence.thearchon.eu/playbooks/curating-cyber-threat-data-and-applying-recommended-mitigations) — Cybersecurity, Governance, Resilience · 2026-11-29
 - [Unmanaged / Non-Compliant Device Response](https://intelligence.thearchon.eu/whiteboards/unmanaged-non-compliant-device-response) — Cybersecurity, Identity · 2026-11-29
 - [Lost or Stolen Corporate Device Response](https://intelligence.thearchon.eu/whiteboards/lost-or-stolen-corporate-device-response) — Cybersecurity, IT Operations, Governance · 2026-11-29
 - [Assess LLM Safety Datasets for AI Act Compliance and NIST Guidance](https://intelligence.thearchon.eu/playbooks/assess-llm-safety-datasets-for-ai-act-compliance-and-nist-guidance) — AI, Governance, Cybersecurity · 2026-11-29
