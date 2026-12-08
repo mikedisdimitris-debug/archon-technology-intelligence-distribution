@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-07T16:52:23.631Z",
+  "generatedAt": "2026-12-08T16:33:38.231Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,133 +9,23 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 825,
+  "itemCount": 816,
   "familyCounts": {
     "Insights": 127,
-    "Guides": 183,
+    "Guides": 178,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
     "Practical Intelligence": 45,
     "Technology Evaluations": 14,
-    "Other": 288
+    "Other": 284
   },
   "latestItem": {
-    "title": "Unowned Technology Issue Recovery",
-    "url": "https://intelligence.thearchon.eu/whiteboards/unowned-technology-issue-recovery",
-    "publishedAt": "2026-12-07T06:24:42.000Z"
+    "title": "Kitesurf Browser Engine Updates WebMCP And Custom Elements Support",
+    "url": "https://intelligence.thearchon.eu/articles/kitesurf-browser-engine-updates-webmcp-and-custom-elements-support",
+    "publishedAt": "2026-12-06T22:01:23.000Z"
   },
   "items": [
-    {
-      "title": "Unowned Technology Issue Recovery",
-      "url": "https://intelligence.thearchon.eu/whiteboards/unowned-technology-issue-recovery",
-      "guid": "https://intelligence.thearchon.eu/whiteboards/unowned-technology-issue-recovery",
-      "family": "Other",
-      "domains": [
-        "Governance",
-        "IT Operations"
-      ],
-      "publishedAt": "2026-12-07T06:24:42.000Z",
-      "description": "A governance sequence for converting unresolved technology issues from shared discussion into explicit accountable remediation."
-    },
-    {
-      "title": "Module 14 Lab - Cybersecurity and AI Major Incident Playbook",
-      "url": "https://intelligence.thearchon.eu/playbooks/module-14-lab-cybersecurity-and-ai-major-incident-playbook",
-      "guid": "https://intelligence.thearchon.eu/playbooks/module-14-lab-cybersecurity-and-ai-major-incident-playbook",
-      "family": "Other",
-      "domains": [
-        "Cybersecurity",
-        "AI",
-        "Resilience",
-        "Governance"
-      ],
-      "publishedAt": "2026-12-07T05:45:51.000Z",
-      "description": "Execute coordinated response procedures and risk management for artificial intelligence and super intelligence incidents using established multi-agency frameworks."
-    },
-    {
-      "title": "Linux Kernel and Cloud High CVEs Guide",
-      "url": "https://intelligence.thearchon.eu/guides/linux-kernel-and-cloud-high-cves-guide",
-      "guid": "https://intelligence.thearchon.eu/guides/linux-kernel-and-cloud-high-cves-guide",
-      "family": "Guides",
-      "domains": [
-        "Cybersecurity",
-        "Cloud"
-      ],
-      "publishedAt": "2026-12-07T05:45:17.000Z",
-      "description": "Practical guidance for addressing high-severity vulnerabilities in cloud and Linux environments using authoritative catalog and framework sources."
-    },
-    {
-      "title": "Module 14 Lab - Cybersecurity and AI",
-      "url": "https://intelligence.thearchon.eu/guides/tyler-church-module-14-lab-cybersecurity-and-ai",
-      "guid": "https://intelligence.thearchon.eu/guides/tyler-church-module-14-lab-cybersecurity-and-ai",
-      "family": "Guides",
-      "domains": [
-        "Cybersecurity",
-        "AI"
-      ],
-      "publishedAt": "2026-12-07T05:45:02.000Z",
-      "description": "A practical guide for implementing cybersecurity measures, risk frameworks, and operational strategies for artificial intelligence systems based on guidelines from ENISA, NIST, and CISA."
-    },
-    {
-      "title": "Managing Critical 2025‑2026 Enterprise Software CVEs",
-      "url": "https://intelligence.thearchon.eu/guides/managing-critical-20252026-enterprise-software-cves",
-      "guid": "https://intelligence.thearchon.eu/guides/managing-critical-20252026-enterprise-software-cves",
-      "family": "Guides",
-      "domains": [
-        "Cybersecurity"
-      ],
-      "publishedAt": "2026-12-07T05:44:34.000Z",
-      "description": "A concise, vendor‑agnostic guide for enterprises to monitor, test, and remediate high‑severity software vulnerabilities disclosed in 2025‑2026 using publicly available government resources and best‑practice controls."
-    },
-    {
-      "title": "Governance Guide: Managing Web Framework and Database Risks with Dependency‑Track",
-      "url": "https://intelligence.thearchon.eu/guides/governance-guide-managing-web-framework-and-database-risks-with-dependencytrack",
-      "guid": "https://intelligence.thearchon.eu/guides/governance-guide-managing-web-framework-and-database-risks-with-dependencytrack",
-      "family": "Guides",
-      "domains": [
-        "Cybersecurity"
-      ],
-      "publishedAt": "2026-12-07T05:44:24.000Z",
-      "description": "Use OWASP Dependency‑Track to inventory, verify, and enforce policies for web frameworks and databases, while aligning with NIST AI RMF and EU AI Act risk‑based governance."
-    },
-    {
-      "title": "Threat Hunting and Detection Assessment",
-      "url": "https://intelligence.thearchon.eu/guides/threat-hunting-and-detection-assessment",
-      "guid": "https://intelligence.thearchon.eu/guides/threat-hunting-and-detection-assessment",
-      "family": "Guides",
-      "domains": [
-        "Cybersecurity",
-        "Governance",
-        "IT Operations",
-        "Identity"
-      ],
-      "publishedAt": "2026-12-07T05:44:15.000Z",
-      "description": "A guide on shifting from passive monitoring to proactive threat hunting to expose visibility gaps, test detection capabilities against emerging techniques, and mitigate automated and hands-on hacking threats."
-    },
-    {
-      "title": "Critical Java Vulnerability Patch Playbook",
-      "url": "https://intelligence.thearchon.eu/whiteboards/critical-java-vulnerability-patch-playbook",
-      "guid": "https://intelligence.thearchon.eu/whiteboards/critical-java-vulnerability-patch-playbook",
-      "family": "Other",
-      "domains": [
-        "Cybersecurity",
-        "IT Operations",
-        "Governance"
-      ],
-      "publishedAt": "2026-12-07T05:32:32.000Z",
-      "description": "Immediately identify and patch vulnerable Java installations, or apply compensating controls if patching is not feasible, and monitor for suspicious activity."
-    },
-    {
-      "title": "Cybersecurity Frameworks for Critical Infrastructure and Solopreneurs",
-      "url": "https://intelligence.thearchon.eu/whiteboards/cybersecurity-frameworks-for-critical-infrastructure-and-solopreneurs",
-      "guid": "https://intelligence.thearchon.eu/whiteboards/cybersecurity-frameworks-for-critical-infrastructure-and-solopreneurs",
-      "family": "Other",
-      "domains": [
-        "Cybersecurity"
-      ],
-      "publishedAt": "2026-12-07T05:24:55.000Z",
-      "description": "This guide outlines cybersecurity frameworks from CISA and NIST, designed to help critical infrastructure entities and solopreneurs reduce cyber risk."
-    },
     {
       "title": "Kitesurf Browser Engine Updates WebMCP And Custom Elements Support",
       "url": "https://intelligence.thearchon.eu/articles/kitesurf-browser-engine-updates-webmcp-and-custom-elements-support",
