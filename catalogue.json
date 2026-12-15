@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-10T20:45:51.487Z",
+  "generatedAt": "2026-12-15T10:45:11.896Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,23 +9,1071 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 816,
+  "itemCount": 901,
   "familyCounts": {
-    "Insights": 127,
-    "Guides": 178,
+    "Insights": 133,
+    "Guides": 217,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
-    "Practical Intelligence": 45,
+    "Practical Intelligence": 48,
     "Technology Evaluations": 14,
-    "Other": 284
+    "Other": 321
   },
   "latestItem": {
-    "title": "Kitesurf Browser Engine Updates WebMCP And Custom Elements Support",
-    "url": "https://intelligence.thearchon.eu/articles/kitesurf-browser-engine-updates-webmcp-and-custom-elements-support",
-    "publishedAt": "2026-12-06T22:01:23.000Z"
+    "title": "Verifying a Third‑Party Incident‑Response Partner",
+    "url": "https://intelligence.thearchon.eu/guides/verifying-a-thirdparty-incidentresponse-partner",
+    "publishedAt": "2026-12-15T09:01:05.000Z"
   },
   "items": [
+    {
+      "title": "Verifying a Third‑Party Incident‑Response Partner",
+      "url": "https://intelligence.thearchon.eu/guides/verifying-a-thirdparty-incidentresponse-partner",
+      "guid": "https://intelligence.thearchon.eu/guides/verifying-a-thirdparty-incidentresponse-partner",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-15T09:01:05.000Z",
+      "description": "A concise, decision‑focused guide to ensure a potential incident‑response partner aligns with recognized cybersecurity performance goals and can address emerging AI‑driven threats."
+    },
+    {
+      "title": "Crisis Technology Communication Activation",
+      "url": "https://intelligence.thearchon.eu/whiteboards/crisis-technology-communication-activation",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/crisis-technology-communication-activation",
+      "family": "Other",
+      "domains": [
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-15T06:21:37.000Z",
+      "description": "Operational response playbook for crisis technology communication activation, with accountable containment, evidence preservation and controlled recovery."
+    },
+    {
+      "title": "AI Security and Regulatory Risk Guide",
+      "url": "https://intelligence.thearchon.eu/guides/ai-security-and-regulatory-risk-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/ai-security-and-regulatory-risk-guide",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-15T05:43:20.000Z",
+      "description": "A practical guide based on current AI security developments and regulatory risk frameworks."
+    },
+    {
+      "title": "Accessing Official EU News Updates",
+      "url": "https://intelligence.thearchon.eu/guides/accessing-official-eu-news-updates",
+      "guid": "https://intelligence.thearchon.eu/guides/accessing-official-eu-news-updates",
+      "family": "Guides",
+      "domains": [
+        "Governance",
+        "Leadership & Organization"
+      ],
+      "publishedAt": "2026-12-15T05:42:47.000Z",
+      "description": "Learn how to locate, filter, and use official EU news sources for accurate information on policies, legislation, and events."
+    },
+    {
+      "title": "DDoS / Traffic Flood Response",
+      "url": "https://intelligence.thearchon.eu/whiteboards/ddos-traffic-flood-response",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/ddos-traffic-flood-response",
+      "family": "Other",
+      "domains": [
+        "Networking",
+        "Cybersecurity",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-15T05:34:19.000Z",
+      "description": "Joint SOC/NOC response for denial-of-service or traffic-flood conditions, covering validation, mitigation activation, provider coordination, service protection, and evidence capture."
+    },
+    {
+      "title": "Account / Credential Compromise Response",
+      "url": "https://intelligence.thearchon.eu/whiteboards/account-credential-compromise-response",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/account-credential-compromise-response",
+      "family": "Other",
+      "domains": [
+        "Identity",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-15T05:24:07.000Z",
+      "description": "SOC response for suspected compromised user or privileged credentials, including session containment, authentication recovery, access review, lateral-movement scoping, and evidence capture."
+    },
+    {
+      "title": "Deploying DeepSeek V4.1 Flash 1214 on Workers AI",
+      "url": "https://intelligence.thearchon.eu/articles/deploying-deepseek-v4-1-flash-1214-on-workers-ai",
+      "guid": "https://intelligence.thearchon.eu/articles/deploying-deepseek-v4-1-flash-1214-on-workers-ai",
+      "family": "Insights",
+      "domains": [
+        "AI",
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-14T21:46:14.000Z",
+      "description": "Learn how to integrate the latest DeepSeek multimodal model into your infrastructure. This guide covers performance updates, pricing, and rate limit tiers."
+    },
+    {
+      "title": "Evaluating Mobile Driver’s License (mDL) APIs",
+      "url": "https://intelligence.thearchon.eu/playbooks/evaluating-mobile-drivers-license-mdl-apis",
+      "guid": "https://intelligence.thearchon.eu/playbooks/evaluating-mobile-drivers-license-mdl-apis",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Identity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-14T17:43:36.000Z",
+      "description": "Assess the feasibility of integrating mobile driver's licenses (mDLs) for online transactions using NIST Special Publication 1800-42 resources."
+    },
+    {
+      "title": "How to Test That a Backup Can Actually Be Restored",
+      "url": "https://intelligence.thearchon.eu/guides/how-to-test-that-a-backup-can-actually-be-restored",
+      "guid": "https://intelligence.thearchon.eu/guides/how-to-test-that-a-backup-can-actually-be-restored",
+      "family": "Guides",
+      "domains": [
+        "Resilience",
+        "IT Operations",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-14T09:01:10.000Z",
+      "description": "Ensuring backups are usable is essential for resilience. Follow these vendor‑agnostic actions to test restoration, confirm data integrity, and maintain reliable recovery practices."
+    },
+    {
+      "title": "Organizational Impact Checklist for Generative AI in Customer Support",
+      "url": "https://intelligence.thearchon.eu/whiteboards/organizational-impact-checklist-for-generative-ai-in-customer-support",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/organizational-impact-checklist-for-generative-ai-in-customer-support",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Governance",
+        "Leadership & Organization"
+      ],
+      "publishedAt": "2026-12-14T06:30:13.000Z",
+      "description": "A concise, vendor‑agnostic guide to evaluate the organisational consequences of introducing generative AI tools for customer support, aligned with the EU AI Act, shadow‑AI risks, and emerging AI ethics standards."
+    },
+    {
+      "title": "Evaluating Mobile Driver’s License (mDL) APIs in 2026",
+      "url": "https://intelligence.thearchon.eu/guides/evaluating-mobile-drivers-license-mdl-apis-in-2026",
+      "guid": "https://intelligence.thearchon.eu/guides/evaluating-mobile-drivers-license-mdl-apis-in-2026",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-14T05:44:45.000Z",
+      "description": "A concise guide for organizations considering integration of mobile driver’s license APIs. It combines NIST’s 2026 findings on mDL adoption with the EU AI Act’s risk‑based approach to ensure secure, compliant deployments."
+    },
+    {
+      "title": "AI Speakers Governance Axis Map — Mexico 2026",
+      "url": "https://intelligence.thearchon.eu/guides/ai-speakers-governance-axis-map-mexico-2026",
+      "guid": "https://intelligence.thearchon.eu/guides/ai-speakers-governance-axis-map-mexico-2026",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-14T05:44:03.000Z",
+      "description": "A practical guide to mapping AI governance, risk tiers, and accountability standards based on international principles and risk-based regulatory frameworks."
+    },
+    {
+      "title": "Universal MCP: DevOps & IT Security APIs Guide",
+      "url": "https://intelligence.thearchon.eu/guides/universal-mcp-devops-it-security-apis-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/universal-mcp-devops-it-security-apis-guide",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-14T05:43:43.000Z",
+      "description": "A practical guide focused on securing APIs and microservices-based application systems using OWASP API Security and NIST guidelines."
+    },
+    {
+      "title": "Securing Universal MCP E‑Commerce & Retail APIs",
+      "url": "https://intelligence.thearchon.eu/guides/securing-universal-mcp-ecommerce-retail-apis",
+      "guid": "https://intelligence.thearchon.eu/guides/securing-universal-mcp-ecommerce-retail-apis",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-14T05:43:24.000Z",
+      "description": "APIs power modern retail experiences but expose PII and business logic, making them prime attack targets. This guide distills OWASP’s API Security Top 10 2023 and NIST’s micro‑service security recommendations into concise actions you can apply today."
+    },
+    {
+      "title": "Managing Critical 2025‑2026 Enterprise Software CVEs",
+      "url": "https://intelligence.thearchon.eu/whiteboards/managing-critical-2025-2026-enterprise-software-cves",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/managing-critical-2025-2026-enterprise-software-cves",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-14T05:27:00.000Z",
+      "description": "A concise, vendor‑agnostic guide for enterprises to monitor, test, and remediate high‑severity software vulnerabilities disclosed in 2025‑2026 using publicly available government resources and best‑practice controls."
+    },
+    {
+      "title": "Before Pasting Data Into AI",
+      "url": "https://intelligence.thearchon.eu/whiteboards/before-pasting-data-into-ai",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/before-pasting-data-into-ai",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-14T05:18:41.000Z",
+      "description": "A point-of-use sequence for deciding whether information can safely be entered into an AI tool by checking classification, secrets, minimization, tool approval, and human accountability."
+    },
+    {
+      "title": "Reviewing Cloud‑Vendor Disaster‑Recovery Plans for Business Continuity",
+      "url": "https://intelligence.thearchon.eu/guides/reviewing-cloudvendor-disasterrecovery-plans-for-business-continuity",
+      "guid": "https://intelligence.thearchon.eu/guides/reviewing-cloudvendor-disasterrecovery-plans-for-business-continuity",
+      "family": "Guides",
+      "domains": [
+        "Cloud",
+        "Resilience",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-13T09:01:15.000Z",
+      "description": "Use the NCSC cloud security principles and CSA compliance tools to evaluate whether a cloud provider’s disaster‑recovery (DR) plan will keep your services running during an outage."
+    },
+    {
+      "title": "Standing Privilege vs Just‑In‑Time Access",
+      "url": "https://intelligence.thearchon.eu/comparisons/standing-privilege-vs-just-in-time-access-b52b7c",
+      "guid": "https://intelligence.thearchon.eu/comparisons/standing-privilege-vs-just-in-time-access-b52b7c",
+      "family": "Practical Intelligence",
+      "domains": [
+        "Identity"
+      ],
+      "publishedAt": "2026-12-13T08:00:21.000Z",
+      "description": "Built from 3 related articles on Identity."
+    },
+    {
+      "title": "Vulnerability Exception Handling",
+      "url": "https://intelligence.thearchon.eu/whiteboards/vulnerability-exception-handling",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/vulnerability-exception-handling",
+      "family": "Other",
+      "domains": [
+        "Governance"
+      ],
+      "publishedAt": "2026-12-13T06:21:45.000Z",
+      "description": "Operational response playbook for vulnerability exception handling, with accountable containment, evidence preservation and controlled recovery."
+    },
+    {
+      "title": "ARCHON Guide: Mitigating Automated and Hands-on Cyber Threats",
+      "url": "https://intelligence.thearchon.eu/playbooks/archon-guide-mitigating-automated-and-hands-on-cyber-threats",
+      "guid": "https://intelligence.thearchon.eu/playbooks/archon-guide-mitigating-automated-and-hands-on-cyber-threats",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Identity",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-13T05:44:07.000Z",
+      "description": "Mitigate automated and hands-on threats from state-linked actors by disabling unused services, sanitizing web inputs, and enforcing multifactor authentication."
+    },
+    {
+      "title": "ARCHON Guide: Mitigating Automated and Hands-on Cyber Threats",
+      "url": "https://intelligence.thearchon.eu/guides/archon-guide-mitigating-automated-and-hands-on-cyber-threats",
+      "guid": "https://intelligence.thearchon.eu/guides/archon-guide-mitigating-automated-and-hands-on-cyber-threats",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-13T05:43:16.000Z",
+      "description": "A guide for organizations to defend against combined automated scanning and hands-on exploitation techniques targeting critical infrastructure and sensitive data."
+    },
+    {
+      "title": "Corporate AI Risk Monitoring – A Multi‑Flag Approach (2026)",
+      "url": "https://intelligence.thearchon.eu/guides/corporate-ai-risk-monitoring-a-multiflag-approach-2026",
+      "guid": "https://intelligence.thearchon.eu/guides/corporate-ai-risk-monitoring-a-multiflag-approach-2026",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI",
+        "Governance",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-13T05:43:05.000Z",
+      "description": "A concise, vendor‑agnostic guide for organisations to flag, assess and monitor AI‑related corporate risks using the EU AI Act’s risk levels, the NIST Super‑Intelligence Risk Management Framework, and the NCSC’s 10‑step cyber‑security baseline."
+    },
+    {
+      "title": "Building a Global Vulnerability Dataset",
+      "url": "https://intelligence.thearchon.eu/whiteboards/building-a-global-vulnerability-dataset",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/building-a-global-vulnerability-dataset",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-13T05:28:58.000Z",
+      "description": "A practical guide to creating an open, community‑driven vulnerability dataset by using IETF’s transparent vulnerability reporting process and the OWASP GenAI Top 10 for LLM applications."
+    },
+    {
+      "title": "Leakage‑Safe Benchmark Using CISA Performance Goals",
+      "url": "https://intelligence.thearchon.eu/whiteboards/leakage-safe-benchmark-using-cisa-performance-goals",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/leakage-safe-benchmark-using-cisa-performance-goals",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-13T05:21:03.000Z",
+      "description": "Apply CISA’s voluntary Cross‑Sector Cybersecurity Performance Goals (CPGs) as a baseline to reduce data‑leakage risk, and close skill gaps with NIST‑funded workforce development resources."
+    },
+    {
+      "title": "Enabling Search For Agents Using The Cloudflare API",
+      "url": "https://intelligence.thearchon.eu/articles/enabling-search-for-agents-using-the-cloudflare-api",
+      "guid": "https://intelligence.thearchon.eu/articles/enabling-search-for-agents-using-the-cloudflare-api",
+      "family": "Insights",
+      "domains": [
+        "AI",
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-12T21:16:07.000Z",
+      "description": "Learn how to enable Search for Agents programmatically using the Cloudflare API. This update allows technical teams to configure AI Search instances across any namespace."
+    },
+    {
+      "title": "PhishFuzzer Machine Wars Email Dataset 2026 Regulatory Compliance Playbook",
+      "url": "https://intelligence.thearchon.eu/playbooks/phishfuzzer-machine-wars-email-dataset-2026-regulatory-compliance-playbook",
+      "guid": "https://intelligence.thearchon.eu/playbooks/phishfuzzer-machine-wars-email-dataset-2026-regulatory-compliance-playbook",
+      "family": "Other",
+      "domains": [
+        "Governance",
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-12T17:43:54.000Z",
+      "description": "Comply with AI Act risk classifications and regulatory guidelines when handling email datasets and AI systems by reviewing applicability and risk levels."
+    },
+    {
+      "title": "Universal MCP: Business Operations APIs",
+      "url": "https://intelligence.thearchon.eu/guides/universal-mcp-business-operations-apis",
+      "guid": "https://intelligence.thearchon.eu/guides/universal-mcp-business-operations-apis",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-12T17:43:19.000Z",
+      "description": "Establish a continually updated record of operational technology assets and implement robust incident response capabilities based on joint international guidance."
+    },
+    {
+      "title": "Managing Tech Outages and Incidents",
+      "url": "https://intelligence.thearchon.eu/guides/managing-tech-outages-and-incidents",
+      "guid": "https://intelligence.thearchon.eu/guides/managing-tech-outages-and-incidents",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-12T17:42:38.000Z",
+      "description": "Tech outages are inevitable. This guide shows how to build a solid incident response capability, understand critical dependencies, and act decisively when an outage occurs."
+    },
+    {
+      "title": "Evaluating Identity‑Proofing Methods for Remote Employee Onboarding",
+      "url": "https://intelligence.thearchon.eu/guides/evaluating-identityproofing-methods-for-remote-employee-onboarding",
+      "guid": "https://intelligence.thearchon.eu/guides/evaluating-identityproofing-methods-for-remote-employee-onboarding",
+      "family": "Guides",
+      "domains": [
+        "Identity"
+      ],
+      "publishedAt": "2026-12-12T09:01:06.000Z",
+      "description": "Remote onboarding demands identity‑proofing that meets federal digital‑identity standards, adds multi‑factor protection, and can support modern passwordless options. This guide walks you through quick decisions, concrete actions, and final checks to choose a method that is secure, compliant, and user‑friendly."
+    },
+    {
+      "title": "Cloud Resilience and Risk Mitigation Checklist",
+      "url": "https://intelligence.thearchon.eu/checklists/cloud-resilience-and-risk-mitigation-checklist-75aaca",
+      "guid": "https://intelligence.thearchon.eu/checklists/cloud-resilience-and-risk-mitigation-checklist-75aaca",
+      "family": "Practical Intelligence",
+      "domains": [
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-12T08:00:18.000Z",
+      "description": "Built from 3 related articles on Cloud."
+    },
+    {
+      "title": "Reduced-Workforce Continuity Readiness",
+      "url": "https://intelligence.thearchon.eu/whiteboards/reduced-workforce-continuity-readiness",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/reduced-workforce-continuity-readiness",
+      "family": "Other",
+      "domains": [
+        "Resilience",
+        "IT Operations",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-12T06:24:09.000Z",
+      "description": "A resilience sequence for ensuring critical services and decisions remain executable during predictable periods of reduced workforce availability."
+    },
+    {
+      "title": "Risk‑Managed Use of AI Datasets for Intelligent Resource Management",
+      "url": "https://intelligence.thearchon.eu/guides/riskmanaged-use-of-ai-datasets-for-intelligent-resource-management",
+      "guid": "https://intelligence.thearchon.eu/guides/riskmanaged-use-of-ai-datasets-for-intelligent-resource-management",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Networking",
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-12T05:42:38.000Z",
+      "description": "A concise, vendor‑agnostic guide to ensure AI‑driven resource‑management datasets for next‑generation communications are evaluated against proven risk‑management frameworks and cyber‑security best practices."
+    },
+    {
+      "title": "Critical ASP.NET/.NET Framework Vulnerabilities – Immediate Patch and Mitigation Playbook",
+      "url": "https://intelligence.thearchon.eu/playbooks/critical-aspnetnet-framework-vulnerabilities-immediate-patch-and-mitigation-play",
+      "guid": "https://intelligence.thearchon.eu/playbooks/critical-aspnetnet-framework-vulnerabilities-immediate-patch-and-mitigation-play",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-12T05:30:55.000Z",
+      "description": "Apply the latest .NET Framework and Windows updates to all IIS/ASP.NET servers, verify installation, and implement compensating controls if patching cannot be done immediately."
+    },
+    {
+      "title": "Zero‑Trust Readiness Assessment for Legacy Applications",
+      "url": "https://intelligence.thearchon.eu/whiteboards/zero-trust-readiness-assessment-for-legacy-applications",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/zero-trust-readiness-assessment-for-legacy-applications",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Identity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-12T05:25:30.000Z",
+      "description": "Use the NCSC’s eight Zero‑Trust design principles and NIST’s guidance to evaluate whether a legacy app can be brought into a Zero‑Trust environment."
+    },
+    {
+      "title": "Using Vercel Priority Projects Beta for Bot and Traffic Controls",
+      "url": "https://intelligence.thearchon.eu/whiteboards/using-vercel-priority-projects-beta-for-bot-and-traffic-controls",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/using-vercel-priority-projects-beta-for-bot-and-traffic-controls",
+      "family": "Other",
+      "domains": [
+        "Networking",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-12T05:18:43.000Z",
+      "description": "Priority Projects entered public beta on 19 November 2026 and is offered to Vercel Pro and Enterprise teams."
+    },
+    {
+      "title": "Speed Insights Filters Bot Traffic with Vercel Bot Management",
+      "url": "https://intelligence.thearchon.eu/articles/speed-insights-filters-bot-traffic-with-vercel-bot-management",
+      "guid": "https://intelligence.thearchon.eu/articles/speed-insights-filters-bot-traffic-with-vercel-bot-management",
+      "family": "Insights",
+      "domains": [
+        "Cloud",
+        "Cybersecurity",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-11T21:45:57.000Z",
+      "description": "Speed Insights now uses Vercel Bot Management to strip known crawlers and headless browsers from Core Web Vitals calculations, giving a clearer view of real user performance. No configuration change is needed, and the feature is included on every plan."
+    },
+    {
+      "title": "Evaluating Orbital Compute & Space Data Center Trackers: Security & Privacy Checklist",
+      "url": "https://intelligence.thearchon.eu/guides/evaluating-orbital-compute-space-data-center-trackers-security-privacy-checklist",
+      "guid": "https://intelligence.thearchon.eu/guides/evaluating-orbital-compute-space-data-center-trackers-security-privacy-checklist",
+      "family": "Guides",
+      "domains": [
+        "Cloud",
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-11T17:44:28.000Z",
+      "description": "A concise, vendor‑agnostic guide to help you decide whether an orbital compute or space‑based data‑center service meets recognized cloud security standards and U.S. privacy obligations."
+    },
+    {
+      "title": "ITSM Maturity Assessment & Transformation Roadmap 2026",
+      "url": "https://intelligence.thearchon.eu/whiteboards/itsm-maturity-assessment-transformation-roadmap-2026",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/itsm-maturity-assessment-transformation-roadmap-2026",
+      "family": "Other",
+      "domains": [
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-11T06:23:34.000Z",
+      "description": "A Strategic Framework for the Greek Enterprise Ecosystem — Version 1.0, April 2026"
+    },
+    {
+      "title": "Evaluating Open Security Questions for Software Components",
+      "url": "https://intelligence.thearchon.eu/guides/evaluating-open-security-questions-for-software-components",
+      "guid": "https://intelligence.thearchon.eu/guides/evaluating-open-security-questions-for-software-components",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Identity"
+      ],
+      "publishedAt": "2026-12-11T05:43:03.000Z",
+      "description": "A concise, vendor‑agnostic guide for deciding whether to proceed with, pause, or investigate further when you encounter open security questions about Java runtimes or OpenID Connect implementations."
+    },
+    {
+      "title": "Governance Guide for Privacy‑Native Blurred Environments (POC)",
+      "url": "https://intelligence.thearchon.eu/guides/governance-guide-for-privacynative-blurred-environments-poc",
+      "guid": "https://intelligence.thearchon.eu/guides/governance-guide-for-privacynative-blurred-environments-poc",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-11T05:42:46.000Z",
+      "description": "Use Zero Trust tenets to replace network‑based trust with identity‑based policies, and align the resulting architecture with European data‑protection expectations."
+    },
+    {
+      "title": "Using Machine Learning to Detect Phishing Websites",
+      "url": "https://intelligence.thearchon.eu/whiteboards/using-machine-learning-to-detect-phishing-websites",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/using-machine-learning-to-detect-phishing-websites",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-11T05:33:25.000Z",
+      "description": "Machine learning can help identify phishing sites, but you must follow secure AI development practices and comply with the EU AI Act’s risk rules."
+    },
+    {
+      "title": "Cloud IAM Wildcard & Privilege Escalation Bench",
+      "url": "https://intelligence.thearchon.eu/whiteboards/cloud-iam-wildcard-privilege-escalation-bench",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/cloud-iam-wildcard-privilege-escalation-bench",
+      "family": "Other",
+      "domains": [
+        "Cloud",
+        "Identity",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-11T05:23:42.000Z",
+      "description": "Wildcard permissions in Cloud IAM can lead to privilege escalation, allowing unauthorized access or actions."
+    },
+    {
+      "title": "Guide to Digital Services and Cybersecurity Risk Management",
+      "url": "https://intelligence.thearchon.eu/guides/guide-to-digital-services-and-cybersecurity-risk-management",
+      "guid": "https://intelligence.thearchon.eu/guides/guide-to-digital-services-and-cybersecurity-risk-management",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Cloud",
+        "IT Operations",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-10T17:44:41.000Z",
+      "description": "An overview of foundational cybersecurity steps and digital service standards for organizations and technical staff."
+    },
+    {
+      "title": "Readiness Architecture for High‑Risk AI Systems",
+      "url": "https://intelligence.thearchon.eu/playbooks/readiness-architecture-for-highrisk-ai-systems",
+      "guid": "https://intelligence.thearchon.eu/playbooks/readiness-architecture-for-highrisk-ai-systems",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "AI",
+        "Governance",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-10T17:44:18.000Z",
+      "description": "Implement immediate containment, evidence preservation, and hardened defensive controls for high‑risk AI agents, then verify and restore operations."
+    },
+    {
+      "title": "Readiness Architecture for High‑Risk AI Systems",
+      "url": "https://intelligence.thearchon.eu/guides/readiness-architecture-for-highrisk-ai-systems",
+      "guid": "https://intelligence.thearchon.eu/guides/readiness-architecture-for-highrisk-ai-systems",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Resilience",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-10T17:42:50.000Z",
+      "description": "A concise, vendor‑agnostic guide that combines CISA’s core practices for super‑intelligence incident readiness with NCSC’s hardening recommendations. Follow these actions, decisions, and checks to limit AI agent access, monitor for unexpected behavior, preserve evidence, and validate containment before resuming operations."
+    },
+    {
+      "title": "Reviewing Network Segmentation Effectiveness After a Major Architecture Change",
+      "url": "https://intelligence.thearchon.eu/guides/reviewing-network-segmentation-effectiveness-after-a-major-architecture-change",
+      "guid": "https://intelligence.thearchon.eu/guides/reviewing-network-segmentation-effectiveness-after-a-major-architecture-change",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Networking"
+      ],
+      "publishedAt": "2026-12-10T09:01:16.000Z",
+      "description": "A concise, vendor‑agnostic guide to confirm that your network segmentation still enforces least‑privilege, granular controls and provides the visibility needed to stop sophisticated attack paths after a redesign."
+    },
+    {
+      "title": "Identity and Technology Lifecycle Governance",
+      "url": "https://intelligence.thearchon.eu/quizzes/identity-and-technology-lifecycle-governance-815d79",
+      "guid": "https://intelligence.thearchon.eu/quizzes/identity-and-technology-lifecycle-governance-815d79",
+      "family": "Practical Intelligence",
+      "domains": [
+        "Identity"
+      ],
+      "publishedAt": "2026-12-10T08:00:31.000Z",
+      "description": "Built from 3 related articles on Identity."
+    },
+    {
+      "title": "From Chaos to Compliance: The New ITSM Reality",
+      "url": "https://intelligence.thearchon.eu/whiteboards/from-chaos-to-compliance-the-new-itsm-reality",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/from-chaos-to-compliance-the-new-itsm-reality",
+      "family": "Other",
+      "domains": [
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-10T06:26:24.000Z",
+      "description": "The Greek ITSM market has reached a paradoxical point: an oversaturation of “ticket systems” but a complete lack of operational maturity."
+    },
+    {
+      "title": "Assessing Organizational Readiness for a Zero‑Trust Culture Shift",
+      "url": "https://intelligence.thearchon.eu/whiteboards/assessing-organizational-readiness-for-a-zero-trust-culture-shift",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/assessing-organizational-readiness-for-a-zero-trust-culture-shift",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "Leadership & Organization"
+      ],
+      "publishedAt": "2026-12-10T05:30:03.000Z",
+      "description": "Use the CISA Zero Trust Maturity Model and NCSC’s practical steps to gauge whether your organization’s people, processes, and policies are prepared for the cultural change zero‑trust demands."
+    },
+    {
+      "title": "Security Architecture for AI-Powered Coding Assistants",
+      "url": "https://intelligence.thearchon.eu/whiteboards/security-architecture-for-ai-powered-coding-assistants",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/security-architecture-for-ai-powered-coding-assistants",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "AI",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-10T05:22:07.000Z",
+      "description": "A concise, vendor‑agnostic guide to designing, building, deploying and operating a coding‑assistant that protects user data, meets regulatory risk standards, and avoids prohibited AI practices."
+    },
+    {
+      "title": "Using Vercel Board MCP Events for Real‑Time Agent Integration",
+      "url": "https://intelligence.thearchon.eu/articles/using-vercel-board-mcp-events-for-real-time-agent-integration",
+      "guid": "https://intelligence.thearchon.eu/articles/using-vercel-board-mcp-events-for-real-time-agent-integration",
+      "family": "Insights",
+      "domains": [
+        "AI",
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-09T21:45:55.000Z",
+      "description": "Vercel Board now emits MCP Events, letting agents subscribe to boards, channels, or threads instead of polling. By calling the events/subscribe endpoint you can receive webhooks for message posts, edits, and deletions in a single ordered log."
+    },
+    {
+      "title": "Guardrails for Advanced LLM Evaluation",
+      "url": "https://intelligence.thearchon.eu/whiteboards/guardrails-for-advanced-llm-evaluation",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/guardrails-for-advanced-llm-evaluation",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-09T06:27:33.000Z",
+      "description": "A concise, decision‑oriented guide to evaluate large language models (LLMs) against the EU AI Act’s risk‑based rules and the NIST AI Risk Management Framework’s trustworthiness criteria."
+    },
+    {
+      "title": "GreenGuard C - Multi-Agent Security System",
+      "url": "https://intelligence.thearchon.eu/guides/greenguard-c-multi-agent-security-system",
+      "guid": "https://intelligence.thearchon.eu/guides/greenguard-c-multi-agent-security-system",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-09T05:43:35.000Z",
+      "description": "A guide to defending against agentic cyber attacks, managing AI token consumption, and transitioning to a continuous-monitor-and-update security model for AI systems."
+    },
+    {
+      "title": "CYB 456-Assignment 8: Analyzing Cybersecurity Data",
+      "url": "https://intelligence.thearchon.eu/guides/cyb-456-assignment-8-analyzing-cybersecurity-data",
+      "guid": "https://intelligence.thearchon.eu/guides/cyb-456-assignment-8-analyzing-cybersecurity-data",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-09T05:43:19.000Z",
+      "description": "An architectural guide for analyzing cybersecurity data using foundational cyber hygiene, adversary tactics, and standardized workforce frameworks."
+    },
+    {
+      "title": "Pre‑Selection Checklist for a Vendor‑Neutral Network‑Segmentation Model",
+      "url": "https://intelligence.thearchon.eu/whiteboards/pre-selection-checklist-for-a-vendor-neutral-network-segmentation-model",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/pre-selection-checklist-for-a-vendor-neutral-network-segmentation-model",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Networking"
+      ],
+      "publishedAt": "2026-12-09T05:38:19.000Z",
+      "description": "Use this guide to verify that a network‑segmentation approach is truly vendor‑neutral, supports the CIS Critical Security Controls, and follows Zero Trust principles of least‑privilege, granular per‑request access, and continuous."
+    },
+    {
+      "title": "Privileged Access Hardening Readiness",
+      "url": "https://intelligence.thearchon.eu/whiteboards/privileged-access-hardening-readiness",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/privileged-access-hardening-readiness",
+      "family": "Other",
+      "domains": [
+        "Identity",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-09T05:24:38.000Z",
+      "description": "Operational sequence for reducing standing administrative privilege and strengthening privileged authentication, elevation, credential handling, and session evidence."
+    },
+    {
+      "title": "Implementing Guardrails and Human-in-the-Loop for Trustworthy AI",
+      "url": "https://intelligence.thearchon.eu/playbooks/implementing-guardrails-and-human-in-the-loop-for-trustworthy-ai",
+      "guid": "https://intelligence.thearchon.eu/playbooks/implementing-guardrails-and-human-in-the-loop-for-trustworthy-ai",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "AI",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-08T17:45:00.000Z",
+      "description": "Establish risk-based evaluations, activity logging, and documentation for AI systems to address regulatory frameworks and ensure trustworthy AI practices."
+    },
+    {
+      "title": "Siemens Desigo CC and Siveillance Control OpenJDK Vulnerability Management",
+      "url": "https://intelligence.thearchon.eu/playbooks/siemens-desigo-cc-and-siveillance-control-openjdk-vulnerability-management",
+      "guid": "https://intelligence.thearchon.eu/playbooks/siemens-desigo-cc-and-siveillance-control-openjdk-vulnerability-management",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-08T17:44:13.000Z",
+      "description": "Address CVE-2026-114938 ('Java4Shell') affecting Siemens Desigo CC and Siveillance Control products by applying vendor mitigations until fixes are available."
+    },
+    {
+      "title": "Mitigate Hitachi Energy RTU500 series CMU Vulnerabilities",
+      "url": "https://intelligence.thearchon.eu/playbooks/mitigate-hitachi-energy-rtu500-series-cmu-vulnerabilities",
+      "guid": "https://intelligence.thearchon.eu/playbooks/mitigate-hitachi-energy-rtu500-series-cmu-vulnerabilities",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-08T17:44:03.000Z",
+      "description": "Identify RTU500 CMU devices with vulnerable firmware, apply the vendor‑provided update to version 13.9.2, and verify remediation."
+    },
+    {
+      "title": "Evaluating Synthetic AI Benchmarks for Security Use",
+      "url": "https://intelligence.thearchon.eu/guides/evaluating-synthetic-ai-benchmarks-for-security-use",
+      "guid": "https://intelligence.thearchon.eu/guides/evaluating-synthetic-ai-benchmarks-for-security-use",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-08T17:43:51.000Z",
+      "description": "Synthetic benchmarks can reveal how frontier AI models behave in adversarial scenarios. This guide helps you decide whether to adopt such a benchmark by aligning it with the NCSC’s observations of AI capability, the EU AI Act’s risk‑based rules, and NIST’s AI Risk Management Framework."
+    },
+    {
+      "title": "The Hidden Cost of AI: When Intelligence Fails, Who Pays?",
+      "url": "https://intelligence.thearchon.eu/articles/the-hidden-cost-of-ai-when-intelligence-fails-who-pays",
+      "guid": "https://intelligence.thearchon.eu/articles/the-hidden-cost-of-ai-when-intelligence-fails-who-pays",
+      "family": "Insights",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-08T09:45:00.000Z",
+      "description": "Six Months of Real-World Experience, Repeated Failures, Hidden Costs and the Question of Accountability."
+    },
+    {
+      "title": "Reviewing Vendor‑Provided Cloud‑Native Security Controls for Compliance",
+      "url": "https://intelligence.thearchon.eu/guides/reviewing-vendorprovided-cloudnative-security-controls-for-compliance",
+      "guid": "https://intelligence.thearchon.eu/guides/reviewing-vendorprovided-cloudnative-security-controls-for-compliance",
+      "family": "Guides",
+      "domains": [
+        "Cloud",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-08T09:01:08.000Z",
+      "description": "Step‑by‑step actions to evaluate a cloud vendor’s native security controls against the UK NCSC cloud security principles and NIST’s public‑cloud security guidance, helping you decide whether to accept, request changes, or reject the controls."
+    },
+    {
+      "title": "Mapping Grocery Categories to USDA Nutrient Data",
+      "url": "https://intelligence.thearchon.eu/whiteboards/mapping-grocery-categories-to-usda-nutrient-data",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/mapping-grocery-categories-to-usda-nutrient-data",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-08T06:25:58.000Z",
+      "description": "Learn how to locate, extract, and maintain USDA nutrient information for any grocery category using FoodData Central’s searchable databases and API."
+    },
+    {
+      "title": "ARCHON Guide: Data Protection, Privacy, and AI Security Compliance",
+      "url": "https://intelligence.thearchon.eu/guides/archon-guide-data-protection-privacy-and-ai-security-compliance",
+      "guid": "https://intelligence.thearchon.eu/guides/archon-guide-data-protection-privacy-and-ai-security-compliance",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-08T05:46:52.000Z",
+      "description": "A practical guide for adhering to consumer protection, data privacy compliance, and AI security standards based on official agency sources."
+    },
+    {
+      "title": "Navigating AI Governance & Risk Frameworks",
+      "url": "https://intelligence.thearchon.eu/guides/navigating-ai-governance-risk-frameworks",
+      "guid": "https://intelligence.thearchon.eu/guides/navigating-ai-governance-risk-frameworks",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-08T05:46:07.000Z",
+      "description": "A concise, decision-oriented guide to understanding AI risk levels, trust frameworks, and regulatory requirements using available official standards."
+    },
+    {
+      "title": "Using Live Cyber Advisories to Secure Events",
+      "url": "https://intelligence.thearchon.eu/guides/using-live-cyber-advisories-to-secure-events",
+      "guid": "https://intelligence.thearchon.eu/guides/using-live-cyber-advisories-to-secure-events",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-08T05:45:29.000Z",
+      "description": "Leverage CISA’s Cybersecurity Alerts & Advisories and the AI Act’s risk‑based framework to assess threats, communicate clearly, and respond effectively during events or operations."
+    },
+    {
+      "title": "Assessing AI Compliance for Video‑to‑Shop Platforms",
+      "url": "https://intelligence.thearchon.eu/guides/assessing-ai-compliance-for-videotoshop-platforms",
+      "guid": "https://intelligence.thearchon.eu/guides/assessing-ai-compliance-for-videotoshop-platforms",
+      "family": "Guides",
+      "domains": [
+        "AI"
+      ],
+      "publishedAt": "2026-12-08T05:43:50.000Z",
+      "description": "A concise guide for product teams that want to launch video‑to‑shop features while meeting EU AI regulatory requirements and following NIST’s voluntary risk‑management framework."
+    },
+    {
+      "title": "Docs over Priors SFT Data",
+      "url": "https://intelligence.thearchon.eu/guides/docs-over-priors-sft-data",
+      "guid": "https://intelligence.thearchon.eu/guides/docs-over-priors-sft-data",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-08T05:42:44.000Z",
+      "description": "This guide outlines actionable steps for managing AI systems, data governance, and risk considerations using official guidance from governance frameworks."
+    },
+    {
+      "title": "Evaluating a Remote‑Work Endpoint Security Strategy",
+      "url": "https://intelligence.thearchon.eu/whiteboards/evaluating-a-remote-work-endpoint-security-strategy",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/evaluating-a-remote-work-endpoint-security-strategy",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-08T05:35:41.000Z",
+      "description": "Use NIST’s telework guidance and CISA’s cyber‑hygiene basics to assess whether remote endpoints—both corporate‑issued and BYOD—are protected against identified threats and aligned with zero‑trust principles."
+    },
+    {
+      "title": "Defending Against Agentic Offensive Frameworks",
+      "url": "https://intelligence.thearchon.eu/whiteboards/defending-against-agentic-offensive-frameworks",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/defending-against-agentic-offensive-frameworks",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-08T05:24:41.000Z",
+      "description": "A practical guide on defending against rapid, automated cyber attacks driven by agentic offensive frameworks (AOFs), based on insights from the NCSC and CISA."
+    },
+    {
+      "title": "Stream Vercel Sandbox Desktop to Browser with Screen‑Relay",
+      "url": "https://intelligence.thearchon.eu/articles/stream-vercel-sandbox-desktop-to-browser-with-screen-relay",
+      "guid": "https://intelligence.thearchon.eu/articles/stream-vercel-sandbox-desktop-to-browser-with-screen-relay",
+      "family": "Insights",
+      "domains": [
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-07T22:31:01.000Z",
+      "description": "Screen‑relay, an open‑source tool from Vercel Labs, lets you broadcast a Vercel Sandbox desktop to any web browser or supported chat client. You can share live UI, code editors, or graphics‑intensive apps with teammates or AI agents without leaving the sandbox environment."
+    },
+    {
+      "title": "Verified Free-Tier APIs for AI Agents",
+      "url": "https://intelligence.thearchon.eu/guides/verified-free-tier-apis-for-ai-agents",
+      "guid": "https://intelligence.thearchon.eu/guides/verified-free-tier-apis-for-ai-agents",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-07T17:46:48.000Z",
+      "description": "This guide provides decision-making criteria for managing AI systems and agentic frameworks, focusing on known vulnerabilities, automated exploitation risks, and privacy commitments derived from official advisory sources."
+    },
+    {
+      "title": "AI Security & Prompt‑Injection Response Playbook",
+      "url": "https://intelligence.thearchon.eu/playbooks/ai-security-promptinjection-response-playbook",
+      "guid": "https://intelligence.thearchon.eu/playbooks/ai-security-promptinjection-response-playbook",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "AI",
+        "Governance",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-07T17:46:12.000Z",
+      "description": "Detect and respond to prompt‑injection or data‑exposure events in AI systems using continuous monitoring, red‑team testing, and AI‑Act compliance steps."
+    },
+    {
+      "title": "AI Security & Prompt-Injection Suites",
+      "url": "https://intelligence.thearchon.eu/guides/ai-security-prompt-injection-suites",
+      "guid": "https://intelligence.thearchon.eu/guides/ai-security-prompt-injection-suites",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-07T17:46:01.000Z",
+      "description": "A practical guide for implementing continuous monitoring, adaptive prompt evaluation, and risk-based governance for AI and super intelligence systems based on NIST, CISA, and EU AI Act guidance."
+    },
+    {
+      "title": "Agent Sandboxes & Code Execution Runtimes",
+      "url": "https://intelligence.thearchon.eu/guides/agent-sandboxes-code-execution-runtimes",
+      "guid": "https://intelligence.thearchon.eu/guides/agent-sandboxes-code-execution-runtimes",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-07T17:45:06.000Z",
+      "description": "Practical guide on protecting code execution runtimes and agent sandboxes against agentic cyber threats and process injection techniques (MITRE T1055), utilizing insights from security advisories and risk frameworks."
+    },
+    {
+      "title": "Verified AI Document Parsing and OCR Engines",
+      "url": "https://intelligence.thearchon.eu/guides/verified-ai-document-parsing-and-ocr-engines",
+      "guid": "https://intelligence.thearchon.eu/guides/verified-ai-document-parsing-and-ocr-engines",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-07T17:44:32.000Z",
+      "description": "A concise, decision‑oriented guide for evaluating AI‑driven document parsing and OCR engines against established risk‑management, trustworthiness, and security standards."
+    },
+    {
+      "title": "Live IROP Flight Tracking Data – Privacy‑First Checklist",
+      "url": "https://intelligence.thearchon.eu/guides/live-irop-flight-tracking-data-privacyfirst-checklist",
+      "guid": "https://intelligence.thearchon.eu/guides/live-irop-flight-tracking-data-privacyfirst-checklist",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-07T17:43:05.000Z",
+      "description": "Live flight‑tracking data can contain personal information. Follow these steps to stay within European data‑protection rules and U.S. FTC guidance that bars sharing sensitive data for advertising without consent."
+    },
+    {
+      "title": "Unowned Technology Issue Recovery",
+      "url": "https://intelligence.thearchon.eu/whiteboards/unowned-technology-issue-recovery",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/unowned-technology-issue-recovery",
+      "family": "Other",
+      "domains": [
+        "Governance",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-07T06:24:42.000Z",
+      "description": "A governance sequence for converting unresolved technology issues from shared discussion into explicit accountable remediation."
+    },
+    {
+      "title": "Module 14 Lab - Cybersecurity and AI Major Incident Playbook",
+      "url": "https://intelligence.thearchon.eu/playbooks/module-14-lab-cybersecurity-and-ai-major-incident-playbook",
+      "guid": "https://intelligence.thearchon.eu/playbooks/module-14-lab-cybersecurity-and-ai-major-incident-playbook",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "AI",
+        "Resilience",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-07T05:45:51.000Z",
+      "description": "Execute coordinated response procedures and risk management for artificial intelligence and super intelligence incidents using established multi-agency frameworks."
+    },
+    {
+      "title": "Linux Kernel and Cloud High CVEs Guide",
+      "url": "https://intelligence.thearchon.eu/guides/linux-kernel-and-cloud-high-cves-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/linux-kernel-and-cloud-high-cves-guide",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-07T05:45:17.000Z",
+      "description": "Practical guidance for addressing high-severity vulnerabilities in cloud and Linux environments using authoritative catalog and framework sources."
+    },
+    {
+      "title": "Module 14 Lab - Cybersecurity and AI",
+      "url": "https://intelligence.thearchon.eu/guides/tyler-church-module-14-lab-cybersecurity-and-ai",
+      "guid": "https://intelligence.thearchon.eu/guides/tyler-church-module-14-lab-cybersecurity-and-ai",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-07T05:45:02.000Z",
+      "description": "A practical guide for implementing cybersecurity measures, risk frameworks, and operational strategies for artificial intelligence systems based on guidelines from ENISA, NIST, and CISA."
+    },
+    {
+      "title": "Managing Critical 2025‑2026 Enterprise Software CVEs",
+      "url": "https://intelligence.thearchon.eu/guides/managing-critical-20252026-enterprise-software-cves",
+      "guid": "https://intelligence.thearchon.eu/guides/managing-critical-20252026-enterprise-software-cves",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-07T05:44:34.000Z",
+      "description": "A concise, vendor‑agnostic guide for enterprises to monitor, test, and remediate high‑severity software vulnerabilities disclosed in 2025‑2026 using publicly available government resources and best‑practice controls."
+    },
+    {
+      "title": "Governance Guide: Managing Web Framework and Database Risks with Dependency‑Track",
+      "url": "https://intelligence.thearchon.eu/guides/governance-guide-managing-web-framework-and-database-risks-with-dependencytrack",
+      "guid": "https://intelligence.thearchon.eu/guides/governance-guide-managing-web-framework-and-database-risks-with-dependencytrack",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-07T05:44:24.000Z",
+      "description": "Use OWASP Dependency‑Track to inventory, verify, and enforce policies for web frameworks and databases, while aligning with NIST AI RMF and EU AI Act risk‑based governance."
+    },
+    {
+      "title": "Threat Hunting and Detection Assessment",
+      "url": "https://intelligence.thearchon.eu/guides/threat-hunting-and-detection-assessment",
+      "guid": "https://intelligence.thearchon.eu/guides/threat-hunting-and-detection-assessment",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "IT Operations",
+        "Identity"
+      ],
+      "publishedAt": "2026-12-07T05:44:15.000Z",
+      "description": "A guide on shifting from passive monitoring to proactive threat hunting to expose visibility gaps, test detection capabilities against emerging techniques, and mitigate automated and hands-on hacking threats."
+    },
+    {
+      "title": "Critical Java Vulnerability Patch Playbook",
+      "url": "https://intelligence.thearchon.eu/whiteboards/critical-java-vulnerability-patch-playbook",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/critical-java-vulnerability-patch-playbook",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-07T05:32:32.000Z",
+      "description": "Immediately identify and patch vulnerable Java installations, or apply compensating controls if patching is not feasible, and monitor for suspicious activity."
+    },
+    {
+      "title": "Cybersecurity Frameworks for Critical Infrastructure and Solopreneurs",
+      "url": "https://intelligence.thearchon.eu/whiteboards/cybersecurity-frameworks-for-critical-infrastructure-and-solopreneurs",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/cybersecurity-frameworks-for-critical-infrastructure-and-solopreneurs",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-07T05:24:55.000Z",
+      "description": "This guide outlines cybersecurity frameworks from CISA and NIST, designed to help critical infrastructure entities and solopreneurs reduce cyber risk."
+    },
     {
       "title": "Kitesurf Browser Engine Updates WebMCP And Custom Elements Support",
       "url": "https://intelligence.thearchon.eu/articles/kitesurf-browser-engine-updates-webmcp-and-custom-elements-support",
@@ -3731,18 +4779,6 @@
       ],
       "publishedAt": "2026-11-02T13:49:29.000Z",
       "description": "Agentic AI systems, particularly those exhibiting 'super intelligence,' are becoming a focus for governments and industry. While attackers may leverage AI for technical problems, defenders face organizational challenges. New regulations like the EU AI Act and US Executive Orders are shaping how these systems are developed, deployed, and trusted, emphasizing risk-based approaches and ethical considerations."
-    },
-    {
-      "title": "GreenGuard C - Multi-Agent Security System",
-      "url": "https://intelligence.thearchon.eu/guides/greenguard-c-multi-agent-security-system",
-      "guid": "https://intelligence.thearchon.eu/guides/greenguard-c-multi-agent-security-system",
-      "family": "Guides",
-      "domains": [
-        "Cybersecurity",
-        "AI"
-      ],
-      "publishedAt": "2026-11-02T13:49:07.000Z",
-      "description": "GreenGuard C focuses on securing agentic Super Intelligence (SI) systems. It addresses the unique challenges of managing AI token consumption, responding to SI control incidents, and protecting critical infrastructure from evolving SI risks."
     },
     {
       "title": "Evaluating TSNBench: Time‑Sensitive Networking LLM Benchmark",
