@@ -5,21 +5,21 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Tue, 15 Dec 2026 10:45:11 GMT (2026-12-15T10:45:11.896Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Wed, 16 Dec 2026 01:01:58 GMT (2026-12-16T01:01:58.290Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**901 indexed items** across families: Insights (133) · Guides (217) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (48) · Technology Evaluations (14) · Other (321)
+**909 indexed items** across families: Insights (133) · Guides (222) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (48) · Technology Evaluations (14) · Other (324)
 
 ## Newest
+- [Mitigate Siemens Private Mendix Platform Java4Shell Vulnerability (CVE-2026-114938)](https://intelligence.thearchon.eu/playbooks/mitigate-siemens-private-mendix-platform-java4shell-vulnerability-cve-2026-11493) — Other · Cybersecurity, IT Operations, Cloud, Governance, Resilience · 2026-12-15
+- [EVIDENCEMIND – Synthetic Digital Forensics Dataset](https://intelligence.thearchon.eu/guides/evidencemind-synthetic-digital-forensics-dataset) — Guides · Cybersecurity, AI · 2026-12-15
+- [Network Fundamentals & Security Architecture Guide](https://intelligence.thearchon.eu/guides/network-fundamentals-security-architecture-guide) — Guides · Cybersecurity, Networking · 2026-12-15
+- [Internet Security Training: Phishing Prevention Guide](https://intelligence.thearchon.eu/guides/internet-security-training-phishing-prevention-guide) — Guides · Cybersecurity · 2026-12-15
+- [Schneider Electric Google Brotli Decoder Vulnerability Playbook](https://intelligence.thearchon.eu/playbooks/schneider-electric-google-brotli-decoder-vulnerability-playbook) — Other · Cybersecurity, IT Operations, Resilience, Governance · 2026-12-15
+- [Mitigate CVE‑2026‑127148 in Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, and BESS Devices](https://intelligence.thearchon.eu/playbooks/mitigate-cve2026127148-in-schneider-electric-modicon-pacdrive-ecostruxure-microg) — Other · Cybersecurity, IT Operations, Resilience · 2026-12-15
+- [Internet Security Training: A Cyber Career Starter Guide](https://intelligence.thearchon.eu/guides/internet-security-training-a-cyber-career-starter-guide) — Guides · Cybersecurity · 2026-12-15
+- [MCP Server Security: Patch Management and Data Protection](https://intelligence.thearchon.eu/guides/mcp-server-security-patch-management-and-data-protection) — Guides · Cybersecurity, IT Operations, AI · 2026-12-15
 - [Verifying a Third‑Party Incident‑Response Partner](https://intelligence.thearchon.eu/guides/verifying-a-thirdparty-incidentresponse-partner) — Guides · Cybersecurity · 2026-12-15
 - [Crisis Technology Communication Activation](https://intelligence.thearchon.eu/whiteboards/crisis-technology-communication-activation) — Other · Resilience · 2026-12-15
-- [AI Security and Regulatory Risk Guide](https://intelligence.thearchon.eu/guides/ai-security-and-regulatory-risk-guide) — Guides · AI, Cybersecurity, Governance · 2026-12-15
-- [Accessing Official EU News Updates](https://intelligence.thearchon.eu/guides/accessing-official-eu-news-updates) — Guides · Governance, Leadership & Organization · 2026-12-15
-- [DDoS / Traffic Flood Response](https://intelligence.thearchon.eu/whiteboards/ddos-traffic-flood-response) — Other · Networking, Cybersecurity, Resilience · 2026-12-15
-- [Account / Credential Compromise Response](https://intelligence.thearchon.eu/whiteboards/account-credential-compromise-response) — Other · Identity, Cybersecurity · 2026-12-15
-- [Deploying DeepSeek V4.1 Flash 1214 on Workers AI](https://intelligence.thearchon.eu/articles/deploying-deepseek-v4-1-flash-1214-on-workers-ai) — Insights · AI, Cloud · 2026-12-14
-- [Evaluating Mobile Driver’s License (mDL) APIs](https://intelligence.thearchon.eu/playbooks/evaluating-mobile-drivers-license-mdl-apis) — Other · Cybersecurity, Identity, Governance · 2026-12-14
-- [How to Test That a Backup Can Actually Be Restored](https://intelligence.thearchon.eu/guides/how-to-test-that-a-backup-can-actually-be-restored) — Guides · Resilience, IT Operations, Cybersecurity · 2026-12-14
-- [Organizational Impact Checklist for Generative AI in Customer Support](https://intelligence.thearchon.eu/whiteboards/organizational-impact-checklist-for-generative-ai-in-customer-support) — Other · AI, Governance, Leadership & Organization · 2026-12-14
 
 ## Insights (133)
 - [Deploying DeepSeek V4.1 Flash 1214 on Workers AI](https://intelligence.thearchon.eu/articles/deploying-deepseek-v4-1-flash-1214-on-workers-ai) — AI, Cloud · 2026-12-14
@@ -156,7 +156,12 @@ _Last generated: Tue, 15 Dec 2026 10:45:11 GMT (2026-12-15T10:45:11.896Z) · sou
 - [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/articles/ux-hiring-digital-transformation-gdpr-nightmare-dimitris-mikedis-ztlrf) — Governance · 2026-04-21
 - [The Silent Reality of Today’s Job Market: Delays, Silence, and Unrealistic Expectations](https://intelligence.thearchon.eu/articles/silent-reality-todays-job-market-delays-silence-dimitris-mikedis-5wmxf) — Leadership & Organization · 2026-04-16
 
-## Guides (217)
+## Guides (222)
+- [EVIDENCEMIND – Synthetic Digital Forensics Dataset](https://intelligence.thearchon.eu/guides/evidencemind-synthetic-digital-forensics-dataset) — Cybersecurity, AI · 2026-12-15
+- [Network Fundamentals & Security Architecture Guide](https://intelligence.thearchon.eu/guides/network-fundamentals-security-architecture-guide) — Cybersecurity, Networking · 2026-12-15
+- [Internet Security Training: Phishing Prevention Guide](https://intelligence.thearchon.eu/guides/internet-security-training-phishing-prevention-guide) — Cybersecurity · 2026-12-15
+- [Internet Security Training: A Cyber Career Starter Guide](https://intelligence.thearchon.eu/guides/internet-security-training-a-cyber-career-starter-guide) — Cybersecurity · 2026-12-15
+- [MCP Server Security: Patch Management and Data Protection](https://intelligence.thearchon.eu/guides/mcp-server-security-patch-management-and-data-protection) — Cybersecurity, IT Operations, AI · 2026-12-15
 - [Verifying a Third‑Party Incident‑Response Partner](https://intelligence.thearchon.eu/guides/verifying-a-thirdparty-incidentresponse-partner) — Cybersecurity · 2026-12-15
 - [AI Security and Regulatory Risk Guide](https://intelligence.thearchon.eu/guides/ai-security-and-regulatory-risk-guide) — AI, Cybersecurity, Governance · 2026-12-15
 - [Accessing Official EU News Updates](https://intelligence.thearchon.eu/guides/accessing-official-eu-news-updates) — Governance, Leadership & Organization · 2026-12-15
@@ -615,7 +620,10 @@ _Last generated: Tue, 15 Dec 2026 10:45:11 GMT (2026-12-15T10:45:11.896Z) · sou
 - [ManageEngine PAM360: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-pam360) — Identity, Cybersecurity, Governance
 - [ManageEngine ServiceDesk Plus: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-servicedesk-plus) — IT Operations, Governance
 
-## Other (321)
+## Other (324)
+- [Mitigate Siemens Private Mendix Platform Java4Shell Vulnerability (CVE-2026-114938)](https://intelligence.thearchon.eu/playbooks/mitigate-siemens-private-mendix-platform-java4shell-vulnerability-cve-2026-11493) — Cybersecurity, IT Operations, Cloud, Governance, Resilience · 2026-12-15
+- [Schneider Electric Google Brotli Decoder Vulnerability Playbook](https://intelligence.thearchon.eu/playbooks/schneider-electric-google-brotli-decoder-vulnerability-playbook) — Cybersecurity, IT Operations, Resilience, Governance · 2026-12-15
+- [Mitigate CVE‑2026‑127148 in Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, and BESS Devices](https://intelligence.thearchon.eu/playbooks/mitigate-cve2026127148-in-schneider-electric-modicon-pacdrive-ecostruxure-microg) — Cybersecurity, IT Operations, Resilience · 2026-12-15
 - [Crisis Technology Communication Activation](https://intelligence.thearchon.eu/whiteboards/crisis-technology-communication-activation) — Resilience · 2026-12-15
 - [DDoS / Traffic Flood Response](https://intelligence.thearchon.eu/whiteboards/ddos-traffic-flood-response) — Networking, Cybersecurity, Resilience · 2026-12-15
 - [Account / Credential Compromise Response](https://intelligence.thearchon.eu/whiteboards/account-credential-compromise-response) — Identity, Cybersecurity · 2026-12-15
