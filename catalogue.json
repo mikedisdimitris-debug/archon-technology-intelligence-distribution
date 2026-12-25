@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-25T12:04:04.700Z",
+  "generatedAt": "2026-12-25T19:39:53.425Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,10 +9,10 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 1006,
+  "itemCount": 1009,
   "familyCounts": {
     "Insights": 144,
-    "Guides": 265,
+    "Guides": 268,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
@@ -21,11 +21,47 @@
     "Other": 363
   },
   "latestItem": {
-    "title": "Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation",
-    "url": "https://intelligence.thearchon.eu/whiteboards/key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evalu",
-    "publishedAt": "2026-12-25T06:23:28.000Z"
+    "title": "Beginner Roadmap for Online Cyber Security Training",
+    "url": "https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training",
+    "publishedAt": "2026-12-25T17:45:37.000Z"
   },
   "items": [
+    {
+      "title": "Beginner Roadmap for Online Cyber Security Training",
+      "url": "https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training",
+      "guid": "https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-25T17:45:37.000Z",
+      "description": "A concise guide for newcomers to start with essential cyber hygiene practices and then follow the NCSC 10‑step framework using free resources from CISA and NCSC."
+    },
+    {
+      "title": "ARCHON Guide: Protecting Network Edge Devices and Managing Landscape Threats",
+      "url": "https://intelligence.thearchon.eu/guides/archon-guide-protecting-network-edge-devices-and-managing-landscape-threats",
+      "guid": "https://intelligence.thearchon.eu/guides/archon-guide-protecting-network-edge-devices-and-managing-landscape-threats",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Networking"
+      ],
+      "publishedAt": "2026-12-25T17:44:51.000Z",
+      "description": "This guide provides practical strategies for protecting network edge devices and assessing threats using official guidance from CISA and ENISA."
+    },
+    {
+      "title": "AI Policy, Risk, and Capability Guide",
+      "url": "https://intelligence.thearchon.eu/guides/ai-policy-risk-and-capability-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/ai-policy-risk-and-capability-guide",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-25T17:43:30.000Z",
+      "description": "An overview of AI risk frameworks, regulatory obligations, and frontier AI capabilities based on official policies and assessments."
+    },
     {
       "title": "Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation",
       "url": "https://intelligence.thearchon.eu/whiteboards/key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evalu",

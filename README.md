@@ -5,11 +5,14 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Fri, 25 Dec 2026 12:04:04 GMT (2026-12-25T12:04:04.700Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Fri, 25 Dec 2026 19:39:53 GMT (2026-12-25T19:39:53.425Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**1006 indexed items** across families: Insights (144) · Guides (265) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (52) · Technology Evaluations (14) · Other (363)
+**1009 indexed items** across families: Insights (144) · Guides (268) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (52) · Technology Evaluations (14) · Other (363)
 
 ## Newest
+- [Beginner Roadmap for Online Cyber Security Training](https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training) — Guides · Cybersecurity · 2026-12-25
+- [ARCHON Guide: Protecting Network Edge Devices and Managing Landscape Threats](https://intelligence.thearchon.eu/guides/archon-guide-protecting-network-edge-devices-and-managing-landscape-threats) — Guides · Cybersecurity, Networking · 2026-12-25
+- [AI Policy, Risk, and Capability Guide](https://intelligence.thearchon.eu/guides/ai-policy-risk-and-capability-guide) — Guides · AI, Cybersecurity, Governance · 2026-12-25
 - [Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation](https://intelligence.thearchon.eu/whiteboards/key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evalu) — Other · Cybersecurity, IT Operations, AI, Resilience · 2026-12-25
 - [Accessing Public SaaS Quarterly Financials (2024‑2026) via SEC EDGAR](https://intelligence.thearchon.eu/guides/accessing-public-saas-quarterly-financials-20242026-via-sec-edgar) — Guides · Cybersecurity, Cloud, Governance, IT Operations · 2026-12-25
 - [AI API Pricing: Legal and Ethical Checklist](https://intelligence.thearchon.eu/playbooks/ai-api-pricing-legal-and-ethical-checklist) — Other · AI, Governance, Leadership & Organization · 2026-12-25
@@ -17,9 +20,6 @@ _Last generated: Fri, 25 Dec 2026 12:04:04 GMT (2026-12-25T12:04:04.700Z) · sou
 - [Enterprise Cyber Risk & Control Analysis](https://intelligence.thearchon.eu/whiteboards/enterprise-cyber-risk-control-analysis) — Other · Cybersecurity, Governance, Resilience · 2026-12-25
 - [AI‑Powered Assault Shuts Down Ivanti Cloud ITSM Platform](https://intelligence.thearchon.eu/articles/ai-powered-assault-shuts-down-ivanti-cloud-itsm-platform) — Insights · Cybersecurity, Resilience · 2026-12-24
 - [AI API Pricing: Legal and Ethical Checklist](https://intelligence.thearchon.eu/guides/ai-api-pricing-legal-and-ethical-checklist) — Guides · AI · 2026-12-24
-- [Starter Notebook for Tracking CVE, KEV, and EPSS Data](https://intelligence.thearchon.eu/guides/starter-notebook-for-tracking-cve-kev-and-epss-data) — Guides · Cybersecurity · 2026-12-24
-- [Evaluating a Vendor’s Incident‑Response Service](https://intelligence.thearchon.eu/guides/evaluating-a-vendors-incidentresponse-service) — Guides · Cybersecurity, Governance · 2026-12-24
-- [IT Operations Data Integrity and Integration Governance](https://intelligence.thearchon.eu/quizzes/it-operations-data-integrity-and-integration-governance-e7e236) — Practical Intelligence · IT Operations · 2026-12-24
 
 ## Insights (144)
 - [AI‑Powered Assault Shuts Down Ivanti Cloud ITSM Platform](https://intelligence.thearchon.eu/articles/ai-powered-assault-shuts-down-ivanti-cloud-itsm-platform) — Cybersecurity, Resilience · 2026-12-24
@@ -167,7 +167,10 @@ _Last generated: Fri, 25 Dec 2026 12:04:04 GMT (2026-12-25T12:04:04.700Z) · sou
 - [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/articles/ux-hiring-digital-transformation-gdpr-nightmare-dimitris-mikedis-ztlrf) — Governance · 2026-04-21
 - [The Silent Reality of Today’s Job Market: Delays, Silence, and Unrealistic Expectations](https://intelligence.thearchon.eu/articles/silent-reality-todays-job-market-delays-silence-dimitris-mikedis-5wmxf) — Leadership & Organization · 2026-04-16
 
-## Guides (265)
+## Guides (268)
+- [Beginner Roadmap for Online Cyber Security Training](https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training) — Cybersecurity · 2026-12-25
+- [ARCHON Guide: Protecting Network Edge Devices and Managing Landscape Threats](https://intelligence.thearchon.eu/guides/archon-guide-protecting-network-edge-devices-and-managing-landscape-threats) — Cybersecurity, Networking · 2026-12-25
+- [AI Policy, Risk, and Capability Guide](https://intelligence.thearchon.eu/guides/ai-policy-risk-and-capability-guide) — AI, Cybersecurity, Governance · 2026-12-25
 - [Accessing Public SaaS Quarterly Financials (2024‑2026) via SEC EDGAR](https://intelligence.thearchon.eu/guides/accessing-public-saas-quarterly-financials-20242026-via-sec-edgar) — Cybersecurity, Cloud, Governance, IT Operations · 2026-12-25
 - [AI API Pricing: Legal and Ethical Checklist](https://intelligence.thearchon.eu/guides/ai-api-pricing-legal-and-ethical-checklist) — AI · 2026-12-24
 - [Starter Notebook for Tracking CVE, KEV, and EPSS Data](https://intelligence.thearchon.eu/guides/starter-notebook-for-tracking-cve-kev-and-epss-data) — Cybersecurity · 2026-12-24
