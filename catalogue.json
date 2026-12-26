@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-25T21:21:20.617Z",
+  "generatedAt": "2026-12-26T11:36:13.519Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,23 +9,146 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 1009,
+  "itemCount": 1019,
   "familyCounts": {
-    "Insights": 144,
-    "Guides": 268,
+    "Insights": 145,
+    "Guides": 271,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
-    "Practical Intelligence": 52,
+    "Practical Intelligence": 53,
     "Technology Evaluations": 14,
-    "Other": 363
+    "Other": 368
   },
   "latestItem": {
-    "title": "Beginner Roadmap for Online Cyber Security Training",
-    "url": "https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training",
-    "publishedAt": "2026-12-25T17:45:37.000Z"
+    "title": "Zero‑Trust Implementation Guide for Legacy On‑Prem Environments",
+    "url": "https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments",
+    "publishedAt": "2026-12-26T09:01:06.000Z"
   },
   "items": [
+    {
+      "title": "Zero‑Trust Implementation Guide for Legacy On‑Prem Environments",
+      "url": "https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments",
+      "guid": "https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-26T09:01:06.000Z",
+      "description": "Apply NCSC and NIST Zero‑Trust principles to legacy on‑prem systems by mapping architecture, establishing identities, assessing health, enforcing policies, authenticating everywhere, and monitoring continuously, while removing implicit network trust."
+    },
+    {
+      "title": "Governance Essentials for Digital Transformation",
+      "url": "https://intelligence.thearchon.eu/checklists/governance-essentials-for-digital-transformation-dda8a1",
+      "guid": "https://intelligence.thearchon.eu/checklists/governance-essentials-for-digital-transformation-dda8a1",
+      "family": "Practical Intelligence",
+      "domains": [
+        "Governance"
+      ],
+      "publishedAt": "2026-12-26T08:00:20.000Z",
+      "description": "Built from 3 related articles on Governance."
+    },
+    {
+      "title": "Building a Leadership‑Owned Data‑Ethics Review Process",
+      "url": "https://intelligence.thearchon.eu/whiteboards/building-a-leadership-owned-data-ethics-review-process",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/building-a-leadership-owned-data-ethics-review-process",
+      "family": "Other",
+      "domains": [
+        "Leadership & Organization",
+        "Governance",
+        "AI"
+      ],
+      "publishedAt": "2026-12-26T06:28:46.000Z",
+      "description": "Leaders can establish a data‑ethics review that aligns with EU data‑protection principles, the NIST Privacy Framework, and FTC privacy expectations."
+    },
+    {
+      "title": "US Multi-Platform E-Commerce Reviews Guide",
+      "url": "https://intelligence.thearchon.eu/guides/us-multi-platform-e-commerce-reviews-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/us-multi-platform-e-commerce-reviews-guide",
+      "family": "Guides",
+      "domains": [
+        "Governance",
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-26T05:42:47.000Z",
+      "description": "A practical guide for handling compliance, risk management, and regulatory awareness regarding digital platforms and consumer interactions."
+    },
+    {
+      "title": "Evaluating LLM Coding Agents and Benchmark Pay in Q1 2027",
+      "url": "https://intelligence.thearchon.eu/guides/evaluating-llm-coding-agents-and-benchmark-pay-in-q1-2027",
+      "guid": "https://intelligence.thearchon.eu/guides/evaluating-llm-coding-agents-and-benchmark-pay-in-q1-2027",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-26T05:42:26.000Z",
+      "description": "Use the latest U.S. and U.K. guidance on super‑intelligence risk, token consumption, and agentic cyber attacks to decide whether to adopt LLM coding agents and how to set benchmark compensation."
+    },
+    {
+      "title": "Security Design Lessons from HPE7‑A10 Questions",
+      "url": "https://intelligence.thearchon.eu/whiteboards/security-design-lessons-from-hpe7-a10-questions",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/security-design-lessons-from-hpe7-a10-questions",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-26T05:42:24.000Z",
+      "description": "A concise, vendor‑agnostic guide that translates core NCSC “10 Steps” and ENISA’s Secure‑by‑Design playbook into practical actions for designing secure products and services."
+    },
+    {
+      "title": "Bangla LLM Safety: Align with the EU AI Act",
+      "url": "https://intelligence.thearchon.eu/playbooks/bangla-llm-safety-align-with-the-eu-ai-act",
+      "guid": "https://intelligence.thearchon.eu/playbooks/bangla-llm-safety-align-with-the-eu-ai-act",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-26T05:31:05.000Z",
+      "description": "Assess risk classification, implement required safeguards, and verify prohibited‑practice compliance before deploying the Bangla LLM."
+    },
+    {
+      "title": "Protect Network Edge Devices and Address Ransomware Threats",
+      "url": "https://intelligence.thearchon.eu/playbooks/protect-network-edge-devices-and-address-ransomware-threats",
+      "guid": "https://intelligence.thearchon.eu/playbooks/protect-network-edge-devices-and-address-ransomware-threats",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations",
+        "Resilience",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-26T05:31:01.000Z",
+      "description": "Identify, harden, and monitor edge devices to reduce ransomware risk and overall attack surface."
+    },
+    {
+      "title": "Secure Execution of Edge‑Cloud LLM Agents on EC2",
+      "url": "https://intelligence.thearchon.eu/whiteboards/secure-execution-of-edge-cloud-llm-agents-on-ec2",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/secure-execution-of-edge-cloud-llm-agents-on-ec2",
+      "family": "Other",
+      "domains": [
+        "Cloud",
+        "AI",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-26T05:28:28.000Z",
+      "description": "Leverage CSA AI security frameworks and NCSC advice to harden EC2‑based LLM agents, protect internet‑facing services, and monitor for automated exploitation."
+    },
+    {
+      "title": "Nitro v3 Boosts Vercel API Performance and Build Speed",
+      "url": "https://intelligence.thearchon.eu/articles/nitro-v3-boosts-vercel-api-performance-and-build-speed",
+      "guid": "https://intelligence.thearchon.eu/articles/nitro-v3-boosts-vercel-api-performance-and-build-speed",
+      "family": "Insights",
+      "domains": [
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-25T21:30:57.000Z",
+      "description": "Nitro v3, now stable and running in production at Vercel, cuts median event latency by more than half and speeds builds threefold. Teams get a lightweight, 5.8 MB framework with fewer dependencies and higher request throughput."
+    },
     {
       "title": "Beginner Roadmap for Online Cyber Security Training",
       "url": "https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training",

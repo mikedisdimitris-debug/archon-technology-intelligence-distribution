@@ -5,23 +5,24 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Fri, 25 Dec 2026 21:21:20 GMT (2026-12-25T21:21:20.617Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Sat, 26 Dec 2026 11:36:13 GMT (2026-12-26T11:36:13.519Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**1009 indexed items** across families: Insights (144) · Guides (268) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (52) · Technology Evaluations (14) · Other (363)
+**1019 indexed items** across families: Insights (145) · Guides (271) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (53) · Technology Evaluations (14) · Other (368)
 
 ## Newest
-- [Beginner Roadmap for Online Cyber Security Training](https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training) — Guides · Cybersecurity · 2026-12-25
-- [ARCHON Guide: Protecting Network Edge Devices and Managing Landscape Threats](https://intelligence.thearchon.eu/guides/archon-guide-protecting-network-edge-devices-and-managing-landscape-threats) — Guides · Cybersecurity, Networking · 2026-12-25
-- [AI Policy, Risk, and Capability Guide](https://intelligence.thearchon.eu/guides/ai-policy-risk-and-capability-guide) — Guides · AI, Cybersecurity, Governance · 2026-12-25
-- [Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation](https://intelligence.thearchon.eu/whiteboards/key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evalu) — Other · Cybersecurity, IT Operations, AI, Resilience · 2026-12-25
-- [Accessing Public SaaS Quarterly Financials (2024‑2026) via SEC EDGAR](https://intelligence.thearchon.eu/guides/accessing-public-saas-quarterly-financials-20242026-via-sec-edgar) — Guides · Cybersecurity, Cloud, Governance, IT Operations · 2026-12-25
-- [AI API Pricing: Legal and Ethical Checklist](https://intelligence.thearchon.eu/playbooks/ai-api-pricing-legal-and-ethical-checklist) — Other · AI, Governance, Leadership & Organization · 2026-12-25
-- [Network Intrusion Detection Data Set Compromise](https://intelligence.thearchon.eu/whiteboards/network-intrusion-detection-data-set-compromise) — Other · Cybersecurity, IT Operations, Resilience, Governance · 2026-12-25
-- [Enterprise Cyber Risk & Control Analysis](https://intelligence.thearchon.eu/whiteboards/enterprise-cyber-risk-control-analysis) — Other · Cybersecurity, Governance, Resilience · 2026-12-25
-- [AI‑Powered Assault Shuts Down Ivanti Cloud ITSM Platform](https://intelligence.thearchon.eu/articles/ai-powered-assault-shuts-down-ivanti-cloud-itsm-platform) — Insights · Cybersecurity, Resilience · 2026-12-24
-- [AI API Pricing: Legal and Ethical Checklist](https://intelligence.thearchon.eu/guides/ai-api-pricing-legal-and-ethical-checklist) — Guides · AI · 2026-12-24
+- [Zero‑Trust Implementation Guide for Legacy On‑Prem Environments](https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments) — Guides · Cybersecurity, Governance · 2026-12-26
+- [Governance Essentials for Digital Transformation](https://intelligence.thearchon.eu/checklists/governance-essentials-for-digital-transformation-dda8a1) — Practical Intelligence · Governance · 2026-12-26
+- [Building a Leadership‑Owned Data‑Ethics Review Process](https://intelligence.thearchon.eu/whiteboards/building-a-leadership-owned-data-ethics-review-process) — Other · Leadership & Organization, Governance, AI · 2026-12-26
+- [US Multi-Platform E-Commerce Reviews Guide](https://intelligence.thearchon.eu/guides/us-multi-platform-e-commerce-reviews-guide) — Guides · Governance, Cybersecurity, AI · 2026-12-26
+- [Evaluating LLM Coding Agents and Benchmark Pay in Q1 2027](https://intelligence.thearchon.eu/guides/evaluating-llm-coding-agents-and-benchmark-pay-in-q1-2027) — Guides · AI, Cybersecurity · 2026-12-26
+- [Security Design Lessons from HPE7‑A10 Questions](https://intelligence.thearchon.eu/whiteboards/security-design-lessons-from-hpe7-a10-questions) — Other · Cybersecurity · 2026-12-26
+- [Bangla LLM Safety: Align with the EU AI Act](https://intelligence.thearchon.eu/playbooks/bangla-llm-safety-align-with-the-eu-ai-act) — Other · AI, Cybersecurity, Governance · 2026-12-26
+- [Protect Network Edge Devices and Address Ransomware Threats](https://intelligence.thearchon.eu/playbooks/protect-network-edge-devices-and-address-ransomware-threats) — Other · Cybersecurity, IT Operations, Resilience, Governance · 2026-12-26
+- [Secure Execution of Edge‑Cloud LLM Agents on EC2](https://intelligence.thearchon.eu/whiteboards/secure-execution-of-edge-cloud-llm-agents-on-ec2) — Other · Cloud, AI, Cybersecurity · 2026-12-26
+- [Nitro v3 Boosts Vercel API Performance and Build Speed](https://intelligence.thearchon.eu/articles/nitro-v3-boosts-vercel-api-performance-and-build-speed) — Insights · Cloud · 2026-12-25
 
-## Insights (144)
+## Insights (145)
+- [Nitro v3 Boosts Vercel API Performance and Build Speed](https://intelligence.thearchon.eu/articles/nitro-v3-boosts-vercel-api-performance-and-build-speed) — Cloud · 2026-12-25
 - [AI‑Powered Assault Shuts Down Ivanti Cloud ITSM Platform](https://intelligence.thearchon.eu/articles/ai-powered-assault-shuts-down-ivanti-cloud-itsm-platform) — Cybersecurity, Resilience · 2026-12-24
 - [Human–AI Communication: When Understanding Becomes the Real Challenge](https://intelligence.thearchon.eu/articles/human-ai-communication-when-understanding-becomes-the-real-challenge) — AI, Leadership & Organization · 2026-12-24
 - [Vercel Introduces Beta Batch Processing For Asynchronous AI Jobs](https://intelligence.thearchon.eu/articles/vercel-introduces-beta-batch-processing-for-asynchronous-ai-jobs) — AI, Cloud · 2026-12-23
@@ -167,7 +168,10 @@ _Last generated: Fri, 25 Dec 2026 21:21:20 GMT (2026-12-25T21:21:20.617Z) · sou
 - [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/articles/ux-hiring-digital-transformation-gdpr-nightmare-dimitris-mikedis-ztlrf) — Governance · 2026-04-21
 - [The Silent Reality of Today’s Job Market: Delays, Silence, and Unrealistic Expectations](https://intelligence.thearchon.eu/articles/silent-reality-todays-job-market-delays-silence-dimitris-mikedis-5wmxf) — Leadership & Organization · 2026-04-16
 
-## Guides (268)
+## Guides (271)
+- [Zero‑Trust Implementation Guide for Legacy On‑Prem Environments](https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments) — Cybersecurity, Governance · 2026-12-26
+- [US Multi-Platform E-Commerce Reviews Guide](https://intelligence.thearchon.eu/guides/us-multi-platform-e-commerce-reviews-guide) — Governance, Cybersecurity, AI · 2026-12-26
+- [Evaluating LLM Coding Agents and Benchmark Pay in Q1 2027](https://intelligence.thearchon.eu/guides/evaluating-llm-coding-agents-and-benchmark-pay-in-q1-2027) — AI, Cybersecurity · 2026-12-26
 - [Beginner Roadmap for Online Cyber Security Training](https://intelligence.thearchon.eu/guides/beginner-roadmap-for-online-cyber-security-training) — Cybersecurity · 2026-12-25
 - [ARCHON Guide: Protecting Network Edge Devices and Managing Landscape Threats](https://intelligence.thearchon.eu/guides/archon-guide-protecting-network-edge-devices-and-managing-landscape-threats) — Cybersecurity, Networking · 2026-12-25
 - [AI Policy, Risk, and Capability Guide](https://intelligence.thearchon.eu/guides/ai-policy-risk-and-capability-guide) — AI, Cybersecurity, Governance · 2026-12-25
@@ -611,7 +615,8 @@ _Last generated: Fri, 25 Dec 2026 21:21:20 GMT (2026-12-25T21:21:20.617Z) · sou
 - [Why IT Service Management (ITSM) Is Essential for Modern Enterprises](https://intelligence.thearchon.eu/carousels/why-it-service-management-itsm-is-essential-for-modern-enterprises) — IT Operations, Governance, Resilience, Cloud, Cybersecurity · 2026-09-18
 - [AI Governance: Who Controls the AI Agent?](https://intelligence.thearchon.eu/carousels/ai-governance-who-controls-the-ai-agent) — AI, Governance, Cybersecurity, Resilience · 2026-09-18
 
-## Practical Intelligence (52)
+## Practical Intelligence (53)
+- [Governance Essentials for Digital Transformation](https://intelligence.thearchon.eu/checklists/governance-essentials-for-digital-transformation-dda8a1) — Governance · 2026-12-26
 - [IT Operations Data Integrity and Integration Governance](https://intelligence.thearchon.eu/quizzes/it-operations-data-integrity-and-integration-governance-e7e236) — IT Operations · 2026-12-24
 - [Customer Service vs Candidate Communication](https://intelligence.thearchon.eu/comparisons/customer-service-vs-candidate-communication-f75af8) — Leadership & Organization · 2026-12-23
 - [Ransomware Resilience for U.S. Food Supply Chain](https://intelligence.thearchon.eu/checklists/ransomware-resilience-for-u-s-food-supply-chain-4803e4) — Cybersecurity · 2026-12-19
@@ -681,7 +686,12 @@ _Last generated: Fri, 25 Dec 2026 21:21:20 GMT (2026-12-25T21:21:20.617Z) · sou
 - [ManageEngine PAM360: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-pam360) — Identity, Cybersecurity, Governance
 - [ManageEngine ServiceDesk Plus: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-servicedesk-plus) — IT Operations, Governance
 
-## Other (363)
+## Other (368)
+- [Building a Leadership‑Owned Data‑Ethics Review Process](https://intelligence.thearchon.eu/whiteboards/building-a-leadership-owned-data-ethics-review-process) — Leadership & Organization, Governance, AI · 2026-12-26
+- [Security Design Lessons from HPE7‑A10 Questions](https://intelligence.thearchon.eu/whiteboards/security-design-lessons-from-hpe7-a10-questions) — Cybersecurity · 2026-12-26
+- [Bangla LLM Safety: Align with the EU AI Act](https://intelligence.thearchon.eu/playbooks/bangla-llm-safety-align-with-the-eu-ai-act) — AI, Cybersecurity, Governance · 2026-12-26
+- [Protect Network Edge Devices and Address Ransomware Threats](https://intelligence.thearchon.eu/playbooks/protect-network-edge-devices-and-address-ransomware-threats) — Cybersecurity, IT Operations, Resilience, Governance · 2026-12-26
+- [Secure Execution of Edge‑Cloud LLM Agents on EC2](https://intelligence.thearchon.eu/whiteboards/secure-execution-of-edge-cloud-llm-agents-on-ec2) — Cloud, AI, Cybersecurity · 2026-12-26
 - [Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation](https://intelligence.thearchon.eu/whiteboards/key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evalu) — Cybersecurity, IT Operations, AI, Resilience · 2026-12-25
 - [AI API Pricing: Legal and Ethical Checklist](https://intelligence.thearchon.eu/playbooks/ai-api-pricing-legal-and-ethical-checklist) — AI, Governance, Leadership & Organization · 2026-12-25
 - [Network Intrusion Detection Data Set Compromise](https://intelligence.thearchon.eu/whiteboards/network-intrusion-detection-data-set-compromise) — Cybersecurity, IT Operations, Resilience, Governance · 2026-12-25
