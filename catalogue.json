@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-27T11:42:37.042Z",
+  "generatedAt": "2026-12-28T14:05:14.366Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,7 +9,7 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 1022,
+  "itemCount": 1019,
   "familyCounts": {
     "Insights": 145,
     "Guides": 271,
@@ -18,52 +18,14 @@
     "Carousels": 48,
     "Practical Intelligence": 53,
     "Technology Evaluations": 14,
-    "Other": 371
+    "Other": 368
   },
   "latestItem": {
-    "title": "The UX of Hiring: Digital Transformation or GDPR Nightmare?",
-    "url": "https://intelligence.thearchon.eu/whiteboards/the-ux-of-hiring-digital-transformation-or-gdpr-nightmare",
-    "publishedAt": "2026-12-27T06:26:16.000Z"
+    "title": "Zero‑Trust Implementation Guide for Legacy On‑Prem Environments",
+    "url": "https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments",
+    "publishedAt": "2026-12-26T09:01:06.000Z"
   },
   "items": [
-    {
-      "title": "The UX of Hiring: Digital Transformation or GDPR Nightmare?",
-      "url": "https://intelligence.thearchon.eu/whiteboards/the-ux-of-hiring-digital-transformation-or-gdpr-nightmare",
-      "guid": "https://intelligence.thearchon.eu/whiteboards/the-ux-of-hiring-digital-transformation-or-gdpr-nightmare",
-      "family": "Other",
-      "domains": [
-        "Governance"
-      ],
-      "publishedAt": "2026-12-27T06:26:16.000Z",
-      "description": "How most corporate hiring processes contradict everything organizations claim about digital transformation."
-    },
-    {
-      "title": "Mitigate Hitachi Energy TRO600 Series Vulnerabilities",
-      "url": "https://intelligence.thearchon.eu/whiteboards/mitigate-hitachi-energy-tro600-series-vulnerabilities",
-      "guid": "https://intelligence.thearchon.eu/whiteboards/mitigate-hitachi-energy-tro600-series-vulnerabilities",
-      "family": "Other",
-      "domains": [
-        "Cybersecurity",
-        "IT Operations",
-        "Resilience",
-        "Governance"
-      ],
-      "publishedAt": "2026-12-27T05:35:42.000Z",
-      "description": "Apply vendor patches and verify firmware versions to address critical remote code execution and data disclosure vulnerabilities in TRO600 devices."
-    },
-    {
-      "title": "Evaluating AI Decision Reliability for APEX Enterprise v2.0",
-      "url": "https://intelligence.thearchon.eu/whiteboards/evaluating-ai-decision-reliability-for-apex-enterprise-v2-0",
-      "guid": "https://intelligence.thearchon.eu/whiteboards/evaluating-ai-decision-reliability-for-apex-enterprise-v2-0",
-      "family": "Other",
-      "domains": [
-        "AI",
-        "Governance",
-        "Cybersecurity"
-      ],
-      "publishedAt": "2026-12-27T05:26:29.000Z",
-      "description": "Learn how to assess whether APEX Enterprise’s AI decisions are trustworthy, compliant, and privacy‑safe."
-    },
     {
       "title": "Zero‑Trust Implementation Guide for Legacy On‑Prem Environments",
       "url": "https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments",

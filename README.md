@@ -5,14 +5,11 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Sun, 27 Dec 2026 11:42:37 GMT (2026-12-27T11:42:37.042Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Mon, 28 Dec 2026 14:05:14 GMT (2026-12-28T14:05:14.366Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**1022 indexed items** across families: Insights (145) · Guides (271) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (53) · Technology Evaluations (14) · Other (371)
+**1019 indexed items** across families: Insights (145) · Guides (271) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (53) · Technology Evaluations (14) · Other (368)
 
 ## Newest
-- [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/whiteboards/the-ux-of-hiring-digital-transformation-or-gdpr-nightmare) — Other · Governance · 2026-12-27
-- [Mitigate Hitachi Energy TRO600 Series Vulnerabilities](https://intelligence.thearchon.eu/whiteboards/mitigate-hitachi-energy-tro600-series-vulnerabilities) — Other · Cybersecurity, IT Operations, Resilience, Governance · 2026-12-27
-- [Evaluating AI Decision Reliability for APEX Enterprise v2.0](https://intelligence.thearchon.eu/whiteboards/evaluating-ai-decision-reliability-for-apex-enterprise-v2-0) — Other · AI, Governance, Cybersecurity · 2026-12-27
 - [Zero‑Trust Implementation Guide for Legacy On‑Prem Environments](https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments) — Guides · Cybersecurity, Governance · 2026-12-26
 - [Governance Essentials for Digital Transformation](https://intelligence.thearchon.eu/checklists/governance-essentials-for-digital-transformation-dda8a1) — Practical Intelligence · Governance · 2026-12-26
 - [Building a Leadership‑Owned Data‑Ethics Review Process](https://intelligence.thearchon.eu/whiteboards/building-a-leadership-owned-data-ethics-review-process) — Other · Leadership & Organization, Governance, AI · 2026-12-26
@@ -20,6 +17,9 @@ _Last generated: Sun, 27 Dec 2026 11:42:37 GMT (2026-12-27T11:42:37.042Z) · sou
 - [Evaluating LLM Coding Agents and Benchmark Pay in Q1 2027](https://intelligence.thearchon.eu/guides/evaluating-llm-coding-agents-and-benchmark-pay-in-q1-2027) — Guides · AI, Cybersecurity · 2026-12-26
 - [Security Design Lessons from HPE7‑A10 Questions](https://intelligence.thearchon.eu/whiteboards/security-design-lessons-from-hpe7-a10-questions) — Other · Cybersecurity · 2026-12-26
 - [Bangla LLM Safety: Align with the EU AI Act](https://intelligence.thearchon.eu/playbooks/bangla-llm-safety-align-with-the-eu-ai-act) — Other · AI, Cybersecurity, Governance · 2026-12-26
+- [Protect Network Edge Devices and Address Ransomware Threats](https://intelligence.thearchon.eu/playbooks/protect-network-edge-devices-and-address-ransomware-threats) — Other · Cybersecurity, IT Operations, Resilience, Governance · 2026-12-26
+- [Secure Execution of Edge‑Cloud LLM Agents on EC2](https://intelligence.thearchon.eu/whiteboards/secure-execution-of-edge-cloud-llm-agents-on-ec2) — Other · Cloud, AI, Cybersecurity · 2026-12-26
+- [Nitro v3 Boosts Vercel API Performance and Build Speed](https://intelligence.thearchon.eu/articles/nitro-v3-boosts-vercel-api-performance-and-build-speed) — Insights · Cloud · 2026-12-25
 
 ## Insights (145)
 - [Nitro v3 Boosts Vercel API Performance and Build Speed](https://intelligence.thearchon.eu/articles/nitro-v3-boosts-vercel-api-performance-and-build-speed) — Cloud · 2026-12-25
@@ -686,10 +686,7 @@ _Last generated: Sun, 27 Dec 2026 11:42:37 GMT (2026-12-27T11:42:37.042Z) · sou
 - [ManageEngine PAM360: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-pam360) — Identity, Cybersecurity, Governance
 - [ManageEngine ServiceDesk Plus: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-servicedesk-plus) — IT Operations, Governance
 
-## Other (371)
-- [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/whiteboards/the-ux-of-hiring-digital-transformation-or-gdpr-nightmare) — Governance · 2026-12-27
-- [Mitigate Hitachi Energy TRO600 Series Vulnerabilities](https://intelligence.thearchon.eu/whiteboards/mitigate-hitachi-energy-tro600-series-vulnerabilities) — Cybersecurity, IT Operations, Resilience, Governance · 2026-12-27
-- [Evaluating AI Decision Reliability for APEX Enterprise v2.0](https://intelligence.thearchon.eu/whiteboards/evaluating-ai-decision-reliability-for-apex-enterprise-v2-0) — AI, Governance, Cybersecurity · 2026-12-27
+## Other (368)
 - [Building a Leadership‑Owned Data‑Ethics Review Process](https://intelligence.thearchon.eu/whiteboards/building-a-leadership-owned-data-ethics-review-process) — Leadership & Organization, Governance, AI · 2026-12-26
 - [Security Design Lessons from HPE7‑A10 Questions](https://intelligence.thearchon.eu/whiteboards/security-design-lessons-from-hpe7-a10-questions) — Cybersecurity · 2026-12-26
 - [Bangla LLM Safety: Align with the EU AI Act](https://intelligence.thearchon.eu/playbooks/bangla-llm-safety-align-with-the-eu-ai-act) — AI, Cybersecurity, Governance · 2026-12-26
