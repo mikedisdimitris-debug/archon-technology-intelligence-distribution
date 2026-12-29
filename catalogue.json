@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-28T14:05:14.366Z",
+  "generatedAt": "2026-12-29T22:16:09.258Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,23 +9,308 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 1019,
+  "itemCount": 1043,
   "familyCounts": {
-    "Insights": 145,
-    "Guides": 271,
+    "Insights": 148,
+    "Guides": 278,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
-    "Practical Intelligence": 53,
+    "Practical Intelligence": 54,
     "Technology Evaluations": 14,
-    "Other": 368
+    "Other": 381
   },
   "latestItem": {
-    "title": "Zero‑Trust Implementation Guide for Legacy On‑Prem Environments",
-    "url": "https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments",
-    "publishedAt": "2026-12-26T09:01:06.000Z"
+    "title": "Vague Brief, Sharp Blame",
+    "url": "https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06",
+    "publishedAt": "2026-12-29T10:24:27.000Z"
   },
   "items": [
+    {
+      "title": "Vague Brief, Sharp Blame",
+      "url": "https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06",
+      "guid": "https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-29T10:24:27.000Z",
+      "description": "An original, fictional comedy dialogue. It is not a report of a real event."
+    },
+    {
+      "title": "Deciding on a Dedicated Cyber Resilience Team",
+      "url": "https://intelligence.thearchon.eu/guides/deciding-on-a-dedicated-cyber-resilience-team",
+      "guid": "https://intelligence.thearchon.eu/guides/deciding-on-a-dedicated-cyber-resilience-team",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-29T09:01:09.000Z",
+      "description": "Use the rise in AI‑driven attacks, the need for tailored cyber plans, and the resources you already have to decide whether a stand‑alone resilience team is justified or if existing staff can absorb the function."
+    },
+    {
+      "title": "Documentation Versus Institutional Memory",
+      "url": "https://intelligence.thearchon.eu/comparisons/documentation-versus-institutional-memory-2ebcbd",
+      "guid": "https://intelligence.thearchon.eu/comparisons/documentation-versus-institutional-memory-2ebcbd",
+      "family": "Practical Intelligence",
+      "domains": [
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-29T08:00:23.000Z",
+      "description": "Built from 3 related articles on Resilience."
+    },
+    {
+      "title": "The Picnic Spread",
+      "url": "https://intelligence.thearchon.eu/human-ai/5a91fd7f-6c16-4e03-98fc-bc1eb213169b",
+      "guid": "https://intelligence.thearchon.eu/human-ai/5a91fd7f-6c16-4e03-98fc-bc1eb213169b",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-29T07:44:54.000Z",
+      "description": "An original, fictional comedy dialogue. It is not a report of a real event."
+    },
+    {
+      "title": "Bangla LLM Safety: Align with the EU AI Act",
+      "url": "https://intelligence.thearchon.eu/whiteboards/bangla-llm-safety-align-with-the-eu-ai-act",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/bangla-llm-safety-align-with-the-eu-ai-act",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-29T06:27:02.000Z",
+      "description": "Assess risk classification, implement required safeguards, and verify prohibited‑practice compliance before deploying the Bangla LLM."
+    },
+    {
+      "title": "Secure and Compliant Handling of AI Model Pricing Data",
+      "url": "https://intelligence.thearchon.eu/guides/secure-and-compliant-handling-of-ai-model-pricing-data",
+      "guid": "https://intelligence.thearchon.eu/guides/secure-and-compliant-handling-of-ai-model-pricing-data",
+      "family": "Guides",
+      "domains": [
+        "AI"
+      ],
+      "publishedAt": "2026-12-29T05:44:35.000Z",
+      "description": "Follow FTC privacy expectations, the EU AI Act risk framework, and NCSC secure‑AI guidelines to protect sensitive information and avoid regulatory pitfalls when working with AI model pricing data."
+    },
+    {
+      "title": "Key Verifications for a Remote‑Work Network Segmentation Strategy",
+      "url": "https://intelligence.thearchon.eu/whiteboards/key-verifications-for-a-remote-work-network-segmentation-strategy",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/key-verifications-for-a-remote-work-network-segmentation-strategy",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Networking"
+      ],
+      "publishedAt": "2026-12-29T05:34:17.000Z",
+      "description": "When segmenting networks for remote workers, verify that common technologies, suppliers, and digital supply‑chain dependencies are identified, that incident‑information sharing mechanisms are in place, and that regulator guidance is."
+    },
+    {
+      "title": "Phishing Defense and Mitigation Playbook",
+      "url": "https://intelligence.thearchon.eu/playbooks/phishing-defense-and-mitigation-playbook",
+      "guid": "https://intelligence.thearchon.eu/playbooks/phishing-defense-and-mitigation-playbook",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "Leadership & Organization"
+      ],
+      "publishedAt": "2026-12-29T05:30:59.000Z",
+      "description": "When a phishing attack is identified as a major incident, activate the response plan, report it, collect evidence, and notify users to mitigate impact."
+    },
+    {
+      "title": "Assessing and Responding to AI-Driven Cyber Threats Involving Privileged Accounts",
+      "url": "https://intelligence.thearchon.eu/playbooks/assessing-and-responding-to-ai-driven-cyber-threats-involving-privileged-account",
+      "guid": "https://intelligence.thearchon.eu/playbooks/assessing-and-responding-to-ai-driven-cyber-threats-involving-privileged-account",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "Leadership & Organization"
+      ],
+      "publishedAt": "2026-12-29T05:30:55.000Z",
+      "description": "When a privileged account compromise is detected, quickly contain, gather evidence, and adjust threat models to address AI-driven attack capabilities."
+    },
+    {
+      "title": "ARCHON Guide: Post-Quantum Cryptography & AI Regulatory Compliance",
+      "url": "https://intelligence.thearchon.eu/whiteboards/archon-guide-post-quantum-cryptography-ai-regulatory-compliance",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/archon-guide-post-quantum-cryptography-ai-regulatory-compliance",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-29T05:24:23.000Z",
+      "description": "An architectural guide detailing standard migration timelines, quantum-vulnerable cryptographic identification, and AI risk-based framework requirements."
+    },
+    {
+      "title": "GitHub Secret Scanning Adds Anthropic, Baseten and Other Detectors",
+      "url": "https://intelligence.thearchon.eu/articles/github-secret-scanning-adds-anthropic-baseten-and-other-detectors",
+      "guid": "https://intelligence.thearchon.eu/articles/github-secret-scanning-adds-anthropic-baseten-and-other-detectors",
+      "family": "Insights",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-28T22:31:04.000Z",
+      "description": "GitHub expanded its Secret Scanning service on December 26, 2026 to detect Anthropic OAuth tokens, Baseten API keys, LogicMonitor SCIM tokens and Stone Pagamentos keys, and on December 23, 2026 added CrowdStrike and GoDaddy tokens. The updates work for free public repos and for private repos with GitHub Secret Protection, and can block pushes when Push Protection is enabled."
+    },
+    {
+      "title": "Secure Use of Synthetic Security Datasets",
+      "url": "https://intelligence.thearchon.eu/guides/secure-use-of-synthetic-security-datasets",
+      "guid": "https://intelligence.thearchon.eu/guides/secure-use-of-synthetic-security-datasets",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-28T17:44:21.000Z",
+      "description": "Leverage established cyber‑security frameworks to assess, protect, and monitor synthetic security datasets, ensuring risk‑aware deployment and compliance."
+    },
+    {
+      "title": "Threat Intel IOC Extraction and Forensic Triage",
+      "url": "https://intelligence.thearchon.eu/guides/threat-intel-ioc-extraction-and-forensic-triage",
+      "guid": "https://intelligence.thearchon.eu/guides/threat-intel-ioc-extraction-and-forensic-triage",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-28T17:43:11.000Z",
+      "description": "Learn how to leverage threat intelligence, indicators of compromise, and proactive threat hunting to uncover security gaps and strengthen organizational defense postures."
+    },
+    {
+      "title": "Choosing a Network Segmentation Approach for Zero‑Trust Rollout",
+      "url": "https://intelligence.thearchon.eu/guides/choosing-a-network-segmentation-approach-for-zerotrust-rollout",
+      "guid": "https://intelligence.thearchon.eu/guides/choosing-a-network-segmentation-approach-for-zerotrust-rollout",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Networking"
+      ],
+      "publishedAt": "2026-12-28T09:01:24.000Z",
+      "description": "Select a segmentation model that aligns with zero‑trust’s shift from location‑centric perimeters to fine‑grained, least‑privilege, per‑request access controls. Prioritize visibility, authentication, and authorization before any session, especially for remote, BYOD, and cloud assets."
+    },
+    {
+      "title": "ARCHON Guide: Navigating AI Frameworks and Regulations",
+      "url": "https://intelligence.thearchon.eu/whiteboards/archon-guide-navigating-ai-frameworks-and-regulations",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/archon-guide-navigating-ai-frameworks-and-regulations",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-28T06:27:56.000Z",
+      "description": "A concise, vendor-agnostic guide for understanding AI regulatory frameworks, risk-based classification, and management principles derived from official NIST and European Commission standards."
+    },
+    {
+      "title": "Cyber Attacks 2026: What Four Sources Really Show",
+      "url": "https://intelligence.thearchon.eu/guides/cyber-attacks-2026-what-four-sources-really-show",
+      "guid": "https://intelligence.thearchon.eu/guides/cyber-attacks-2026-what-four-sources-really-show",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-28T05:43:14.000Z",
+      "description": "A guide outlining 2026 cyber threat insights, focusing on agentic offensive frameworks, fundamental cyber hygiene, and future quantum location verification techniques."
+    },
+    {
+      "title": "Assessing and Responding to AI-Driven Cyber Threats",
+      "url": "https://intelligence.thearchon.eu/guides/assessing-and-responding-to-ai-driven-cyber-threats",
+      "guid": "https://intelligence.thearchon.eu/guides/assessing-and-responding-to-ai-driven-cyber-threats",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2026-12-28T05:42:37.000Z",
+      "description": "Frontier AI models can now autonomously discover and exploit complex network paths, changing the risk landscape. This guide helps you evaluate the threat, update defenses, and meet privacy expectations."
+    },
+    {
+      "title": "Deploying AI Agent Dictation Speech Safely",
+      "url": "https://intelligence.thearchon.eu/whiteboards/deploying-ai-agent-dictation-speech-safely",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/deploying-ai-agent-dictation-speech-safely",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-28T05:29:58.000Z",
+      "description": "AI agents that transcribe speech are emerging, but they must meet security standards, manage token usage, and be protected against misuse."
+    },
+    {
+      "title": "Zero‑Trust Implementation Guide for Legacy On‑Prem Environments",
+      "url": "https://intelligence.thearchon.eu/whiteboards/zero-trust-implementation-guide-for-legacy-on-prem-environments",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/zero-trust-implementation-guide-for-legacy-on-prem-environments",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-28T05:22:13.000Z",
+      "description": "Apply NCSC and NIST Zero‑Trust principles to legacy on‑prem systems by mapping architecture, establishing identities, assessing health, enforcing policies, authenticating everywhere, and monitoring continuously, while removing implicit."
+    },
+    {
+      "title": "Vercel Sandbox Delete Requests Now Wait For Session Shutdown",
+      "url": "https://intelligence.thearchon.eu/articles/vercel-sandbox-delete-requests-now-wait-for-session-shutdown",
+      "guid": "https://intelligence.thearchon.eu/articles/vercel-sandbox-delete-requests-now-wait-for-session-shutdown",
+      "family": "Insights",
+      "domains": [
+        "Cloud",
+        "IT Operations"
+      ],
+      "publishedAt": "2026-12-27T21:30:53.000Z",
+      "description": "Vercel Sandbox delete requests now wait for the current session to stop and release attached resources before returning. This change lets you remount a Vercel Drive immediately upon success without requiring any code updates."
+    },
+    {
+      "title": "From Cyberattack to Business Resilience: Cybersecurity Architecture & Governance in Modern Retail",
+      "url": "https://intelligence.thearchon.eu/articles/from-cyberattack-to-business-resilience-cybersecurity-architecture-governance-in-modern-retail",
+      "guid": "https://intelligence.thearchon.eu/articles/from-cyberattack-to-business-resilience-cybersecurity-architecture-governance-in-modern-retail",
+      "family": "Insights",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-27T21:25:00.000Z",
+      "description": "Two cybersecurity incidents within six days."
+    },
+    {
+      "title": "The UX of Hiring: Digital Transformation or GDPR Nightmare?",
+      "url": "https://intelligence.thearchon.eu/whiteboards/the-ux-of-hiring-digital-transformation-or-gdpr-nightmare",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/the-ux-of-hiring-digital-transformation-or-gdpr-nightmare",
+      "family": "Other",
+      "domains": [
+        "Governance"
+      ],
+      "publishedAt": "2026-12-27T06:26:16.000Z",
+      "description": "How most corporate hiring processes contradict everything organizations claim about digital transformation."
+    },
+    {
+      "title": "Mitigate Hitachi Energy TRO600 Series Vulnerabilities",
+      "url": "https://intelligence.thearchon.eu/whiteboards/mitigate-hitachi-energy-tro600-series-vulnerabilities",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/mitigate-hitachi-energy-tro600-series-vulnerabilities",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations",
+        "Resilience",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-27T05:35:42.000Z",
+      "description": "Apply vendor patches and verify firmware versions to address critical remote code execution and data disclosure vulnerabilities in TRO600 devices."
+    },
+    {
+      "title": "Evaluating AI Decision Reliability for APEX Enterprise v2.0",
+      "url": "https://intelligence.thearchon.eu/whiteboards/evaluating-ai-decision-reliability-for-apex-enterprise-v2-0",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/evaluating-ai-decision-reliability-for-apex-enterprise-v2-0",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Governance",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-27T05:26:29.000Z",
+      "description": "Learn how to assess whether APEX Enterprise’s AI decisions are trustworthy, compliant, and privacy‑safe."
+    },
     {
       "title": "Zero‑Trust Implementation Guide for Legacy On‑Prem Environments",
       "url": "https://intelligence.thearchon.eu/guides/zerotrust-implementation-guide-for-legacy-onprem-environments",
