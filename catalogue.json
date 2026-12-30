@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-29T22:16:09.258Z",
+  "generatedAt": "2026-12-30T12:43:25.517Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,23 +9,117 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 1043,
+  "itemCount": 1051,
   "familyCounts": {
     "Insights": 148,
-    "Guides": 278,
+    "Guides": 282,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
     "Practical Intelligence": 54,
     "Technology Evaluations": 14,
-    "Other": 381
+    "Other": 385
   },
   "latestItem": {
-    "title": "Vague Brief, Sharp Blame",
-    "url": "https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06",
-    "publishedAt": "2026-12-29T10:24:27.000Z"
+    "title": "Leadership‑Driven Cybersecurity Risk Review Before Budget Planning",
+    "url": "https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning",
+    "publishedAt": "2026-12-30T09:01:03.000Z"
   },
   "items": [
+    {
+      "title": "Leadership‑Driven Cybersecurity Risk Review Before Budget Planning",
+      "url": "https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning",
+      "guid": "https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Leadership & Organization"
+      ],
+      "publishedAt": "2026-12-30T09:01:03.000Z",
+      "description": "A concise guide for leaders to assess cyber risk using the NIST Cybersecurity Framework and CISA Cybersecurity Performance Goals, then translate findings into budget decisions."
+    },
+    {
+      "title": "Phantom Statistic",
+      "url": "https://intelligence.thearchon.eu/human-ai/ce80184a-9816-44a8-a37c-6e6a8ee42dcd",
+      "guid": "https://intelligence.thearchon.eu/human-ai/ce80184a-9816-44a8-a37c-6e6a8ee42dcd",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T07:58:21.000Z",
+      "description": "An original, fictional comedy dialogue. It is not a report of a real event."
+    },
+    {
+      "title": "AI Decision Challenge and Reversal",
+      "url": "https://intelligence.thearchon.eu/whiteboards/ai-decision-challenge-and-reversal",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/ai-decision-challenge-and-reversal",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-30T06:22:03.000Z",
+      "description": "A human-oversight response for challenging, reviewing, reversing, and learning from a materially wrong AI-assisted decision."
+    },
+    {
+      "title": "Public Grants & Subsidies: Free Sample Guide",
+      "url": "https://intelligence.thearchon.eu/guides/public-grants-subsidies-free-sample-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/public-grants-subsidies-free-sample-guide",
+      "family": "Guides",
+      "domains": [
+        "Governance"
+      ],
+      "publishedAt": "2026-12-30T05:44:42.000Z",
+      "description": "A short practical guide to understanding public grants and funding opportunities using official resources like Grants.gov and NSF."
+    },
+    {
+      "title": "2026 Year in Cyber: Free Sample",
+      "url": "https://intelligence.thearchon.eu/guides/2026-year-in-cyber-free-sample",
+      "guid": "https://intelligence.thearchon.eu/guides/2026-year-in-cyber-free-sample",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "Resilience",
+        "AI"
+      ],
+      "publishedAt": "2026-12-30T05:44:02.000Z",
+      "description": "This guide provides actionable steps for securing networks, utilizing government cyber frameworks, and responding to vulnerabilities using insights from the NCSC, CISA, and NIST."
+    },
+    {
+      "title": "Deploying AI Agents Securely and Legally",
+      "url": "https://intelligence.thearchon.eu/guides/deploying-ai-agents-securely-and-legally",
+      "guid": "https://intelligence.thearchon.eu/guides/deploying-ai-agents-securely-and-legally",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-30T05:42:52.000Z",
+      "description": "A concise guide for moving an AI agent into production while meeting UK security best‑practice and EU risk‑based compliance. Follow the steps, make the right go/think/stop decisions, and verify key checks before launch."
+    },
+    {
+      "title": "ThreatSense Cyber Threat Reasoning Guide",
+      "url": "https://intelligence.thearchon.eu/whiteboards/threatsense-cyber-threat-reasoning-guide",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/threatsense-cyber-threat-reasoning-guide",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-30T05:30:47.000Z",
+      "description": "A vendor-agnostic guide to reasoning through cyber threats, basic cyber hygiene, and risk management using official guidance from CISA, NCSC, and ENISA."
+    },
+    {
+      "title": "Linux Kernel and Cloud High CVEs Guide",
+      "url": "https://intelligence.thearchon.eu/whiteboards/linux-kernel-and-cloud-high-cves-guide",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/linux-kernel-and-cloud-high-cves-guide",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-30T05:22:28.000Z",
+      "description": "Practical guidance for addressing high-severity vulnerabilities in cloud and Linux environments using authoritative catalog and framework sources."
+    },
     {
       "title": "Vague Brief, Sharp Blame",
       "url": "https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06",

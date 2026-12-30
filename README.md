@@ -5,21 +5,21 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Tue, 29 Dec 2026 22:16:09 GMT (2026-12-29T22:16:09.258Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Wed, 30 Dec 2026 12:43:25 GMT (2026-12-30T12:43:25.517Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**1043 indexed items** across families: Insights (148) · Guides (278) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (54) · Technology Evaluations (14) · Other (381)
+**1051 indexed items** across families: Insights (148) · Guides (282) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (54) · Technology Evaluations (14) · Other (385)
 
 ## Newest
+- [Leadership‑Driven Cybersecurity Risk Review Before Budget Planning](https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning) — Guides · Cybersecurity, Leadership & Organization · 2026-12-30
+- [Phantom Statistic](https://intelligence.thearchon.eu/human-ai/ce80184a-9816-44a8-a37c-6e6a8ee42dcd) — Other · 2026-12-30
+- [AI Decision Challenge and Reversal](https://intelligence.thearchon.eu/whiteboards/ai-decision-challenge-and-reversal) — Other · AI, Governance · 2026-12-30
+- [Public Grants & Subsidies: Free Sample Guide](https://intelligence.thearchon.eu/guides/public-grants-subsidies-free-sample-guide) — Guides · Governance · 2026-12-30
+- [2026 Year in Cyber: Free Sample](https://intelligence.thearchon.eu/guides/2026-year-in-cyber-free-sample) — Guides · Cybersecurity, Governance, Resilience, AI · 2026-12-30
+- [Deploying AI Agents Securely and Legally](https://intelligence.thearchon.eu/guides/deploying-ai-agents-securely-and-legally) — Guides · AI, Cybersecurity, Governance · 2026-12-30
+- [ThreatSense Cyber Threat Reasoning Guide](https://intelligence.thearchon.eu/whiteboards/threatsense-cyber-threat-reasoning-guide) — Other · Cybersecurity · 2026-12-30
+- [Linux Kernel and Cloud High CVEs Guide](https://intelligence.thearchon.eu/whiteboards/linux-kernel-and-cloud-high-cves-guide) — Other · Cybersecurity, Cloud · 2026-12-30
 - [Vague Brief, Sharp Blame](https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06) — Other · 2026-12-29
 - [Deciding on a Dedicated Cyber Resilience Team](https://intelligence.thearchon.eu/guides/deciding-on-a-dedicated-cyber-resilience-team) — Guides · Cybersecurity, Resilience · 2026-12-29
-- [Documentation Versus Institutional Memory](https://intelligence.thearchon.eu/comparisons/documentation-versus-institutional-memory-2ebcbd) — Practical Intelligence · Resilience · 2026-12-29
-- [The Picnic Spread](https://intelligence.thearchon.eu/human-ai/5a91fd7f-6c16-4e03-98fc-bc1eb213169b) — Other · 2026-12-29
-- [Bangla LLM Safety: Align with the EU AI Act](https://intelligence.thearchon.eu/whiteboards/bangla-llm-safety-align-with-the-eu-ai-act) — Other · AI, Cybersecurity, Governance · 2026-12-29
-- [Secure and Compliant Handling of AI Model Pricing Data](https://intelligence.thearchon.eu/guides/secure-and-compliant-handling-of-ai-model-pricing-data) — Guides · AI · 2026-12-29
-- [Key Verifications for a Remote‑Work Network Segmentation Strategy](https://intelligence.thearchon.eu/whiteboards/key-verifications-for-a-remote-work-network-segmentation-strategy) — Other · Cybersecurity, Networking · 2026-12-29
-- [Phishing Defense and Mitigation Playbook](https://intelligence.thearchon.eu/playbooks/phishing-defense-and-mitigation-playbook) — Other · Cybersecurity, Governance, Leadership & Organization · 2026-12-29
-- [Assessing and Responding to AI-Driven Cyber Threats Involving Privileged Accounts](https://intelligence.thearchon.eu/playbooks/assessing-and-responding-to-ai-driven-cyber-threats-involving-privileged-account) — Other · Cybersecurity, Governance, Leadership & Organization · 2026-12-29
-- [ARCHON Guide: Post-Quantum Cryptography & AI Regulatory Compliance](https://intelligence.thearchon.eu/whiteboards/archon-guide-post-quantum-cryptography-ai-regulatory-compliance) — Other · Cybersecurity, AI, Governance · 2026-12-29
 
 ## Insights (148)
 - [GitHub Secret Scanning Adds Anthropic, Baseten and Other Detectors](https://intelligence.thearchon.eu/articles/github-secret-scanning-adds-anthropic-baseten-and-other-detectors) — Cybersecurity · 2026-12-28
@@ -171,7 +171,11 @@ _Last generated: Tue, 29 Dec 2026 22:16:09 GMT (2026-12-29T22:16:09.258Z) · sou
 - [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/articles/ux-hiring-digital-transformation-gdpr-nightmare-dimitris-mikedis-ztlrf) — Governance · 2026-04-21
 - [The Silent Reality of Today’s Job Market: Delays, Silence, and Unrealistic Expectations](https://intelligence.thearchon.eu/articles/silent-reality-todays-job-market-delays-silence-dimitris-mikedis-5wmxf) — Leadership & Organization · 2026-04-16
 
-## Guides (278)
+## Guides (282)
+- [Leadership‑Driven Cybersecurity Risk Review Before Budget Planning](https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning) — Cybersecurity, Leadership & Organization · 2026-12-30
+- [Public Grants & Subsidies: Free Sample Guide](https://intelligence.thearchon.eu/guides/public-grants-subsidies-free-sample-guide) — Governance · 2026-12-30
+- [2026 Year in Cyber: Free Sample](https://intelligence.thearchon.eu/guides/2026-year-in-cyber-free-sample) — Cybersecurity, Governance, Resilience, AI · 2026-12-30
+- [Deploying AI Agents Securely and Legally](https://intelligence.thearchon.eu/guides/deploying-ai-agents-securely-and-legally) — AI, Cybersecurity, Governance · 2026-12-30
 - [Deciding on a Dedicated Cyber Resilience Team](https://intelligence.thearchon.eu/guides/deciding-on-a-dedicated-cyber-resilience-team) — Cybersecurity, Resilience · 2026-12-29
 - [Secure and Compliant Handling of AI Model Pricing Data](https://intelligence.thearchon.eu/guides/secure-and-compliant-handling-of-ai-model-pricing-data) — AI · 2026-12-29
 - [Secure Use of Synthetic Security Datasets](https://intelligence.thearchon.eu/guides/secure-use-of-synthetic-security-datasets) — Cybersecurity, AI · 2026-12-28
@@ -697,7 +701,11 @@ _Last generated: Tue, 29 Dec 2026 22:16:09 GMT (2026-12-29T22:16:09.258Z) · sou
 - [ManageEngine PAM360: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-pam360) — Identity, Cybersecurity, Governance
 - [ManageEngine ServiceDesk Plus: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-servicedesk-plus) — IT Operations, Governance
 
-## Other (381)
+## Other (385)
+- [Phantom Statistic](https://intelligence.thearchon.eu/human-ai/ce80184a-9816-44a8-a37c-6e6a8ee42dcd) — 2026-12-30
+- [AI Decision Challenge and Reversal](https://intelligence.thearchon.eu/whiteboards/ai-decision-challenge-and-reversal) — AI, Governance · 2026-12-30
+- [ThreatSense Cyber Threat Reasoning Guide](https://intelligence.thearchon.eu/whiteboards/threatsense-cyber-threat-reasoning-guide) — Cybersecurity · 2026-12-30
+- [Linux Kernel and Cloud High CVEs Guide](https://intelligence.thearchon.eu/whiteboards/linux-kernel-and-cloud-high-cves-guide) — Cybersecurity, Cloud · 2026-12-30
 - [Vague Brief, Sharp Blame](https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06) — 2026-12-29
 - [The Picnic Spread](https://intelligence.thearchon.eu/human-ai/5a91fd7f-6c16-4e03-98fc-bc1eb213169b) — 2026-12-29
 - [Bangla LLM Safety: Align with the EU AI Act](https://intelligence.thearchon.eu/whiteboards/bangla-llm-safety-align-with-the-eu-ai-act) — AI, Cybersecurity, Governance · 2026-12-29
