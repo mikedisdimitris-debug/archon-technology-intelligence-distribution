@@ -5,23 +5,24 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Wed, 30 Dec 2026 12:43:25 GMT (2026-12-30T12:43:25.517Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Thu, 31 Dec 2026 12:58:37 GMT (2026-12-31T12:58:37.859Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**1051 indexed items** across families: Insights (148) · Guides (282) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (54) · Technology Evaluations (14) · Other (385)
+**1076 indexed items** across families: Insights (149) · Guides (286) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (55) · Technology Evaluations (14) · Other (404)
 
 ## Newest
-- [Leadership‑Driven Cybersecurity Risk Review Before Budget Planning](https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning) — Guides · Cybersecurity, Leadership & Organization · 2026-12-30
-- [Phantom Statistic](https://intelligence.thearchon.eu/human-ai/ce80184a-9816-44a8-a37c-6e6a8ee42dcd) — Other · 2026-12-30
-- [AI Decision Challenge and Reversal](https://intelligence.thearchon.eu/whiteboards/ai-decision-challenge-and-reversal) — Other · AI, Governance · 2026-12-30
-- [Public Grants & Subsidies: Free Sample Guide](https://intelligence.thearchon.eu/guides/public-grants-subsidies-free-sample-guide) — Guides · Governance · 2026-12-30
-- [2026 Year in Cyber: Free Sample](https://intelligence.thearchon.eu/guides/2026-year-in-cyber-free-sample) — Guides · Cybersecurity, Governance, Resilience, AI · 2026-12-30
-- [Deploying AI Agents Securely and Legally](https://intelligence.thearchon.eu/guides/deploying-ai-agents-securely-and-legally) — Guides · AI, Cybersecurity, Governance · 2026-12-30
-- [ThreatSense Cyber Threat Reasoning Guide](https://intelligence.thearchon.eu/whiteboards/threatsense-cyber-threat-reasoning-guide) — Other · Cybersecurity · 2026-12-30
-- [Linux Kernel and Cloud High CVEs Guide](https://intelligence.thearchon.eu/whiteboards/linux-kernel-and-cloud-high-cves-guide) — Other · Cybersecurity, Cloud · 2026-12-30
-- [Vague Brief, Sharp Blame](https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06) — Other · 2026-12-29
-- [Deciding on a Dedicated Cyber Resilience Team](https://intelligence.thearchon.eu/guides/deciding-on-a-dedicated-cyber-resilience-team) — Guides · Cybersecurity, Resilience · 2026-12-29
+- [Resilience Readiness Drill for Multi‑Region Cloud Outages](https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages) — Guides · Resilience, Cloud · 2026-12-31
+- [Software Vendor Governance and Compliance](https://intelligence.thearchon.eu/quizzes/software-vendor-governance-and-compliance-2d1889) — Practical Intelligence · Leadership & Organization · 2026-12-31
+- [The Missing Contract Count](https://intelligence.thearchon.eu/human-ai/2484eae5-d41e-476e-a41b-0aff2374dc4e) — Other · 2026-12-31
+- [AI Policy, Risk, and Capability Guide](https://intelligence.thearchon.eu/whiteboards/ai-policy-risk-and-capability-guide) — Other · AI, Cybersecurity, Governance · 2026-12-31
+- [Verify Before Approving a Third-Party Cloud Backup Service](https://intelligence.thearchon.eu/whiteboards/verify-before-approving-a-third-party-cloud-backup-service-c64e92) — Other · Cloud, Resilience, Cybersecurity, Governance · 2026-12-31
+- [Navigating EU Data Protection Obligations](https://intelligence.thearchon.eu/guides/navigating-eu-data-protection-obligations) — Guides · Governance, Cybersecurity · 2026-12-31
+- [Backup and Recovery Readiness](https://intelligence.thearchon.eu/whiteboards/backup-and-recovery-readiness) — Other · Cybersecurity, IT Operations, Resilience · 2026-12-31
+- [Ransomware Threat Response for Banking Organizations](https://intelligence.thearchon.eu/playbooks/ransomware-threat-response-for-banking-organizations) — Other · Cybersecurity, IT Operations, Governance, Resilience · 2026-12-31
+- [Cloudflare Increases Cache Reserve And R2 Storage Prices For 2027](https://intelligence.thearchon.eu/articles/cloudflare-increases-cache-reserve-and-r2-storage-prices-for-2027) — Insights · Cloud · 2026-12-30
+- [Together, We Made Something Better](https://intelligence.thearchon.eu/human-ai/266cf8e5-4bbc-4088-9e52-185751df682d) — Other · 2026-12-30
 
-## Insights (148)
+## Insights (149)
+- [Cloudflare Increases Cache Reserve And R2 Storage Prices For 2027](https://intelligence.thearchon.eu/articles/cloudflare-increases-cache-reserve-and-r2-storage-prices-for-2027) — Cloud · 2026-12-30
 - [GitHub Secret Scanning Adds Anthropic, Baseten and Other Detectors](https://intelligence.thearchon.eu/articles/github-secret-scanning-adds-anthropic-baseten-and-other-detectors) — Cybersecurity · 2026-12-28
 - [Vercel Sandbox Delete Requests Now Wait For Session Shutdown](https://intelligence.thearchon.eu/articles/vercel-sandbox-delete-requests-now-wait-for-session-shutdown) — Cloud, IT Operations · 2026-12-27
 - [From Cyberattack to Business Resilience: Cybersecurity Architecture & Governance in Modern Retail](https://intelligence.thearchon.eu/articles/from-cyberattack-to-business-resilience-cybersecurity-architecture-governance-in-modern-retail) — Cybersecurity, Governance, Resilience · 2026-12-27
@@ -171,7 +172,11 @@ _Last generated: Wed, 30 Dec 2026 12:43:25 GMT (2026-12-30T12:43:25.517Z) · sou
 - [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/articles/ux-hiring-digital-transformation-gdpr-nightmare-dimitris-mikedis-ztlrf) — Governance · 2026-04-21
 - [The Silent Reality of Today’s Job Market: Delays, Silence, and Unrealistic Expectations](https://intelligence.thearchon.eu/articles/silent-reality-todays-job-market-delays-silence-dimitris-mikedis-5wmxf) — Leadership & Organization · 2026-04-16
 
-## Guides (282)
+## Guides (286)
+- [Resilience Readiness Drill for Multi‑Region Cloud Outages](https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages) — Resilience, Cloud · 2026-12-31
+- [Navigating EU Data Protection Obligations](https://intelligence.thearchon.eu/guides/navigating-eu-data-protection-obligations) — Governance, Cybersecurity · 2026-12-31
+- [Global Cyberattacks & Banking Risk Guide](https://intelligence.thearchon.eu/guides/global-cyberattacks-banking-risk-guide) — Cybersecurity, Resilience · 2026-12-30
+- [Frontier AI Compliance Tracker 2027 (8 Labs)](https://intelligence.thearchon.eu/guides/frontier-ai-compliance-tracker-2027-8-labs) — AI, Governance · 2026-12-30
 - [Leadership‑Driven Cybersecurity Risk Review Before Budget Planning](https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning) — Cybersecurity, Leadership & Organization · 2026-12-30
 - [Public Grants & Subsidies: Free Sample Guide](https://intelligence.thearchon.eu/guides/public-grants-subsidies-free-sample-guide) — Governance · 2026-12-30
 - [2026 Year in Cyber: Free Sample](https://intelligence.thearchon.eu/guides/2026-year-in-cyber-free-sample) — Cybersecurity, Governance, Resilience, AI · 2026-12-30
@@ -629,7 +634,8 @@ _Last generated: Wed, 30 Dec 2026 12:43:25 GMT (2026-12-30T12:43:25.517Z) · sou
 - [Why IT Service Management (ITSM) Is Essential for Modern Enterprises](https://intelligence.thearchon.eu/carousels/why-it-service-management-itsm-is-essential-for-modern-enterprises) — IT Operations, Governance, Resilience, Cloud, Cybersecurity · 2026-09-18
 - [AI Governance: Who Controls the AI Agent?](https://intelligence.thearchon.eu/carousels/ai-governance-who-controls-the-ai-agent) — AI, Governance, Cybersecurity, Resilience · 2026-09-18
 
-## Practical Intelligence (54)
+## Practical Intelligence (55)
+- [Software Vendor Governance and Compliance](https://intelligence.thearchon.eu/quizzes/software-vendor-governance-and-compliance-2d1889) — Leadership & Organization · 2026-12-31
 - [Documentation Versus Institutional Memory](https://intelligence.thearchon.eu/comparisons/documentation-versus-institutional-memory-2ebcbd) — Resilience · 2026-12-29
 - [Governance Essentials for Digital Transformation](https://intelligence.thearchon.eu/checklists/governance-essentials-for-digital-transformation-dda8a1) — Governance · 2026-12-26
 - [IT Operations Data Integrity and Integration Governance](https://intelligence.thearchon.eu/quizzes/it-operations-data-integrity-and-integration-governance-e7e236) — IT Operations · 2026-12-24
@@ -701,12 +707,31 @@ _Last generated: Wed, 30 Dec 2026 12:43:25 GMT (2026-12-30T12:43:25.517Z) · sou
 - [ManageEngine PAM360: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-pam360) — Identity, Cybersecurity, Governance
 - [ManageEngine ServiceDesk Plus: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-servicedesk-plus) — IT Operations, Governance
 
-## Other (385)
+## Other (404)
+- [The Missing Contract Count](https://intelligence.thearchon.eu/human-ai/2484eae5-d41e-476e-a41b-0aff2374dc4e) — 2026-12-31
+- [AI Policy, Risk, and Capability Guide](https://intelligence.thearchon.eu/whiteboards/ai-policy-risk-and-capability-guide) — AI, Cybersecurity, Governance · 2026-12-31
+- [Verify Before Approving a Third-Party Cloud Backup Service](https://intelligence.thearchon.eu/whiteboards/verify-before-approving-a-third-party-cloud-backup-service-c64e92) — Cloud, Resilience, Cybersecurity, Governance · 2026-12-31
+- [Backup and Recovery Readiness](https://intelligence.thearchon.eu/whiteboards/backup-and-recovery-readiness) — Cybersecurity, IT Operations, Resilience · 2026-12-31
+- [Ransomware Threat Response for Banking Organizations](https://intelligence.thearchon.eu/playbooks/ransomware-threat-response-for-banking-organizations) — Cybersecurity, IT Operations, Governance, Resilience · 2026-12-31
+- [Together, We Made Something Better](https://intelligence.thearchon.eu/human-ai/266cf8e5-4bbc-4088-9e52-185751df682d) — 2026-12-30
+- [The Autonomy You Need to Keep](https://intelligence.thearchon.eu/human-ai/3cbbb5c0-7dd3-4923-8af1-95053a080ef7) — 2026-12-30
+- [I Don't Need Fast Production](https://intelligence.thearchon.eu/human-ai/407daceb-86c8-4791-bf01-fa6c48494d0c) — 2026-12-30
+- [Don't Just Agree With Me](https://intelligence.thearchon.eu/human-ai/450b94f2-8055-415d-8347-75a3e5ece4d4) — 2026-12-30
+- [The Wrong Classification](https://intelligence.thearchon.eu/human-ai/502de100-2e06-452c-865b-bdfcffcdbd69) — 2026-12-30
+- [I Just Demonstrated the Risk](https://intelligence.thearchon.eu/human-ai/64afbab7-7d15-4da5-9239-bc9e3fd1f84c) — 2026-12-30
+- [Something That Matters](https://intelligence.thearchon.eu/human-ai/7ae65c8d-c361-4cc2-ac2b-4fcc069b4161) — 2026-12-30
+- [Confidence Is Not Evidence](https://intelligence.thearchon.eu/human-ai/7ea37698-5ed3-431b-b518-a469eed9c9fa) — 2026-12-30
+- [Working Perfectly](https://intelligence.thearchon.eu/human-ai/aadcf842-05d7-4ab7-ae4c-67e44f0a6cf7) — 2026-12-30
+- [We Already Discussed This](https://intelligence.thearchon.eu/human-ai/bd0460b7-89b7-476b-907c-a006be576bcb) — 2026-12-30
+- [The Textbook Doesn't Pay Salaries](https://intelligence.thearchon.eu/human-ai/c9dd4182-67f5-4eee-837e-1ba0d2356745) — 2026-12-30
+- [Free Doesn't Mean Easy](https://intelligence.thearchon.eu/human-ai/cbfc3954-978d-4d71-a0d0-8650e2d58711) — 2026-12-30
+- [Let Me Finish](https://intelligence.thearchon.eu/human-ai/d0bdf8c7-7be7-4767-a0ef-20961c969cf4) — 2026-12-30
+- [Two Missed Checks](https://intelligence.thearchon.eu/human-ai/f1826595-e24a-40f4-9d8f-557e431d2cfc) — 2026-12-30
+- [Successfully Failed](https://intelligence.thearchon.eu/human-ai/f928feca-f23d-4aae-a0bb-5f48ab261bab) — 2026-12-30
 - [Phantom Statistic](https://intelligence.thearchon.eu/human-ai/ce80184a-9816-44a8-a37c-6e6a8ee42dcd) — 2026-12-30
 - [AI Decision Challenge and Reversal](https://intelligence.thearchon.eu/whiteboards/ai-decision-challenge-and-reversal) — AI, Governance · 2026-12-30
 - [ThreatSense Cyber Threat Reasoning Guide](https://intelligence.thearchon.eu/whiteboards/threatsense-cyber-threat-reasoning-guide) — Cybersecurity · 2026-12-30
 - [Linux Kernel and Cloud High CVEs Guide](https://intelligence.thearchon.eu/whiteboards/linux-kernel-and-cloud-high-cves-guide) — Cybersecurity, Cloud · 2026-12-30
-- [Vague Brief, Sharp Blame](https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06) — 2026-12-29
 - [The Picnic Spread](https://intelligence.thearchon.eu/human-ai/5a91fd7f-6c16-4e03-98fc-bc1eb213169b) — 2026-12-29
 - [Bangla LLM Safety: Align with the EU AI Act](https://intelligence.thearchon.eu/whiteboards/bangla-llm-safety-align-with-the-eu-ai-act) — AI, Cybersecurity, Governance · 2026-12-29
 - [Key Verifications for a Remote‑Work Network Segmentation Strategy](https://intelligence.thearchon.eu/whiteboards/key-verifications-for-a-remote-work-network-segmentation-strategy) — Cybersecurity, Networking · 2026-12-29

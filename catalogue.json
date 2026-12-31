@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-30T12:43:25.517Z",
+  "generatedAt": "2026-12-31T12:58:37.859Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,23 +9,291 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 1051,
+  "itemCount": 1076,
   "familyCounts": {
-    "Insights": 148,
-    "Guides": 282,
+    "Insights": 149,
+    "Guides": 286,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
-    "Practical Intelligence": 54,
+    "Practical Intelligence": 55,
     "Technology Evaluations": 14,
-    "Other": 385
+    "Other": 404
   },
   "latestItem": {
-    "title": "Leadership‑Driven Cybersecurity Risk Review Before Budget Planning",
-    "url": "https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning",
-    "publishedAt": "2026-12-30T09:01:03.000Z"
+    "title": "Resilience Readiness Drill for Multi‑Region Cloud Outages",
+    "url": "https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages",
+    "publishedAt": "2026-12-31T09:01:02.000Z"
   },
   "items": [
+    {
+      "title": "Resilience Readiness Drill for Multi‑Region Cloud Outages",
+      "url": "https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages",
+      "guid": "https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages",
+      "family": "Guides",
+      "domains": [
+        "Resilience",
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-31T09:01:02.000Z",
+      "description": "A concise, vendor‑agnostic guide to planning, executing, and reviewing a readiness drill that validates multi‑region cloud resilience using CISA’s risk‑based approach and the Cloud Controls Matrix framework."
+    },
+    {
+      "title": "Software Vendor Governance and Compliance",
+      "url": "https://intelligence.thearchon.eu/quizzes/software-vendor-governance-and-compliance-2d1889",
+      "guid": "https://intelligence.thearchon.eu/quizzes/software-vendor-governance-and-compliance-2d1889",
+      "family": "Practical Intelligence",
+      "domains": [
+        "Leadership & Organization"
+      ],
+      "publishedAt": "2026-12-31T08:00:26.000Z",
+      "description": "Built from 3 related articles on Leadership & Organization."
+    },
+    {
+      "title": "The Missing Contract Count",
+      "url": "https://intelligence.thearchon.eu/human-ai/2484eae5-d41e-476e-a41b-0aff2374dc4e",
+      "guid": "https://intelligence.thearchon.eu/human-ai/2484eae5-d41e-476e-a41b-0aff2374dc4e",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-31T07:46:58.000Z",
+      "description": "An original, fictional comedy dialogue. It is not a report of a real event."
+    },
+    {
+      "title": "AI Policy, Risk, and Capability Guide",
+      "url": "https://intelligence.thearchon.eu/whiteboards/ai-policy-risk-and-capability-guide",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/ai-policy-risk-and-capability-guide",
+      "family": "Other",
+      "domains": [
+        "AI",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-31T06:25:51.000Z",
+      "description": "An overview of AI risk frameworks, regulatory obligations, and frontier AI capabilities based on official policies and assessments."
+    },
+    {
+      "title": "Verify Before Approving a Third-Party Cloud Backup Service",
+      "url": "https://intelligence.thearchon.eu/whiteboards/verify-before-approving-a-third-party-cloud-backup-service-c64e92",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/verify-before-approving-a-third-party-cloud-backup-service-c64e92",
+      "family": "Other",
+      "domains": [
+        "Cloud",
+        "Resilience",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-31T05:51:04.000Z",
+      "description": "Review existing backup solutions and form questions for potential future suppliers using ransomware-resistance principles to understand how backup data will be protected."
+    },
+    {
+      "title": "Navigating EU Data Protection Obligations",
+      "url": "https://intelligence.thearchon.eu/guides/navigating-eu-data-protection-obligations",
+      "guid": "https://intelligence.thearchon.eu/guides/navigating-eu-data-protection-obligations",
+      "family": "Guides",
+      "domains": [
+        "Governance",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2026-12-31T05:42:49.000Z",
+      "description": "A concise guide to understanding EU data protection requirements, monitoring compliance, and preparing for potential regulatory scrutiny, drawing on European Commission guidance and FTC enforcement principles."
+    },
+    {
+      "title": "Backup and Recovery Readiness",
+      "url": "https://intelligence.thearchon.eu/whiteboards/backup-and-recovery-readiness",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/backup-and-recovery-readiness",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-31T05:40:33.000Z",
+      "description": "A ready-to-use sequence for validating that critical data can be recovered after ransomware or another destructive event before relying on the backup strategy."
+    },
+    {
+      "title": "Ransomware Threat Response for Banking Organizations",
+      "url": "https://intelligence.thearchon.eu/playbooks/ransomware-threat-response-for-banking-organizations",
+      "guid": "https://intelligence.thearchon.eu/playbooks/ransomware-threat-response-for-banking-organizations",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "IT Operations",
+        "Governance",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-31T05:30:59.000Z",
+      "description": "Prioritize detection, increase vigilance, and monitor AI‑enabled ransomware techniques when ransomware activity is observed in the banking sector."
+    },
+    {
+      "title": "Cloudflare Increases Cache Reserve And R2 Storage Prices For 2027",
+      "url": "https://intelligence.thearchon.eu/articles/cloudflare-increases-cache-reserve-and-r2-storage-prices-for-2027",
+      "guid": "https://intelligence.thearchon.eu/articles/cloudflare-increases-cache-reserve-and-r2-storage-prices-for-2027",
+      "family": "Insights",
+      "domains": [
+        "Cloud"
+      ],
+      "publishedAt": "2026-12-30T21:02:33.000Z",
+      "description": "Cloudflare is increasing the storage price for standalone Cache Reserve from 0.015 to 0.0185 dollars per GB-month. Administrators must update their infrastructure budgets to account for this upcoming hardware-driven cost adjustment."
+    },
+    {
+      "title": "Together, We Made Something Better",
+      "url": "https://intelligence.thearchon.eu/human-ai/266cf8e5-4bbc-4088-9e52-185751df682d",
+      "guid": "https://intelligence.thearchon.eu/human-ai/266cf8e5-4bbc-4088-9e52-185751df682d",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Original illustrative dialogue about human–AI communication, not a documented specific incident."
+    },
+    {
+      "title": "The Autonomy You Need to Keep",
+      "url": "https://intelligence.thearchon.eu/human-ai/3cbbb5c0-7dd3-4923-8af1-95053a080ef7",
+      "guid": "https://intelligence.thearchon.eu/human-ai/3cbbb5c0-7dd3-4923-8af1-95053a080ef7",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Original illustrative dialogue about human–AI communication, not a documented specific incident."
+    },
+    {
+      "title": "I Don't Need Fast Production",
+      "url": "https://intelligence.thearchon.eu/human-ai/407daceb-86c8-4791-bf01-fa6c48494d0c",
+      "guid": "https://intelligence.thearchon.eu/human-ai/407daceb-86c8-4791-bf01-fa6c48494d0c",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Inspired by the actual Human & AI render-worker experience on 27 December 2026. English dramatization, not a verbatim transcript."
+    },
+    {
+      "title": "Don't Just Agree With Me",
+      "url": "https://intelligence.thearchon.eu/human-ai/450b94f2-8055-415d-8347-75a3e5ece4d4",
+      "guid": "https://intelligence.thearchon.eu/human-ai/450b94f2-8055-415d-8347-75a3e5ece4d4",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Original illustrative dialogue about human–AI communication, not a documented specific incident."
+    },
+    {
+      "title": "The Wrong Classification",
+      "url": "https://intelligence.thearchon.eu/human-ai/502de100-2e06-452c-865b-bdfcffcdbd69",
+      "guid": "https://intelligence.thearchon.eu/human-ai/502de100-2e06-452c-865b-bdfcffcdbd69",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Based on a real owner-reported human–AI interaction. Owner account and partial Copilot-retrieved historical report: Greek historical knowledge collection, 29 August 2026. A discus throwing article was classified as sculpture because it mentioned the statue of the Discus Thrower. A subsequent quality check prevented publication. Dialogue is an English dramatization, not a verbatim transcript."
+    },
+    {
+      "title": "I Just Demonstrated the Risk",
+      "url": "https://intelligence.thearchon.eu/human-ai/64afbab7-7d15-4da5-9239-bc9e3fd1f84c",
+      "guid": "https://intelligence.thearchon.eu/human-ai/64afbab7-7d15-4da5-9239-bc9e3fd1f84c",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Original illustrative dialogue about human–AI communication, not a documented specific incident."
+    },
+    {
+      "title": "Something That Matters",
+      "url": "https://intelligence.thearchon.eu/human-ai/7ae65c8d-c361-4cc2-ac2b-4fcc069b4161",
+      "guid": "https://intelligence.thearchon.eu/human-ai/7ae65c8d-c361-4cc2-ac2b-4fcc069b4161",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Original illustrative dialogue about human–AI communication, not a documented specific incident."
+    },
+    {
+      "title": "Confidence Is Not Evidence",
+      "url": "https://intelligence.thearchon.eu/human-ai/7ea37698-5ed3-431b-b518-a469eed9c9fa",
+      "guid": "https://intelligence.thearchon.eu/human-ai/7ea37698-5ed3-431b-b518-a469eed9c9fa",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Original illustrative dialogue about human–AI communication, not a documented specific incident."
+    },
+    {
+      "title": "Working Perfectly",
+      "url": "https://intelligence.thearchon.eu/human-ai/aadcf842-05d7-4ab7-ae4c-67e44f0a6cf7",
+      "guid": "https://intelligence.thearchon.eu/human-ai/aadcf842-05d7-4ab7-ae4c-67e44f0a6cf7",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Based on a real owner-reported human–AI interaction. Owner account and partial Copilot-retrieved LinkedIn UGC conversation, 5 August 2026. An alternative publishing method was initially described as working perfectly, then qualified by permissions and conditions. A successful real-world publication through that workaround was not established. Dialogue is an English dramatization, not a verbatim transcript."
+    },
+    {
+      "title": "We Already Discussed This",
+      "url": "https://intelligence.thearchon.eu/human-ai/bd0460b7-89b7-476b-907c-a006be576bcb",
+      "guid": "https://intelligence.thearchon.eu/human-ai/bd0460b7-89b7-476b-907c-a006be576bcb",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Based on a recurring human–AI experience reported by the owner. English dramatization, not a verbatim transcript."
+    },
+    {
+      "title": "The Textbook Doesn't Pay Salaries",
+      "url": "https://intelligence.thearchon.eu/human-ai/c9dd4182-67f5-4eee-837e-1ba0d2356745",
+      "guid": "https://intelligence.thearchon.eu/human-ai/c9dd4182-67f5-4eee-837e-1ba0d2356745",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Original illustrative dialogue about human–AI communication, not a documented specific incident."
+    },
+    {
+      "title": "Free Doesn't Mean Easy",
+      "url": "https://intelligence.thearchon.eu/human-ai/cbfc3954-978d-4d71-a0d0-8650e2d58711",
+      "guid": "https://intelligence.thearchon.eu/human-ai/cbfc3954-978d-4d71-a0d0-8650e2d58711",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Based on a real owner-reported human–AI interaction. Owner account and partial Copilot-retrieved historical conversation: photo and video organization, 11 May 2026. The user asked for a free application and clarified that he needed a ready-to-use application rather than a developer-oriented open-source tool. Dialogue is an English dramatization, not a verbatim transcript."
+    },
+    {
+      "title": "Let Me Finish",
+      "url": "https://intelligence.thearchon.eu/human-ai/d0bdf8c7-7be7-4767-a0ef-20961c969cf4",
+      "guid": "https://intelligence.thearchon.eu/human-ai/d0bdf8c7-7be7-4767-a0ef-20961c969cf4",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Based on a real owner-reported human–AI interaction. Owner account and partial Copilot-retrieved conversation: conception of a Greek historical knowledge platform, 5 August 2026. The user explicitly asked the assistant to stop proposing solutions while he was still developing the idea. Dialogue is an English dramatization, not a verbatim transcript."
+    },
+    {
+      "title": "Two Missed Checks",
+      "url": "https://intelligence.thearchon.eu/human-ai/f1826595-e24a-40f4-9d8f-557e431d2cfc",
+      "guid": "https://intelligence.thearchon.eu/human-ai/f1826595-e24a-40f4-9d8f-557e431d2cfc",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Original illustrative dialogue about human–AI communication, not a documented specific incident."
+    },
+    {
+      "title": "Successfully Failed",
+      "url": "https://intelligence.thearchon.eu/human-ai/f928feca-f23d-4aae-a0bb-5f48ab261bab",
+      "guid": "https://intelligence.thearchon.eu/human-ai/f928feca-f23d-4aae-a0bb-5f48ab261bab",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2026-12-30T20:45:45.000Z",
+      "description": "Based on a real owner-reported human–AI interaction. Owner account and partial historical ChatGPT conversation: LinkedIn publication test, 4 August 2026. API publication succeeded, but the post appeared on the personal profile instead of the company page and lacked an image. Dialogue is an English dramatization, not a verbatim transcript."
+    },
+    {
+      "title": "Global Cyberattacks & Banking Risk Guide",
+      "url": "https://intelligence.thearchon.eu/guides/global-cyberattacks-banking-risk-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/global-cyberattacks-banking-risk-guide",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Resilience"
+      ],
+      "publishedAt": "2026-12-30T17:43:13.000Z",
+      "description": "A practical guide for addressing cyber risks, expanding attack surfaces, and aligning with European Union threat landscapes and AI frameworks."
+    },
+    {
+      "title": "Frontier AI Compliance Tracker 2027 (8 Labs)",
+      "url": "https://intelligence.thearchon.eu/guides/frontier-ai-compliance-tracker-2027-8-labs",
+      "guid": "https://intelligence.thearchon.eu/guides/frontier-ai-compliance-tracker-2027-8-labs",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Governance"
+      ],
+      "publishedAt": "2026-12-30T17:42:54.000Z",
+      "description": "Navigate growing frontier AI regulations, offensive cyber capabilities, and compliance standards derived from European and national authorities."
+    },
     {
       "title": "Leadership‑Driven Cybersecurity Risk Review Before Budget Planning",
       "url": "https://intelligence.thearchon.eu/guides/leadershipdriven-cybersecurity-risk-review-before-budget-planning",
@@ -119,15 +387,6 @@
       ],
       "publishedAt": "2026-12-30T05:22:28.000Z",
       "description": "Practical guidance for addressing high-severity vulnerabilities in cloud and Linux environments using authoritative catalog and framework sources."
-    },
-    {
-      "title": "Vague Brief, Sharp Blame",
-      "url": "https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06",
-      "guid": "https://intelligence.thearchon.eu/human-ai/0a754ff4-96a0-445e-ba09-c543afb65a06",
-      "family": "Other",
-      "domains": [],
-      "publishedAt": "2026-12-29T10:24:27.000Z",
-      "description": "An original, fictional comedy dialogue. It is not a report of a real event."
     },
     {
       "title": "Deciding on a Dedicated Cyber Resilience Team",
