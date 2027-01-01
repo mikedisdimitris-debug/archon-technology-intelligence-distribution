@@ -5,21 +5,21 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Thu, 31 Dec 2026 12:58:37 GMT (2026-12-31T12:58:37.859Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Fri, 01 Jan 2027 13:32:08 GMT (2027-01-01T13:32:08.190Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**1076 indexed items** across families: Insights (149) · Guides (286) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (55) · Technology Evaluations (14) · Other (404)
+**1088 indexed items** across families: Insights (149) · Guides (292) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (55) · Technology Evaluations (14) · Other (410)
 
 ## Newest
-- [Resilience Readiness Drill for Multi‑Region Cloud Outages](https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages) — Guides · Resilience, Cloud · 2026-12-31
-- [Software Vendor Governance and Compliance](https://intelligence.thearchon.eu/quizzes/software-vendor-governance-and-compliance-2d1889) — Practical Intelligence · Leadership & Organization · 2026-12-31
-- [The Missing Contract Count](https://intelligence.thearchon.eu/human-ai/2484eae5-d41e-476e-a41b-0aff2374dc4e) — Other · 2026-12-31
-- [AI Policy, Risk, and Capability Guide](https://intelligence.thearchon.eu/whiteboards/ai-policy-risk-and-capability-guide) — Other · AI, Cybersecurity, Governance · 2026-12-31
-- [Verify Before Approving a Third-Party Cloud Backup Service](https://intelligence.thearchon.eu/whiteboards/verify-before-approving-a-third-party-cloud-backup-service-c64e92) — Other · Cloud, Resilience, Cybersecurity, Governance · 2026-12-31
-- [Navigating EU Data Protection Obligations](https://intelligence.thearchon.eu/guides/navigating-eu-data-protection-obligations) — Guides · Governance, Cybersecurity · 2026-12-31
-- [Backup and Recovery Readiness](https://intelligence.thearchon.eu/whiteboards/backup-and-recovery-readiness) — Other · Cybersecurity, IT Operations, Resilience · 2026-12-31
-- [Ransomware Threat Response for Banking Organizations](https://intelligence.thearchon.eu/playbooks/ransomware-threat-response-for-banking-organizations) — Other · Cybersecurity, IT Operations, Governance, Resilience · 2026-12-31
-- [Cloudflare Increases Cache Reserve And R2 Storage Prices For 2027](https://intelligence.thearchon.eu/articles/cloudflare-increases-cache-reserve-and-r2-storage-prices-for-2027) — Insights · Cloud · 2026-12-30
-- [Together, We Made Something Better](https://intelligence.thearchon.eu/human-ai/266cf8e5-4bbc-4088-9e52-185751df682d) — Other · 2026-12-30
+- [The Wrong Wedding](https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56) — Other · 2027-01-01
+- [Verify Before Approving a New Identity‑Management Vendor](https://intelligence.thearchon.eu/guides/verify-before-approving-a-new-identitymanagement-vendor) — Guides · Identity, Cybersecurity · 2027-01-01
+- [Phantom Figures](https://intelligence.thearchon.eu/human-ai/d3fc4fc4-ab53-4c75-afc0-0e7269e82af0) — Other · 2027-01-01
+- [OAuth / Third-Party Application Abuse Response](https://intelligence.thearchon.eu/whiteboards/oauth-third-party-application-abuse-response) — Other · Identity, Cybersecurity · 2027-01-01
+- [Cybersecurity Policy and Practices Guide](https://intelligence.thearchon.eu/guides/cybersecurity-policy-and-practices-guide) — Guides · Cybersecurity, AI · 2027-01-01
+- [AI Authority Index™: Evaluating Cyber Security Software](https://intelligence.thearchon.eu/guides/ai-authority-indexTM-evaluating-cyber-security-software) — Guides · Cybersecurity, AI · 2027-01-01
+- [Resilience Readiness Drill for Multi‑Region Cloud Outages](https://intelligence.thearchon.eu/playbooks/resilience-readiness-drill-for-multiregion-cloud-outages) — Other · Cybersecurity, Resilience, Cloud, IT Operations · 2027-01-01
+- [Evaluating Mobile Driver’s License (mDL) APIs](https://intelligence.thearchon.eu/whiteboards/evaluating-mobile-driver-s-license-mdl-apis) — Other · Cybersecurity, Identity, Governance · 2027-01-01
+- [Cyber Attacks 2026: What Four Sources Really Show](https://intelligence.thearchon.eu/whiteboards/cyber-attacks-2026-what-four-sources-really-show) — Other · Cybersecurity, AI · 2027-01-01
+- [Super Intelligence Risk Management and Security Guide](https://intelligence.thearchon.eu/guides/super-intelligence-risk-management-and-security-guide) — Guides · AI, Governance, Identity · 2026-12-31
 
 ## Insights (149)
 - [Cloudflare Increases Cache Reserve And R2 Storage Prices For 2027](https://intelligence.thearchon.eu/articles/cloudflare-increases-cache-reserve-and-r2-storage-prices-for-2027) — Cloud · 2026-12-30
@@ -172,7 +172,13 @@ _Last generated: Thu, 31 Dec 2026 12:58:37 GMT (2026-12-31T12:58:37.859Z) · sou
 - [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/articles/ux-hiring-digital-transformation-gdpr-nightmare-dimitris-mikedis-ztlrf) — Governance · 2026-04-21
 - [The Silent Reality of Today’s Job Market: Delays, Silence, and Unrealistic Expectations](https://intelligence.thearchon.eu/articles/silent-reality-todays-job-market-delays-silence-dimitris-mikedis-5wmxf) — Leadership & Organization · 2026-04-16
 
-## Guides (286)
+## Guides (292)
+- [Verify Before Approving a New Identity‑Management Vendor](https://intelligence.thearchon.eu/guides/verify-before-approving-a-new-identitymanagement-vendor) — Identity, Cybersecurity · 2027-01-01
+- [Cybersecurity Policy and Practices Guide](https://intelligence.thearchon.eu/guides/cybersecurity-policy-and-practices-guide) — Cybersecurity, AI · 2027-01-01
+- [AI Authority Index™: Evaluating Cyber Security Software](https://intelligence.thearchon.eu/guides/ai-authority-indexTM-evaluating-cyber-security-software) — Cybersecurity, AI · 2027-01-01
+- [Super Intelligence Risk Management and Security Guide](https://intelligence.thearchon.eu/guides/super-intelligence-risk-management-and-security-guide) — AI, Governance, Identity · 2026-12-31
+- [SeerTrace v3: Password Strength Guide](https://intelligence.thearchon.eu/guides/seertrace-v3-password-strength-guide) — Cybersecurity, Identity · 2026-12-31
+- [Assessing Hosting & ASN Security with CSPM and CIS Controls](https://intelligence.thearchon.eu/guides/assessing-hosting-asn-security-with-cspm-and-cis-controls) — Cybersecurity, Cloud, Networking · 2026-12-31
 - [Resilience Readiness Drill for Multi‑Region Cloud Outages](https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages) — Resilience, Cloud · 2026-12-31
 - [Navigating EU Data Protection Obligations](https://intelligence.thearchon.eu/guides/navigating-eu-data-protection-obligations) — Governance, Cybersecurity · 2026-12-31
 - [Global Cyberattacks & Banking Risk Guide](https://intelligence.thearchon.eu/guides/global-cyberattacks-banking-risk-guide) — Cybersecurity, Resilience · 2026-12-30
@@ -707,7 +713,13 @@ _Last generated: Thu, 31 Dec 2026 12:58:37 GMT (2026-12-31T12:58:37.859Z) · sou
 - [ManageEngine PAM360: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-pam360) — Identity, Cybersecurity, Governance
 - [ManageEngine ServiceDesk Plus: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-servicedesk-plus) — IT Operations, Governance
 
-## Other (404)
+## Other (410)
+- [The Wrong Wedding](https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56) — 2027-01-01
+- [Phantom Figures](https://intelligence.thearchon.eu/human-ai/d3fc4fc4-ab53-4c75-afc0-0e7269e82af0) — 2027-01-01
+- [OAuth / Third-Party Application Abuse Response](https://intelligence.thearchon.eu/whiteboards/oauth-third-party-application-abuse-response) — Identity, Cybersecurity · 2027-01-01
+- [Resilience Readiness Drill for Multi‑Region Cloud Outages](https://intelligence.thearchon.eu/playbooks/resilience-readiness-drill-for-multiregion-cloud-outages) — Cybersecurity, Resilience, Cloud, IT Operations · 2027-01-01
+- [Evaluating Mobile Driver’s License (mDL) APIs](https://intelligence.thearchon.eu/whiteboards/evaluating-mobile-driver-s-license-mdl-apis) — Cybersecurity, Identity, Governance · 2027-01-01
+- [Cyber Attacks 2026: What Four Sources Really Show](https://intelligence.thearchon.eu/whiteboards/cyber-attacks-2026-what-four-sources-really-show) — Cybersecurity, AI · 2027-01-01
 - [The Missing Contract Count](https://intelligence.thearchon.eu/human-ai/2484eae5-d41e-476e-a41b-0aff2374dc4e) — 2026-12-31
 - [AI Policy, Risk, and Capability Guide](https://intelligence.thearchon.eu/whiteboards/ai-policy-risk-and-capability-guide) — AI, Cybersecurity, Governance · 2026-12-31
 - [Verify Before Approving a Third-Party Cloud Backup Service](https://intelligence.thearchon.eu/whiteboards/verify-before-approving-a-third-party-cloud-backup-service-c64e92) — Cloud, Resilience, Cybersecurity, Governance · 2026-12-31

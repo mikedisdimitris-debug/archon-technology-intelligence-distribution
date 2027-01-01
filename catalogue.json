@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2026-12-31T12:58:37.859Z",
+  "generatedAt": "2027-01-01T13:32:08.190Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,23 +9,166 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 1076,
+  "itemCount": 1088,
   "familyCounts": {
     "Insights": 149,
-    "Guides": 286,
+    "Guides": 292,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
     "Practical Intelligence": 55,
     "Technology Evaluations": 14,
-    "Other": 404
+    "Other": 410
   },
   "latestItem": {
-    "title": "Resilience Readiness Drill for Multi‑Region Cloud Outages",
-    "url": "https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages",
-    "publishedAt": "2026-12-31T09:01:02.000Z"
+    "title": "The Wrong Wedding",
+    "url": "https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56",
+    "publishedAt": "2027-01-01T10:56:51.000Z"
   },
   "items": [
+    {
+      "title": "The Wrong Wedding",
+      "url": "https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56",
+      "guid": "https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2027-01-01T10:56:51.000Z",
+      "description": "An original, fictional comedy dialogue. It is not a report of a real event."
+    },
+    {
+      "title": "Verify Before Approving a New Identity‑Management Vendor",
+      "url": "https://intelligence.thearchon.eu/guides/verify-before-approving-a-new-identitymanagement-vendor",
+      "guid": "https://intelligence.thearchon.eu/guides/verify-before-approving-a-new-identitymanagement-vendor",
+      "family": "Guides",
+      "domains": [
+        "Identity",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2027-01-01T09:01:04.000Z",
+      "description": "A short decision‑oriented checklist to ensure a new identity‑management provider meets industry‑recognized security, authentication, and privacy standards before you sign a contract."
+    },
+    {
+      "title": "Phantom Figures",
+      "url": "https://intelligence.thearchon.eu/human-ai/d3fc4fc4-ab53-4c75-afc0-0e7269e82af0",
+      "guid": "https://intelligence.thearchon.eu/human-ai/d3fc4fc4-ab53-4c75-afc0-0e7269e82af0",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2027-01-01T08:07:39.000Z",
+      "description": "An original, fictional comedy dialogue. It is not a report of a real event."
+    },
+    {
+      "title": "OAuth / Third-Party Application Abuse Response",
+      "url": "https://intelligence.thearchon.eu/whiteboards/oauth-third-party-application-abuse-response",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/oauth-third-party-application-abuse-response",
+      "family": "Other",
+      "domains": [
+        "Identity",
+        "Cybersecurity"
+      ],
+      "publishedAt": "2027-01-01T06:21:11.000Z",
+      "description": "Operational playbook for oauth / third-party application abuse response, covering validation, containment, accountable decisions, evidence preservation and controlled recovery."
+    },
+    {
+      "title": "Cybersecurity Policy and Practices Guide",
+      "url": "https://intelligence.thearchon.eu/guides/cybersecurity-policy-and-practices-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/cybersecurity-policy-and-practices-guide",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2027-01-01T05:42:45.000Z",
+      "description": "An ARCHON guide on navigating cybersecurity policy resources, performance goals, and foundational frameworks for organizations and individuals."
+    },
+    {
+      "title": "AI Authority Index™: Evaluating Cyber Security Software",
+      "url": "https://intelligence.thearchon.eu/guides/ai-authority-indexTM-evaluating-cyber-security-software",
+      "guid": "https://intelligence.thearchon.eu/guides/ai-authority-indexTM-evaluating-cyber-security-software",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2027-01-01T05:42:16.000Z",
+      "description": "A concise guide to decide if AI‑driven cyber security tools meet regulatory, threat, and control standards before deployment."
+    },
+    {
+      "title": "Resilience Readiness Drill for Multi‑Region Cloud Outages",
+      "url": "https://intelligence.thearchon.eu/playbooks/resilience-readiness-drill-for-multiregion-cloud-outages",
+      "guid": "https://intelligence.thearchon.eu/playbooks/resilience-readiness-drill-for-multiregion-cloud-outages",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Resilience",
+        "Cloud",
+        "IT Operations"
+      ],
+      "publishedAt": "2027-01-01T05:30:58.000Z",
+      "description": "Run a simulated outage of a primary cloud region, verify failover to secondary regions, and update resilience plans based on results."
+    },
+    {
+      "title": "Evaluating Mobile Driver’s License (mDL) APIs",
+      "url": "https://intelligence.thearchon.eu/whiteboards/evaluating-mobile-driver-s-license-mdl-apis",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/evaluating-mobile-driver-s-license-mdl-apis",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "Identity",
+        "Governance"
+      ],
+      "publishedAt": "2027-01-01T05:27:52.000Z",
+      "description": "Assess the feasibility of integrating mobile driver's licenses (mDLs) for online transactions using NIST Special Publication 1800-42 resources."
+    },
+    {
+      "title": "Cyber Attacks 2026: What Four Sources Really Show",
+      "url": "https://intelligence.thearchon.eu/whiteboards/cyber-attacks-2026-what-four-sources-really-show",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/cyber-attacks-2026-what-four-sources-really-show",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "publishedAt": "2027-01-01T05:21:27.000Z",
+      "description": "A guide outlining 2026 cyber threat insights, focusing on agentic offensive frameworks, fundamental cyber hygiene, and future quantum location verification techniques."
+    },
+    {
+      "title": "Super Intelligence Risk Management and Security Guide",
+      "url": "https://intelligence.thearchon.eu/guides/super-intelligence-risk-management-and-security-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/super-intelligence-risk-management-and-security-guide",
+      "family": "Guides",
+      "domains": [
+        "AI",
+        "Governance",
+        "Identity"
+      ],
+      "publishedAt": "2026-12-31T17:43:16.000Z",
+      "description": "A practical guide for organizations managing super intelligence (SI) technologies, risk frameworks, and operational security guidelines based on recent NIST and CISA updates."
+    },
+    {
+      "title": "SeerTrace v3: Password Strength Guide",
+      "url": "https://intelligence.thearchon.eu/guides/seertrace-v3-password-strength-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/seertrace-v3-password-strength-guide",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Identity"
+      ],
+      "publishedAt": "2026-12-31T17:43:07.000Z",
+      "description": "A concise guide focused on implementing password strength controls and digital identity authentication practices based on standardized frameworks."
+    },
+    {
+      "title": "Assessing Hosting & ASN Security with CSPM and CIS Controls",
+      "url": "https://intelligence.thearchon.eu/guides/assessing-hosting-asn-security-with-cspm-and-cis-controls",
+      "guid": "https://intelligence.thearchon.eu/guides/assessing-hosting-asn-security-with-cspm-and-cis-controls",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Cloud",
+        "Networking"
+      ],
+      "publishedAt": "2026-12-31T17:42:41.000Z",
+      "description": "Leverage Cloud Security Posture Management tools to continuously monitor hosting environments and align findings with the CIS Critical Security Controls for a structured, vendor‑agnostic security posture."
+    },
     {
       "title": "Resilience Readiness Drill for Multi‑Region Cloud Outages",
       "url": "https://intelligence.thearchon.eu/guides/resilience-readiness-drill-for-multiregion-cloud-outages",
