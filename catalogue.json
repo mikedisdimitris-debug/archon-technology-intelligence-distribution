@@ -1,6 +1,6 @@
 {
   "catalogueVersion": 1,
-  "generatedAt": "2027-01-01T13:32:08.190Z",
+  "generatedAt": "2027-01-02T11:31:32.225Z",
   "source": {
     "type": "rss",
     "url": "https://intelligence.thearchon.eu/feed.xml"
@@ -9,23 +9,152 @@
     "site": "https://intelligence.thearchon.eu",
     "statement": "THE ARCHON Technology Intelligence website (https://intelligence.thearchon.eu) is the canonical source of the content indexed in this catalogue. This catalogue is a generated distribution index of already-published metadata and never replaces the source of truth."
   },
-  "itemCount": 1088,
+  "itemCount": 1099,
   "familyCounts": {
     "Insights": 149,
-    "Guides": 292,
+    "Guides": 298,
     "Infographics": 72,
     "Diagrams": 48,
     "Carousels": 48,
-    "Practical Intelligence": 55,
+    "Practical Intelligence": 56,
     "Technology Evaluations": 14,
-    "Other": 410
+    "Other": 414
   },
   "latestItem": {
-    "title": "The Wrong Wedding",
-    "url": "https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56",
-    "publishedAt": "2027-01-01T10:56:51.000Z"
+    "title": "Audit Checklist for Zero‑Trust Controls on Legacy Network Segments",
+    "url": "https://intelligence.thearchon.eu/guides/audit-checklist-for-zerotrust-controls-on-legacy-network-segments",
+    "publishedAt": "2027-01-02T09:01:02.000Z"
   },
   "items": [
+    {
+      "title": "Audit Checklist for Zero‑Trust Controls on Legacy Network Segments",
+      "url": "https://intelligence.thearchon.eu/guides/audit-checklist-for-zerotrust-controls-on-legacy-network-segments",
+      "guid": "https://intelligence.thearchon.eu/guides/audit-checklist-for-zerotrust-controls-on-legacy-network-segments",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Networking"
+      ],
+      "publishedAt": "2027-01-02T09:01:02.000Z",
+      "description": "Use this checklist to confirm that legacy network segments are not relied on for implicit trust, that authentication and authorization occur before sessions, and that access is enforced with least‑privilege per‑request decisions, as defined by zero‑trust principles."
+    },
+    {
+      "title": "Mitigating Cloud Identity Risks Across Enterprises",
+      "url": "https://intelligence.thearchon.eu/checklists/mitigating-cloud-identity-risks-across-enterprises-3f11d8",
+      "guid": "https://intelligence.thearchon.eu/checklists/mitigating-cloud-identity-risks-across-enterprises-3f11d8",
+      "family": "Practical Intelligence",
+      "domains": [
+        "Identity"
+      ],
+      "publishedAt": "2027-01-02T08:00:16.000Z",
+      "description": "Built from 3 related articles on Identity."
+    },
+    {
+      "title": "The Golden Rule",
+      "url": "https://intelligence.thearchon.eu/human-ai/9aba97a9-e209-4431-9c68-5c1b559b4e1d",
+      "guid": "https://intelligence.thearchon.eu/human-ai/9aba97a9-e209-4431-9c68-5c1b559b4e1d",
+      "family": "Other",
+      "domains": [],
+      "publishedAt": "2027-01-02T07:58:45.000Z",
+      "description": "An original, fictional comedy dialogue. It is not a report of a real event."
+    },
+    {
+      "title": "Evaluating AI Benchmarks with Risk Management in Mind",
+      "url": "https://intelligence.thearchon.eu/whiteboards/evaluating-ai-benchmarks-with-risk-management-in-mind",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/evaluating-ai-benchmarks-with-risk-management-in-mind",
+      "family": "Other",
+      "domains": [
+        "AI"
+      ],
+      "publishedAt": "2027-01-02T06:32:14.000Z",
+      "description": "Use established AI risk frameworks and threat awareness to decide whether to adopt benchmark findings, ensuring security and trustworthiness."
+    },
+    {
+      "title": "Global Country Web Security Index Implementation Guide",
+      "url": "https://intelligence.thearchon.eu/guides/global-country-web-security-index-implementation-guide",
+      "guid": "https://intelligence.thearchon.eu/guides/global-country-web-security-index-implementation-guide",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2027-01-02T05:44:43.000Z",
+      "description": "A guide focused on establishing cybersecurity controls, managing incident response, and leveraging trusted guidance from recognized agencies."
+    },
+    {
+      "title": "AI Agent Unified API Benchmarks 2027",
+      "url": "https://intelligence.thearchon.eu/guides/ai-agent-unified-api-benchmarks-2027",
+      "guid": "https://intelligence.thearchon.eu/guides/ai-agent-unified-api-benchmarks-2027",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity",
+        "Governance",
+        "AI",
+        "Identity"
+      ],
+      "publishedAt": "2027-01-02T05:43:21.000Z",
+      "description": "A short practical guide to understanding agentic offensive frameworks, defending internet-facing services, and upholding privacy and confidentiality commitments when utilizing AI systems."
+    },
+    {
+      "title": "ARCHON Guide: Web Servers, Reverse Proxies, and Security Frameworks",
+      "url": "https://intelligence.thearchon.eu/guides/archon-guide-web-servers-reverse-proxies-and-security-frameworks",
+      "guid": "https://intelligence.thearchon.eu/guides/archon-guide-web-servers-reverse-proxies-and-security-frameworks",
+      "family": "Guides",
+      "domains": [
+        "IT Operations",
+        "Networking"
+      ],
+      "publishedAt": "2027-01-02T05:43:08.000Z",
+      "description": "A concise, decision-oriented guide focused on utilizing official government resources and frameworks for network and information technology security."
+    },
+    {
+      "title": "MCP Server Security & Schema Catalog: Prioritizing Known Exploited Vulnerabilities",
+      "url": "https://intelligence.thearchon.eu/guides/mcp-server-security-schema-catalog-prioritizing-known-exploited-vulnerabilities",
+      "guid": "https://intelligence.thearchon.eu/guides/mcp-server-security-schema-catalog-prioritizing-known-exploited-vulnerabilities",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2027-01-02T05:42:46.000Z",
+      "description": "Use CISA’s KEV catalog and federal directives to quickly patch high‑risk MCP server flaws, apply NIST vulnerability‑management controls, and follow NCSC’s 10‑step framework for continuous security."
+    },
+    {
+      "title": "Corporate AI Risk Monitoring – A Multi‑Flag Approach (2026)",
+      "url": "https://intelligence.thearchon.eu/whiteboards/corporate-ai-risk-monitoring-a-multi-flag-approach-2026",
+      "guid": "https://intelligence.thearchon.eu/whiteboards/corporate-ai-risk-monitoring-a-multi-flag-approach-2026",
+      "family": "Other",
+      "domains": [
+        "Cybersecurity",
+        "AI",
+        "Governance",
+        "Resilience"
+      ],
+      "publishedAt": "2027-01-02T05:33:13.000Z",
+      "description": "A concise, vendor‑agnostic guide for organisations to flag, assess and monitor AI‑related corporate risks using the EU AI Act’s risk levels, the NIST Super‑Intelligence Risk Management Framework, and the NCSC’s 10‑step cyber‑security."
+    },
+    {
+      "title": "Verify Before Approving a New Identity‑Management Vendor",
+      "url": "https://intelligence.thearchon.eu/playbooks/verify-before-approving-a-new-identitymanagement-vendor",
+      "guid": "https://intelligence.thearchon.eu/playbooks/verify-before-approving-a-new-identitymanagement-vendor",
+      "family": "Other",
+      "domains": [
+        "Identity",
+        "Cybersecurity",
+        "Governance"
+      ],
+      "publishedAt": "2027-01-02T05:30:54.000Z",
+      "description": "Collect and validate the vendor’s authentication certifications and MFA support before granting approval."
+    },
+    {
+      "title": "Secure Use of Open‑Source Software",
+      "url": "https://intelligence.thearchon.eu/guides/secure-use-of-opensource-software",
+      "guid": "https://intelligence.thearchon.eu/guides/secure-use-of-opensource-software",
+      "family": "Guides",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "publishedAt": "2027-01-01T17:42:51.000Z",
+      "description": "Applying core cyber‑hygiene practices, following secure design and deployment guidelines, and leveraging community resources can help protect against open‑source vulnerabilities."
+    },
     {
       "title": "The Wrong Wedding",
       "url": "https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56",

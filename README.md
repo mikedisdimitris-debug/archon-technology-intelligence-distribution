@@ -5,21 +5,21 @@
 - Website: https://intelligence.thearchon.eu
 - Public RSS feed (canonical, published-only): https://intelligence.thearchon.eu/feed.xml
 
-_Last generated: Fri, 01 Jan 2027 13:32:08 GMT (2027-01-01T13:32:08.190Z) · source: https://intelligence.thearchon.eu/feed.xml_
+_Last generated: Sat, 02 Jan 2027 11:31:32 GMT (2027-01-02T11:31:32.225Z) · source: https://intelligence.thearchon.eu/feed.xml_
 
-**1088 indexed items** across families: Insights (149) · Guides (292) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (55) · Technology Evaluations (14) · Other (410)
+**1099 indexed items** across families: Insights (149) · Guides (298) · Infographics (72) · Diagrams (48) · Carousels (48) · Practical Intelligence (56) · Technology Evaluations (14) · Other (414)
 
 ## Newest
-- [The Wrong Wedding](https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56) — Other · 2027-01-01
-- [Verify Before Approving a New Identity‑Management Vendor](https://intelligence.thearchon.eu/guides/verify-before-approving-a-new-identitymanagement-vendor) — Guides · Identity, Cybersecurity · 2027-01-01
-- [Phantom Figures](https://intelligence.thearchon.eu/human-ai/d3fc4fc4-ab53-4c75-afc0-0e7269e82af0) — Other · 2027-01-01
-- [OAuth / Third-Party Application Abuse Response](https://intelligence.thearchon.eu/whiteboards/oauth-third-party-application-abuse-response) — Other · Identity, Cybersecurity · 2027-01-01
-- [Cybersecurity Policy and Practices Guide](https://intelligence.thearchon.eu/guides/cybersecurity-policy-and-practices-guide) — Guides · Cybersecurity, AI · 2027-01-01
-- [AI Authority Index™: Evaluating Cyber Security Software](https://intelligence.thearchon.eu/guides/ai-authority-indexTM-evaluating-cyber-security-software) — Guides · Cybersecurity, AI · 2027-01-01
-- [Resilience Readiness Drill for Multi‑Region Cloud Outages](https://intelligence.thearchon.eu/playbooks/resilience-readiness-drill-for-multiregion-cloud-outages) — Other · Cybersecurity, Resilience, Cloud, IT Operations · 2027-01-01
-- [Evaluating Mobile Driver’s License (mDL) APIs](https://intelligence.thearchon.eu/whiteboards/evaluating-mobile-driver-s-license-mdl-apis) — Other · Cybersecurity, Identity, Governance · 2027-01-01
-- [Cyber Attacks 2026: What Four Sources Really Show](https://intelligence.thearchon.eu/whiteboards/cyber-attacks-2026-what-four-sources-really-show) — Other · Cybersecurity, AI · 2027-01-01
-- [Super Intelligence Risk Management and Security Guide](https://intelligence.thearchon.eu/guides/super-intelligence-risk-management-and-security-guide) — Guides · AI, Governance, Identity · 2026-12-31
+- [Audit Checklist for Zero‑Trust Controls on Legacy Network Segments](https://intelligence.thearchon.eu/guides/audit-checklist-for-zerotrust-controls-on-legacy-network-segments) — Guides · Cybersecurity, Networking · 2027-01-02
+- [Mitigating Cloud Identity Risks Across Enterprises](https://intelligence.thearchon.eu/checklists/mitigating-cloud-identity-risks-across-enterprises-3f11d8) — Practical Intelligence · Identity · 2027-01-02
+- [The Golden Rule](https://intelligence.thearchon.eu/human-ai/9aba97a9-e209-4431-9c68-5c1b559b4e1d) — Other · 2027-01-02
+- [Evaluating AI Benchmarks with Risk Management in Mind](https://intelligence.thearchon.eu/whiteboards/evaluating-ai-benchmarks-with-risk-management-in-mind) — Other · AI · 2027-01-02
+- [Global Country Web Security Index Implementation Guide](https://intelligence.thearchon.eu/guides/global-country-web-security-index-implementation-guide) — Guides · Cybersecurity · 2027-01-02
+- [AI Agent Unified API Benchmarks 2027](https://intelligence.thearchon.eu/guides/ai-agent-unified-api-benchmarks-2027) — Guides · Cybersecurity, Governance, AI, Identity · 2027-01-02
+- [ARCHON Guide: Web Servers, Reverse Proxies, and Security Frameworks](https://intelligence.thearchon.eu/guides/archon-guide-web-servers-reverse-proxies-and-security-frameworks) — Guides · IT Operations, Networking · 2027-01-02
+- [MCP Server Security & Schema Catalog: Prioritizing Known Exploited Vulnerabilities](https://intelligence.thearchon.eu/guides/mcp-server-security-schema-catalog-prioritizing-known-exploited-vulnerabilities) — Guides · Cybersecurity · 2027-01-02
+- [Corporate AI Risk Monitoring – A Multi‑Flag Approach (2026)](https://intelligence.thearchon.eu/whiteboards/corporate-ai-risk-monitoring-a-multi-flag-approach-2026) — Other · Cybersecurity, AI, Governance, Resilience · 2027-01-02
+- [Verify Before Approving a New Identity‑Management Vendor](https://intelligence.thearchon.eu/playbooks/verify-before-approving-a-new-identitymanagement-vendor) — Other · Identity, Cybersecurity, Governance · 2027-01-02
 
 ## Insights (149)
 - [Cloudflare Increases Cache Reserve And R2 Storage Prices For 2027](https://intelligence.thearchon.eu/articles/cloudflare-increases-cache-reserve-and-r2-storage-prices-for-2027) — Cloud · 2026-12-30
@@ -172,7 +172,13 @@ _Last generated: Fri, 01 Jan 2027 13:32:08 GMT (2027-01-01T13:32:08.190Z) · sou
 - [The UX of Hiring: Digital Transformation or GDPR Nightmare?](https://intelligence.thearchon.eu/articles/ux-hiring-digital-transformation-gdpr-nightmare-dimitris-mikedis-ztlrf) — Governance · 2026-04-21
 - [The Silent Reality of Today’s Job Market: Delays, Silence, and Unrealistic Expectations](https://intelligence.thearchon.eu/articles/silent-reality-todays-job-market-delays-silence-dimitris-mikedis-5wmxf) — Leadership & Organization · 2026-04-16
 
-## Guides (292)
+## Guides (298)
+- [Audit Checklist for Zero‑Trust Controls on Legacy Network Segments](https://intelligence.thearchon.eu/guides/audit-checklist-for-zerotrust-controls-on-legacy-network-segments) — Cybersecurity, Networking · 2027-01-02
+- [Global Country Web Security Index Implementation Guide](https://intelligence.thearchon.eu/guides/global-country-web-security-index-implementation-guide) — Cybersecurity · 2027-01-02
+- [AI Agent Unified API Benchmarks 2027](https://intelligence.thearchon.eu/guides/ai-agent-unified-api-benchmarks-2027) — Cybersecurity, Governance, AI, Identity · 2027-01-02
+- [ARCHON Guide: Web Servers, Reverse Proxies, and Security Frameworks](https://intelligence.thearchon.eu/guides/archon-guide-web-servers-reverse-proxies-and-security-frameworks) — IT Operations, Networking · 2027-01-02
+- [MCP Server Security & Schema Catalog: Prioritizing Known Exploited Vulnerabilities](https://intelligence.thearchon.eu/guides/mcp-server-security-schema-catalog-prioritizing-known-exploited-vulnerabilities) — Cybersecurity · 2027-01-02
+- [Secure Use of Open‑Source Software](https://intelligence.thearchon.eu/guides/secure-use-of-opensource-software) — Cybersecurity · 2027-01-01
 - [Verify Before Approving a New Identity‑Management Vendor](https://intelligence.thearchon.eu/guides/verify-before-approving-a-new-identitymanagement-vendor) — Identity, Cybersecurity · 2027-01-01
 - [Cybersecurity Policy and Practices Guide](https://intelligence.thearchon.eu/guides/cybersecurity-policy-and-practices-guide) — Cybersecurity, AI · 2027-01-01
 - [AI Authority Index™: Evaluating Cyber Security Software](https://intelligence.thearchon.eu/guides/ai-authority-indexTM-evaluating-cyber-security-software) — Cybersecurity, AI · 2027-01-01
@@ -640,7 +646,8 @@ _Last generated: Fri, 01 Jan 2027 13:32:08 GMT (2027-01-01T13:32:08.190Z) · sou
 - [Why IT Service Management (ITSM) Is Essential for Modern Enterprises](https://intelligence.thearchon.eu/carousels/why-it-service-management-itsm-is-essential-for-modern-enterprises) — IT Operations, Governance, Resilience, Cloud, Cybersecurity · 2026-09-18
 - [AI Governance: Who Controls the AI Agent?](https://intelligence.thearchon.eu/carousels/ai-governance-who-controls-the-ai-agent) — AI, Governance, Cybersecurity, Resilience · 2026-09-18
 
-## Practical Intelligence (55)
+## Practical Intelligence (56)
+- [Mitigating Cloud Identity Risks Across Enterprises](https://intelligence.thearchon.eu/checklists/mitigating-cloud-identity-risks-across-enterprises-3f11d8) — Identity · 2027-01-02
 - [Software Vendor Governance and Compliance](https://intelligence.thearchon.eu/quizzes/software-vendor-governance-and-compliance-2d1889) — Leadership & Organization · 2026-12-31
 - [Documentation Versus Institutional Memory](https://intelligence.thearchon.eu/comparisons/documentation-versus-institutional-memory-2ebcbd) — Resilience · 2026-12-29
 - [Governance Essentials for Digital Transformation](https://intelligence.thearchon.eu/checklists/governance-essentials-for-digital-transformation-dda8a1) — Governance · 2026-12-26
@@ -713,7 +720,11 @@ _Last generated: Fri, 01 Jan 2027 13:32:08 GMT (2027-01-01T13:32:08.190Z) · sou
 - [ManageEngine PAM360: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-pam360) — Identity, Cybersecurity, Governance
 - [ManageEngine ServiceDesk Plus: Technology Evaluation](https://intelligence.thearchon.eu/evaluations/manageengine-servicedesk-plus) — IT Operations, Governance
 
-## Other (410)
+## Other (414)
+- [The Golden Rule](https://intelligence.thearchon.eu/human-ai/9aba97a9-e209-4431-9c68-5c1b559b4e1d) — 2027-01-02
+- [Evaluating AI Benchmarks with Risk Management in Mind](https://intelligence.thearchon.eu/whiteboards/evaluating-ai-benchmarks-with-risk-management-in-mind) — AI · 2027-01-02
+- [Corporate AI Risk Monitoring – A Multi‑Flag Approach (2026)](https://intelligence.thearchon.eu/whiteboards/corporate-ai-risk-monitoring-a-multi-flag-approach-2026) — Cybersecurity, AI, Governance, Resilience · 2027-01-02
+- [Verify Before Approving a New Identity‑Management Vendor](https://intelligence.thearchon.eu/playbooks/verify-before-approving-a-new-identitymanagement-vendor) — Identity, Cybersecurity, Governance · 2027-01-02
 - [The Wrong Wedding](https://intelligence.thearchon.eu/human-ai/e8b0e52e-9bdb-4240-b37d-658a874d3d56) — 2027-01-01
 - [Phantom Figures](https://intelligence.thearchon.eu/human-ai/d3fc4fc4-ab53-4c75-afc0-0e7269e82af0) — 2027-01-01
 - [OAuth / Third-Party Application Abuse Response](https://intelligence.thearchon.eu/whiteboards/oauth-third-party-application-abuse-response) — Identity, Cybersecurity · 2027-01-01
